@@ -1,5 +1,6 @@
 {
   "extends": "astro/tsconfigs/strict",
+  "exclude": ["dist", "artifacts"],
   "compilerOptions": {
     "types": ["astro/client", "node"],
     "baseUrl": ".",

@@ -5,6 +5,7 @@ import { capabilities, requireAdmin, requireEditor } from "./auth.mjs";
 import { getAsset, getJob, sourceUrl } from "./jobs.mjs";
 import { record, requireCondition, requiredText } from "./http.mjs";
 import { checkBase, snapshotDigest } from "./releases.mjs";
+import { resolveSiteImages } from "./site-images.mjs";
 
 export function draftRow(store, id) {
   const row = store.get(`SELECT d.*, u.username AS owner FROM drafts d
@@ -81,6 +82,30 @@ function applyResource(store, row, snapshot, data) {
   return applyChange(next, "resource.upsert", fields);
 }
 
+function applyUploadedImages(store, row, snapshot, action, data) {
+  const fields = { ...data };
+  if (action === "quarter.update") {
+    delete fields.coverImageAsset;
+    if (fields.coverImageAssetId) fields.coverImageAsset = getAsset(store, row.id, fields.coverImageAssetId);
+    delete fields.coverImageAssetId;
+  }
+  if (action === "quarter.update" && data.introduction) {
+    const introduction = { ...data.introduction };
+    const assetId = introduction.imageAssetId;
+    delete introduction.imageAssetId;
+    delete introduction.imageAsset;
+    if (assetId) introduction.imageAsset = getAsset(store, row.id, assetId);
+    fields.introduction = introduction;
+  }
+  if (action === "lesson.update" || action === "day.update") {
+    const assetId = fields.imageAssetId;
+    delete fields.imageAssetId;
+    delete fields.imageAsset;
+    if (assetId) fields.imageAsset = getAsset(store, row.id, assetId);
+  }
+  return applyChange(snapshot, action, fields);
+}
+
 function persistEdit(store, row, snapshot, userId, action, comment = null) {
   store.run("UPDATE drafts SET snapshot = ?, version = version + 1, updated_at = ? WHERE id = ?",
     JSON.stringify(snapshot), store.stamp(), row.id);
@@ -96,17 +121,21 @@ export function acceptChange(store, user, id, body) {
     const action = requiredText(body.action, "la acción", 80);
     const data = record(body.data);
     let snapshot = JSON.parse(row.snapshot);
-    if (["site.update", "resource.host.allow", "resource.index"].includes(action)) requireAdmin(user);
+    if (["site.update", "resource.host.allow", "resource.index", "resource.review-source"].includes(action)) requireAdmin(user);
     if (action === "day.update") {
       if (data.importJobId) snapshot = assignImportedFragment(snapshot, getJob(store, row.id, data.importJobId), {
         ...data, item: data.importItem, fragment: data.importFragment,
       });
       else {
         const { contentSource: _source, ...manual } = data;
-        snapshot = applyChange(snapshot, action, manual);
+        snapshot = applyUploadedImages(store, row, snapshot, action, manual);
       }
     } else if (action === "resource.upsert") {
       snapshot = applyResource(store, row, snapshot, data);
+    } else if (action === "site.update") {
+      snapshot = applyChange(snapshot, action, resolveSiteImages(data, assetId => getAsset(store, row.id, assetId)));
+    } else if (["quarter.update", "lesson.update"].includes(action)) {
+      snapshot = applyUploadedImages(store, row, snapshot, action, data);
     } else {
       snapshot = applyChange(snapshot, action, data);
     }
@@ -127,7 +156,9 @@ export function applyImport(store, user, id, jobId, body) {
     const targets = new Set();
     for (const item of assignments) {
       const data = record(item);
-      const target = `${data.quarterId}/${data.lessonId}/${data.dayId}`;
+      const target = data.contentType === "quarter-introduction"
+        ? `${data.quarterId}/introduction`
+        : `${data.quarterId}/${data.lessonId}/${data.dayId}`;
       requireCondition(!targets.has(target), 422, "Asigna un solo fragmento a cada día o combina su texto al revisar.");
       targets.add(target);
       snapshot = assignImportedFragment(snapshot, job, data);

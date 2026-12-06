@@ -11,6 +11,7 @@
     "clean": "rm -rf dist/ .astro/",
     "test": "astro check",
     "cms:dev": "node cms/server.mjs --demo",
+    "cms:sandbox": "node cms/sandbox.mjs",
     "cms:test": "node --test cms/tests/*.test.mjs",
     "site:update": "node scripts/run_python.mjs scripts/site_maintenance.py",
     "site:update:local": "node scripts/run_python.mjs scripts/site_maintenance.py --local-only",

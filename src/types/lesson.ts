@@ -29,10 +29,13 @@ export type LessonDay = {
   title: string;
   subtitle?: string;
   image?: string;
+  imageAlt?: string;
+  imageAsset?: ManagedEditorialImage;
   audio?: AudioResource;
   keyVerse?: BibleRefContent;
   studyReferences?: BibleReference[];
   contentMarkdown?: string;
+  readingImages?: ReadingImage[];
   fridayReadingAnchor?: string;
   contentBlocks?: ContentBlock[];
   resources?: Resource[];
@@ -48,13 +51,18 @@ export type Lesson = {
   endDate?: string;
   summary?: string;
   image?: string;
+  imageAlt?: string;
+  imageAsset?: ManagedEditorialImage;
   keyVerse?: BibleRefContent;
   days: LessonDay[];
   resources?: Resource[];
   egwNotes?: string;
 };
 
+export type LibraryCollection = { id: string; name: string; visible: boolean };
+
 export type Quarter = {
+  libraryCollections?: LibraryCollection[];
   id: string;
   title: string;
   subtitle?: string;
@@ -63,10 +71,49 @@ export type Quarter = {
   quarterNumber: 1 | 2 | 3 | 4;
   description: string;
   coverImage?: string;
-  introduction?: { subtitle?: string; author?: string; videoUrl?: string; videoCaption?: string };
+  coverImageAlt?: string;
+  coverPosition?: "top" | "center" | "bottom";
+  coverImageAsset?: ManagedEditorialImage;
+  introduction?: {
+    subtitle?: string;
+    author?: string;
+    authorBio?: string;
+    imageAlt?: string;
+    image?: string;
+    imageAsset?: ManagedEditorialImage;
+    readingImages?: ReadingImage[];
+    videoUrl?: string;
+    videoCaption?: string;
+    studyReferences?: BibleReference[];
+    contentSource?: {
+      kind: string;
+      sha256?: string;
+      file?: string;
+      url?: string;
+      location?: string;
+      language?: string;
+      reviewStatus?: string;
+    };
+  };
   keyVerse?: BibleRefContent;
   lessons: Lesson[];
   resources?: Resource[];
   reavivados?: { date: string; reading: string; bookId?: number; chapter?: number }[];
   resourceAutomation?: ResourceAutomationConfig;
+};
+
+export type ManagedEditorialImage = {
+  url: string;
+  sha256: string;
+  sizeBytes: number;
+  kind: "image";
+  name: string;
+  cmsManaged: true;
+  storage: "local";
+};
+
+export type ReadingImage = {
+  id: string;
+  name: string;
+  asset?: ManagedEditorialImage;
 };

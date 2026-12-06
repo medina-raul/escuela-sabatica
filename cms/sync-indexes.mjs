@@ -2,24 +2,70 @@ import { mkdir, rename, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { applyChange, loadSnapshot, resourceAssetUrls, snapshotFiles } from "./lib/catalog.mjs";
+import { validateAsset } from "./lib/ingest-assets.mjs";
 import { downloadImportSource } from "./lib/ingest-remote.mjs";
-import { editorialResourcePath } from "./lib/publication-model.mjs";
+import { editorialResourcePath, reviewSourceIdentity, sameEditorialValue } from "./lib/publication-model.mjs";
 import { discoverResourceIndex } from "./lib/resource-discovery.mjs";
+import { discoverReviewSource } from "./lib/review-source-discovery.mjs";
 import { inspectCandidate, resourceAt } from "./lib/resource-media.mjs";
 
-export async function syncIndexes(root, { download = downloadImportSource, report = console.log } = {}) {
-  const base = loadSnapshot(root);
+export function editorialSourceRules(snapshot, { quarterId, kind, sourceId, includeDrafts = false, manual = false } = {}) {
+  return snapshot.registry.quarters.flatMap(entry => {
+    if (quarterId && quarterId !== entry.id ||
+        !manual && entry.status !== "published" && !(includeDrafts && entry.status === "draft")) return [];
+    const quarter = snapshot.quarters[entry.id];
+    return (quarter.resourceAutomation?.reviewSources ?? []).filter(source =>
+      source.enabled !== false && (manual || source.mode === "automatic") &&
+      (!kind || source.type === kind) && (!sourceId || source.id === sourceId)).map(source => [quarter, source]);
+  });
+}
+
+async function scanEditorialIndexes(base, options) {
+  const { download, report, now } = options;
+  let snapshot = base;
+  for (const [quarter, source] of editorialSourceRules(base, options)) {
+    let result;
+    try {
+      result = await discoverReviewSource(source, {
+        allowedHosts: quarter.resourceAutomation.allowedSourceHosts ?? [], download, quarter,
+      });
+    } catch (error) {
+      report(quarter.id + " · " + source.name + " · Revisión pendiente. " + error.message);
+      continue;
+    }
+    const sourceSignature = reviewSourceIdentity(source);
+    const recorded = quarter.resourceAutomation.reviewSourceResults?.[source.id];
+    const previous = recorded?.sourceSignature === sourceSignature ? recorded : undefined;
+    if (result.state === "pending" && previous?.state === "ready") {
+      report(quarter.id + " · " + source.name + " · Se conservaron los últimos hallazgos.");
+      continue;
+    }
+    const comparable = previous && { state: previous.state, candidates: previous.candidates, warnings: previous.warnings };
+    if (sameEditorialValue(comparable, result)) continue;
+    if (snapshot === base) snapshot = structuredClone(base);
+    const settings = snapshot.quarters[quarter.id].resourceAutomation;
+    (settings.reviewSourceResults ??= {})[source.id] = { ...result, sourceSignature, lastCheckedAt: now().toISOString() };
+    report(quarter.id + " · " + source.name + " · " + (result.candidates.length || "Sin") + " documento(s) para revisión.");
+  }
+  return snapshot;
+}
+
+export async function scanIndexes(base, {
+  download = downloadImportSource, report = console.log, quarterId, kind, sourceId,
+  includeDrafts = false, manual = false, now = () => new Date(),
+} = {}) {
   let snapshot = base;
   const files = new Map();
   let availableBytes = 128 * 1024 * 1024;
   for (const { id, status } of base.registry.quarters) {
-    if (status !== "published") continue;
+    if (status !== "published" && !(includeDrafts && status === "draft") || quarterId && id !== quarterId) continue;
     const quarter = base.quarters[id];
     const settings = quarter.resourceAutomation ?? {};
     const allowedHosts = settings.allowedSourceHosts ?? [];
     for (const type of ["audio", "ppt"]) {
+      if (sourceId) continue;
       const source = settings.sourceIndexes?.[type];
-      if (!source?.url) continue;
+      if (!source?.url || kind && type !== kind || !manual && source.mode === "manual") continue;
       let candidates;
       try {
         const result = await discoverResourceIndex({ url: source.url, quarter, type }, { allowedHosts, downloadSource: download });
@@ -31,7 +77,7 @@ export async function syncIndexes(root, { download = downloadImportSource, repor
       }
       for (let offset = 0; offset < candidates.length && availableBytes > 0; offset += 6) {
         const group = await Promise.all(candidates.slice(offset, offset + 6).map(candidate =>
-          inspectCandidate(candidate, allowedHosts, download, resourceAt(snapshot.quarters[id], candidate))));
+          inspectCandidate(candidate, allowedHosts, download, resourceAt(snapshot.quarters[id], candidate), validateAsset)));
         for (const result of group) {
           const { candidate, state, asset, bytes, url } = result;
           if (state !== "ready") {
@@ -63,6 +109,13 @@ export async function syncIndexes(root, { download = downloadImportSource, repor
       }
     }
   }
+  snapshot = await scanEditorialIndexes(snapshot, { download, report, quarterId, kind, sourceId, includeDrafts, manual, now });
+  return { snapshot, files };
+}
+
+export async function syncIndexes(root, options) {
+  const base = loadSnapshot(root);
+  const { snapshot, files } = await scanIndexes(base, options);
   const previous = snapshotFiles(base);
   for (const [path, contents] of snapshotFiles(snapshot)) {
     if (previous.get(path) !== contents) files.set(path, contents);

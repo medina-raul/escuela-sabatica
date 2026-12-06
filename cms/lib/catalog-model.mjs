@@ -1,4 +1,7 @@
+import { readingImageIds } from "../../src/lib/readingImages.mjs";
 import { findBibleReferenceMatches } from "../../src/lib/bibleReferenceParser.ts";
+import beliefCatalog from "../../src/data/beliefs/beliefs.es.json" with { type: "json" };
+import { siteImageSlots } from "./site-images.mjs";
 
 const registryPath = "resource-automation.json";
 const sitePath = "src/data/site-config.json";
@@ -11,6 +14,7 @@ const periods = ["Enero - Marzo", "Abril - Junio", "Julio - Septiembre", "Octubr
 const dateFormat = new Intl.DateTimeFormat("es-CL", { day: "numeric", month: "long", timeZone: "UTC" });
 const quarterIdPattern = /^\d{4}-q[1-4]$/;
 const sha256Pattern = /^sha256:[0-9a-f]{64}$/;
+const imageExtensions = [".png", ".jpg", ".jpeg", ".gif", ".webp"];
 const statuses = ["draft", "published", "archived"];
 const roleTypes = {
   "general-reading": ["article", "pdf", "commentary", "guide", "video"],
@@ -37,7 +41,7 @@ const palettes = ["clasica", "azul", "oliva"];
 const readingFonts = ["literata", "lora", "georgia"];
 const widgetTypes = [
   "weekly-presentation", "teacher-reading", "complementary-book", "reavivados",
-  "friday-reading", "resource-library", "notice", "link",
+  "friday-reading", "resource-library", "notice", "link", "materials",
 ];
 
 export class CatalogError extends Error {
@@ -251,19 +255,49 @@ function updateQuarter(quarter, data) {
   cloneChangedText(quarter, data, {
     title: ["El título", 180], subtitle: ["El subtítulo", 500, true],
     description: ["La introducción", 50000, true], dateRange: ["El período", 120],
+    coverImageAlt: ["El texto alternativo de la portada", 180, true],
   });
+  setKeyVerse(quarter, data);
+  if (Object.hasOwn(data, "coverPosition")) {
+    if (data.coverPosition === "") delete quarter.coverPosition;
+    else quarter.coverPosition = asOption(data.coverPosition, ["top", "center", "bottom"], "El encuadre de la portada");
+  }
   if (Object.hasOwn(data, "coverImage")) {
     const cover = asLink(data.coverImage, { optional: true, image: true, name: "La portada" });
     if (cover) quarter.coverImage = cover;
     else delete quarter.coverImage;
+    if (quarter.coverImageAsset?.url !== cover) delete quarter.coverImageAsset;
   }
-  if (Object.hasOwn(data, "introduction")) {
-    const input = asObject(data.introduction, "La ficha de introducción");
+  if (Object.hasOwn(data, "coverImageAsset")) {
+    quarter.coverImageAsset = managedImageAsset(quarter.id, "portada", data.coverImageAsset);
+    quarter.coverImage = quarter.coverImageAsset.url;
+  }
+  if (Object.hasOwn(data, "introduction") || Object.hasOwn(data, "description") && quarter.introduction?.readingImages) {
+    const input = asObject(data.introduction ?? {}, "La ficha de introducción");
     const intro = { ...quarter.introduction };
     cloneChangedText(intro, input, {
       subtitle: ["El subtítulo", 500, true], author: ["El autor", 120, true],
+      authorBio: ["La biografía del autor", 5000, true], imageAlt: ["El texto alternativo", 260, true],
       videoCaption: ["El texto del video", 300, true],
     });
+    if (Object.hasOwn(input, "image")) {
+      const image = asLink(input.image, { optional: true, image: true, name: "La imagen de la introducción" });
+      if (image) intro.image = image;
+      else delete intro.image;
+      delete intro.imageAsset;
+    }
+    if (Object.hasOwn(input, "imageAsset")) {
+      intro.imageAsset = managedImageAsset(quarter.id, "introduccion", input.imageAsset);
+      intro.image = intro.imageAsset.url;
+    }
+    if (Object.hasOwn(input, "contentSource")) intro.contentSource = publicSource(input.contentSource);
+    updateReadingImages(quarter.id, intro, quarter.description, input.readingImages);
+    if (Object.hasOwn(input, "studyReferences")) {
+      intro.studyReferences = [...new Map(asArray(input.studyReferences, 150, "Las referencias")
+        .map(text => validatedReference(text, "La referencia bíblica"))
+        .map(reference => [JSON.stringify([reference.book, reference.chapter, reference.verseStart,
+          reference.verseEnd, reference.crossChapter]), reference])).values()];
+    }
     if (Object.hasOwn(input, "videoUrl")) {
       intro.videoUrl = asLink(input.videoUrl, { optional: true, name: "El enlace de video" });
     }
@@ -271,19 +305,59 @@ function updateQuarter(quarter, data) {
   }
 }
 
-function updateQuarterStatus(snapshot, quarter, data) {
+function updateQuarterStatus(snapshot, quarter, data, { allowTestActivation }) {
   const entry = snapshot.registry.quarters.find(item => item.id === quarter.id);
   const status = Object.hasOwn(data, "status") ? asOption(data.status, statuses, "El estado") : entry.status;
   const isActive = entry.catalog === snapshot.registry.activeCatalog;
   const makeActive = data.active === undefined ? false : asBoolean(data.active, "Trimestre activo");
   requireCondition((!makeActive && !isActive) || status === "published", "El trimestre activo debe quedar publicado.");
   requireCondition(status !== "draft" || entry.status === "draft", "Archiva el trimestre para conservar sus enlaces públicos.");
-  if (status !== "draft" && entry.status === "draft") {
-    const [issue] = quarterIssues(quarter, status);
-    if (issue) throw new CatalogError(issue);
+  requireCondition(status === "published" || snapshot.registry.scheduledActivation?.quarterId !== quarter.id,
+    "Cancela la activación programada antes de archivar el trimestre.");
+  if (status !== "draft" && entry.status === "draft" || makeActive) {
+    const issues = allowTestActivation ? stagingActivationIssues(quarter) : quarterIssues(quarter, status);
+    if (issues.length) throw new CatalogError(issues[0]);
   }
   entry.status = status;
-  if (makeActive) snapshot.registry.activeCatalog = entry.catalog;
+  if (makeActive) {
+    snapshot.registry.activeCatalog = entry.catalog;
+    if (snapshot.registry.scheduledActivation?.quarterId === quarter.id) delete snapshot.registry.scheduledActivation;
+  }
+}
+
+const chileCalendar = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "America/Santiago", year: "numeric", month: "2-digit", day: "2-digit",
+});
+
+export function chileDate(now = new Date()) {
+  const parts = Object.fromEntries(chileCalendar.formatToParts(now).map(({ type, value }) => [type, value]));
+  return [parts.year, parts.month, parts.day].join("-");
+}
+
+function scheduleQuarter(snapshot, quarter, date, { allowTestActivation }) {
+  const { registry } = snapshot;
+  if (date === "") {
+    if (registry.scheduledActivation?.quarterId === quarter.id) delete registry.scheduledActivation;
+    return;
+  }
+  asDate(date, "La fecha de activación");
+  const entry = registry.quarters.find(item => item.id === quarter.id);
+  if (allowTestActivation && entry.status === "draft") {
+    const issues = stagingActivationIssues(quarter);
+    if (issues.length) throw new CatalogError(issues[0]);
+    entry.status = "published";
+  }
+  requireCondition(entry.status === "published", "Deja el trimestre listo para publicar antes de programar su vigencia.");
+  requireCondition(entry.catalog !== registry.activeCatalog, "Este trimestre ya está vigente.");
+  registry.scheduledActivation = { quarterId: quarter.id, date };
+}
+
+export function applyDueActivation(snapshot, now = new Date(), options = {}) {
+  const schedule = snapshot.registry.scheduledActivation;
+  if (!schedule || !Number.isFinite(timestampFor(schedule.date)) || schedule.date > chileDate(now)) return null;
+  const entry = snapshot.registry.quarters.find(quarter => quarter.id === schedule.quarterId);
+  requireCondition(entry?.status === "published", "El trimestre programado debe estar publicado.");
+  return applyChange(snapshot, "quarter.activate", { quarterId: schedule.quarterId }, options);
 }
 
 function validatedReference(value, name) {
@@ -329,6 +403,14 @@ function publicSource(value) {
     source.sha256 = hash.startsWith("sha256:") ? hash : `sha256:${hash}`;
     requireCondition(sha256Pattern.test(source.sha256), "El checksum de procedencia no es válido.");
   }
+  if (input.fingerprints !== undefined) {
+    const fingerprints = asObject(input.fingerprints, "La revisión de importación");
+    const allowed = ["title", "body", "author", "authorBio", "verse", "date", "lessonTitle"];
+    requireCondition(Object.entries(fingerprints).every(([name, hash]) => allowed.includes(name) &&
+      typeof hash === "string" && sha256Pattern.test(hash)), "Hay una huella de revisión inválida.");
+    source.fingerprints = { ...fingerprints };
+  }
+  if (input.printedDate !== undefined) source.printedDate = asString(input.printedDate, "La fecha impresa", { max: 190 });
   if (input.language !== undefined) source.language = asString(input.language, "El idioma", { max: 25 });
   if (input.location !== undefined) source.location = asString(input.location, "La ubicación de origen", { max: 500 });
   if (input.file || input.filename) {
@@ -347,12 +429,14 @@ function publicSource(value) {
   return source;
 }
 
-function updateDay(lesson, day, data) {
+function updateDay(quarter, lesson, day, data) {
   cloneChangedText(day, data, {
     title: ["El título del día", 180], subtitle: ["El subtítulo", 500, true],
     contentMarkdown: ["El texto de lectura", 100000, true],
     fridayReadingAnchor: ["La invitación a leer", 2000, true],
+    imageAlt: ["El texto alternativo de la lectura", 180, true],
   });
+  updatePicture(day, data, "image", quarter.id, lesson.id + "-" + day.id);
   if (Object.hasOwn(data, "date")) {
     const date = asDate(data.date);
     requireCondition(date.getUTCDay() === (days.findIndex(([id]) => id === day.id) + 6) % 7,
@@ -369,7 +453,58 @@ function updateDay(lesson, day, data) {
     ])).values()];
   }
   setKeyVerse(day, data);
+  updateReadingImages(quarter.id, day, day.contentMarkdown, data.readingImages);
   if (Object.hasOwn(data, "contentSource")) day.contentSource = publicSource(data.contentSource);
+}
+
+function managedImageAsset(quarterId, slot, value) {
+  const asset = asObject(value, "La imagen adjunta");
+  requireCondition(asset.kind === "image", "El archivo debe ser una imagen PNG, JPG, GIF o WebP.");
+  const name = asString(asset.name, "El nombre del archivo", { max: 220 });
+  const extension = imageExtensions.find(item => name.toLowerCase().endsWith(item));
+  requireCondition(extension, "Usa una imagen PNG, JPG, GIF o WebP.");
+  requireCondition(sha256Pattern.test(asset.sha256), "Falta una huella válida para la imagen.");
+  const sizeBytes = asNumber(asset.sizeBytes, "El tamaño de la imagen", 1, 32 * 1024 * 1024);
+  const url = `/images/editorial/${quarterId}/${slot}-${asset.sha256.slice(7, 19)}${extension}`;
+  return { url, sha256: asset.sha256, sizeBytes, kind: "image", name, cmsManaged: true, storage: "local" };
+}
+
+function updatePicture(target, input, key, namespace, slot) {
+  const assetKey = key + "Asset";
+  if (Object.hasOwn(input, key)) {
+    const url = asLink(input[key], { image: true, optional: true, name: "La dirección de la imagen" });
+    target[key] = url;
+    if (target[assetKey]?.url !== url) delete target[assetKey];
+  }
+  if (Object.hasOwn(input, assetKey)) {
+    const asset = managedImageAsset(namespace, slot, input[assetKey]);
+    target[key] = asset.url;
+    target[assetKey] = asset;
+  }
+}
+
+function updateReadingImages(quarterId, reading, text, value) {
+  if (value === undefined && !reading.readingImages) return;
+  const ids = readingImageIds(text);
+  const images = value === undefined ? reading.readingImages : asArray(value, 40, "Las imágenes de la lectura").map(input => {
+    const entry = asObject(input, "La imagen de la lectura");
+    const id = asString(entry.id, "La ubicación de la imagen", { max: 20 });
+    requireCondition(/^imagen-[1-9]\d*$/.test(id), "La ubicación de la imagen no es válida.");
+    const name = asString(entry.name, "El nombre de la imagen", { max: 180 }).split(/[\\/]/).at(-1);
+    return { id, name, ...(entry.asset && { asset: managedImageAsset(quarterId, "lectura", entry.asset) }) };
+  });
+  requireCondition(new Set(images.map(image => image.id)).size === images.length, "Hay imágenes repetidas en la misma ubicación.");
+  const remaining = images.filter(image => ids.has(image.id));
+  if (remaining.length) reading.readingImages = remaining;
+  else delete reading.readingImages;
+}
+
+function attachReadingImage(quarter, data) {
+  const lesson = data.lessonId ? getLesson(quarter, data.lessonId) : undefined;
+  const reading = lesson ? getDay(lesson, data.dayId) : quarter.introduction;
+  const entry = reading?.readingImages?.find(item => item.id === data.imageId);
+  requireCondition(entry, "La imagen ya no forma parte de esta lectura. Abre de nuevo la ficha.");
+  entry.asset = managedImageAsset(quarter.id, "lectura", data.asset);
 }
 
 function upsertReading(quarter, data) {
@@ -394,7 +529,9 @@ function upsertReading(quarter, data) {
 }
 
 function resourceCollections(quarter) {
-  return [quarter.resources ?? [], ...quarter.lessons.map(lesson => lesson.resources ?? [])];
+  return [quarter.resources ?? [], ...quarter.lessons.flatMap(lesson => [
+    lesson.resources ?? [], ...lesson.days.map(day => day.resources ?? []),
+  ])];
 }
 
 function resourceList(quarter) {
@@ -490,7 +627,57 @@ function approvedSource(quarter, value) {
   return { kind: "url", url, provider: hostname, providerUrl: `https://${hostname}/` };
 }
 
-function upsertResource(quarter, data) {
+function setLibraryCollections(quarter, data) {
+  const ids = new Set();
+  const names = new Set();
+  quarter.libraryCollections = asArray(data, 24, "Las colecciones").map(value => {
+    const item = asObject(value, "La colección");
+    const id = asString(item.id, "El identificador de la colección", { max: 64 });
+    requireCondition(/^[a-z0-9][a-z0-9-]*$/.test(id) && !ids.has(id), "Cada colección necesita un identificador único.");
+    const name = asString(item.name, "El nombre de la colección", { max: 80 });
+    const normalized = name.normalize("NFC").toLocaleLowerCase("es");
+    requireCondition(!names.has(normalized), "Cada colección necesita un nombre distinto.");
+    ids.add(id);
+    names.add(normalized);
+    return { id, name, visible: item.visible === undefined ? true : asBoolean(item.visible, "La visibilidad") };
+  });
+  for (const resource of resourceList(quarter)) {
+    if (resource.collectionId && !ids.has(resource.collectionId)) delete resource.collectionId;
+  }
+}
+
+function matchesPlacement(first, second) {
+  return first.surface === second.surface && first.lessonNumber === second.lessonNumber &&
+    first.dayId === second.dayId && first.widgetId === second.widgetId;
+}
+
+function resourcePlacements(quarter, value, widgets, previous = []) {
+  const placements = new Map();
+  for (const item of asArray(value, 32, "Las ubicaciones")) {
+    const place = asObject(item, "La ubicación");
+    const surface = asOption(place.surface, ["library", "study"], "El lugar de publicación");
+    const { lessonNumber, dayId } = place;
+    const widgetId = place.widgetId == null || place.widgetId === "" ? undefined
+      : asString(place.widgetId, "El widget", { max: 64 });
+    if (surface === "library") {
+      requireCondition(lessonNumber == null && dayId == null && !widgetId, "La biblioteca reúne los materiales del trimestre.");
+    }
+    const lesson = lessonNumber == null ? undefined : quarter.lessons.find(item => item.number === lessonNumber);
+    requireCondition(lessonNumber == null || lesson, "La lección de una ubicación no existe.");
+    requireCondition(dayId == null || lesson?.days.some(day => day.id === dayId),
+      "El día elegido debe pertenecer a la lección de esa ubicación.");
+    const entry = { surface, ...(lesson && { lessonNumber }), ...(dayId != null && { dayId }), ...(widgetId && { widgetId }) };
+    if (widgetId) {
+      const widget = widgets.find(item => item.id === widgetId && item.type === "materials");
+      const valid = widget && (!widget.quarterId || widget.quarterId === quarter.id) && (!widget.dayId || !dayId || widget.dayId === dayId);
+      requireCondition(valid || previous.some(item => matchesPlacement(item, entry)), "Selecciona un widget de materiales disponible en ese destino.");
+    }
+    placements.set([surface, lessonNumber ?? "", dayId ?? "", widgetId ?? ""].join("/"), entry);
+  }
+  return [...placements.values()];
+}
+
+function upsertResource(quarter, data, widgets) {
   const { collection, resource: existing } = getResource(quarter, data.id);
   requireCondition(data.id == null || existing, "El recurso seleccionado no existe.");
   const role = data.role ?? existing?.role;
@@ -501,7 +688,24 @@ function upsertResource(quarter, data) {
   cloneChangedText(next, data, {
     description: ["La descripción", 2000, true],
     duration: ["La duración", 40, true],
+    collection: ["El nombre de la colección", 80, true],
+    thumbnailAlt: ["El texto alternativo de la imagen", 180, true],
   });
+  if (Object.hasOwn(data, "collectionId")) {
+    const id = asString(data.collectionId ?? "", "La colección", { max: 64, optional: true });
+    requireCondition(!id || quarter.libraryCollections?.some(collection => collection.id === id), "Selecciona una colección de este trimestre.");
+    if (id) next.collectionId = id;
+    else delete next.collectionId;
+  }
+  if (Object.hasOwn(data, "thumbnail")) {
+    const image = asLink(data.thumbnail, { optional: true, image: true, name: "La imagen del recurso" });
+    if (image) next.thumbnail = image;
+    else delete next.thumbnail;
+  }
+  if (Object.hasOwn(data, "placements")) {
+    if (data.placements === null) delete next.placements;
+    else next.placements = resourcePlacements(quarter, data.placements, widgets, existing?.placements);
+  }
   const lessonNumber = Object.hasOwn(data, "lessonNumber") ? data.lessonNumber : existing?.lessonNumber;
   const dayId = Object.hasOwn(data, "dayId") ? data.dayId : existing?.dayId;
   const lesson = lessonNumber == null || lessonNumber === "" ? undefined : quarter.lessons.find(item => item.number === lessonNumber);
@@ -525,6 +729,7 @@ function upsertResource(quarter, data) {
     next.source = data.sourceUrl
       ? { ...approvedSource(quarter, data.sourceUrl), currentChecksum: asset.sha256 }
       : { kind: "manual", lastImportedChecksum: asset.sha256 };
+    if (!data.sourceUrl && asset.originUrl) next.source.originUrl = asLink(asset.originUrl, { local: false, name: "El origen de la lectura" });
     const attribution = credit ?? existing?.source?.credit;
     if (attribution) next.source.credit = attribution;
     if (type === "attachment") next.originalName = asString(asset.originalName ?? asset.name, "El nombre del adjunto", { max: 220 }).split(/[\\/]/).at(-1);
@@ -549,7 +754,8 @@ function upsertResource(quarter, data) {
     }
     next.storage = "external";
     next.external = true;
-    next.source = { ...source, ...(credit ? { credit } : {}) };
+    next.source = { ...source, ...(credit ? { credit } : {}),
+      ...(data.editorSelected === true && ["daily-audio", "weekly-presentation"].includes(role) && { editorSelected: true }) };
     delete next.cmsManaged;
     delete next.checksum;
     delete next.sizeBytes;
@@ -576,16 +782,31 @@ function removeResource(quarter, id) {
   refreshAudioSlot(quarter, resource);
 }
 
+function snapshotImages(snapshot) {
+  const siteAssets = siteImageSlots(snapshot.site).map(({ item, key }) => item[key + "Asset"]);
+  return [...siteAssets, ...Object.values(snapshot.quarters).flatMap(({ coverImageAsset, introduction, lessons }) => [
+    coverImageAsset, introduction?.imageAsset, ...(introduction?.readingImages ?? []).map(image => image.asset),
+    ...lessons.flatMap(lesson => [
+      lesson.imageAsset, ...lesson.days.flatMap(day => [day.imageAsset, ...(day.readingImages ?? []).map(image => image.asset)]),
+    ]),
+  ])].filter(Boolean);
+}
+
 export function resourceAssetUrls(snapshot) {
-  return Object.values(snapshot.quarters).flatMap(resourceList)
+  const resources = Object.values(snapshot.quarters).flatMap(resourceList)
     .filter(resource => resource.cmsManaged && resource.storage === "local")
     .map(resource => ({ url: resource.url, sha256: resource.checksum }));
+  const images = snapshotImages(snapshot).filter(asset => asset.cmsManaged && asset.storage === "local")
+    .map(asset => ({ url: asset.url, sha256: asset.sha256 }));
+  return [...new Map([...resources, ...images].map(asset => [asset.url, asset])).values()];
 }
 
 export function localResourceUrls(snapshot) {
-  return Object.values(snapshot.quarters).flatMap(resourceList)
+  const resources = Object.values(snapshot.quarters).flatMap(resourceList)
     .filter(resource => resource.storage === "local")
     .map(resource => resource.url);
+  const images = snapshotImages(snapshot).filter(asset => asset.storage === "local").map(asset => asset.url);
+  return [...new Set([...resources, ...images])];
 }
 
 function updateNavigation(site, input) {
@@ -605,10 +826,12 @@ function updateNavigation(site, input) {
       ...(href.startsWith("https://") ? { external: true } : {}),
       ...(item.visible !== undefined ? { visible: asBoolean(item.visible, "Visibilidad") } : {}),
       ...(item.mobile !== undefined ? { mobile: asBoolean(item.mobile, "Visibilidad móvil") } : {}),
+      ...(item.desktop !== undefined ? { desktop: asBoolean(item.desktop, "Visibilidad en escritorio") } : {}),
+      ...(item.mobileMenu !== undefined ? { mobileMenu: asBoolean(item.mobileMenu, "Visibilidad en el menú móvil") } : {}),
     };
   });
-  requireCondition(navigation.some(item => item.section === "home" && item.visible !== false && item.href === "/"),
-    "El menú necesita un enlace visible a Inicio (/).");
+  requireCondition(navigation.some(item => item.section === "home" && item.visible !== false && item.href === "/"
+    && item.desktop !== false && item.mobileMenu !== false), "El menú necesita un enlace a Inicio (/) en escritorio y móvil.");
   site.navigation = navigation;
 }
 
@@ -638,8 +861,114 @@ function updateWidgets(site, snapshot, input) {
   });
 }
 
+function updateAppearance(site, data) {
+  const input = asObject(data, "La apariencia");
+  const appearance = { ...site.appearance };
+  cloneChangedText(appearance, input, { sidebarHeading: ["El título de los banners", 120, true] });
+  if (Object.hasOwn(input, "brand")) {
+    const brand = asObject(input.brand, "La marca");
+    appearance.brand = { ...appearance.brand };
+    cloneChangedText(appearance.brand, brand, {
+      name: ["El nombre de la marca", 100], tagline: ["El lema", 160, true],
+    });
+    updatePicture(appearance.brand, brand, "logo", "site", "logo");
+  }
+  if (Object.hasOwn(input, "header")) {
+    appearance.header = { ...appearance.header };
+    updatePicture(appearance.header, asObject(input.header, "La cabecera"), "image", "site", "cabecera");
+  }
+  if (Object.hasOwn(input, "sidebarBanners")) {
+    const ids = new Set();
+    appearance.sidebarBanners = asArray(input.sidebarBanners, 12, "Los banners").map(value => {
+      const banner = asObject(value, "El banner");
+      const id = asString(banner.id, "El identificador del banner", { max: 64 });
+      requireCondition(/^[a-z0-9][a-z0-9-]*$/.test(id) && !ids.has(id), "Cada banner debe tener un identificador único.");
+      ids.add(id);
+      const href = asLink(banner.href, { name: "El enlace del banner" });
+      requireCondition(!/^\/(?:admin|vista-editorial)(?:[/?#]|$)/i.test(href), "Selecciona un destino público para el banner.");
+      const previous = appearance.sidebarBanners?.find(item => item.id === id);
+      const fields = {
+        id, href, title: asString(banner.title, "El título", { max: 100 }),
+        description: asString(banner.description ?? "", "El subtítulo", { optional: true, max: 160 }),
+        image: previous?.image,
+        ...(previous?.imageAsset && { imageAsset: previous.imageAsset }),
+        alt: asString(banner.alt ?? "", "El texto alternativo", { optional: true, max: 180 }),
+        ...(banner.play !== undefined && { play: asBoolean(banner.play, "El icono de video") }),
+        ...(banner.visible !== undefined && { visible: asBoolean(banner.visible, "La visibilidad del banner") }),
+      };
+      updatePicture(fields, banner, "image", "site", "banner-" + id);
+      requireCondition(fields.image, "Agrega la imagen del banner.");
+      return fields;
+    });
+  }
+  if (Object.hasOwn(input, "library")) {
+    const library = asObject(input.library, "La portada de la biblioteca");
+    appearance.library = { ...appearance.library };
+    cloneChangedText(appearance.library, library, {
+      title: ["El título de la biblioteca", 120], eyebrow: ["La etiqueta de la biblioteca", 120, true],
+      subtitle: ["La descripción de la biblioteca", 320, true], materialsTitle: ["El título de los materiales", 120],
+      emptyLabel: ["El texto sin materiales", 180], imageAlt: ["El texto alternativo de la portada", 180, true],
+    });
+    updatePicture(appearance.library, library, "image", "site", "biblioteca");
+  }
+  if (Object.hasOwn(input, "archive")) {
+    const archive = asObject(input.archive, "El archivo de trimestres");
+    appearance.archive = { ...appearance.archive };
+    cloneChangedText(appearance.archive, archive, {
+      title: ["El título del archivo", 120], description: ["La descripción del archivo", 300, true],
+    });
+  }
+  site.appearance = appearance;
+}
+
+function updateBeliefs(site, input) {
+  const data = asObject(input, "La presentación de las creencias");
+  const beliefs = {};
+  cloneChangedText(beliefs, data, {
+    title: ["El título de las creencias", 120], eyebrow: ["La etiqueta de las creencias", 100, true],
+    description: ["La presentación de las creencias", 600, true], creditLabel: ["El crédito del corpus", 120, true],
+    editionLabel: ["El nombre de la edición", 120, true],
+  });
+  for (const key of ["creditUrl", "editionUrl"]) {
+    if (Object.hasOwn(data, key)) beliefs[key] = asLink(data[key], { local: false, optional: true, name: "El enlace de procedencia" });
+  }
+  if (Object.hasOwn(data, "categories")) {
+    const ids = new Set();
+    beliefs.categories = asArray(data.categories, beliefCatalog.categories.length, "Las categorías").map(value => {
+      const entry = asObject(value, "La categoría");
+      requireCondition(beliefCatalog.categories.some(category => category.id === entry.id) && !ids.has(entry.id), "La categoría debe existir y ser única.");
+      ids.add(entry.id);
+      const category = { id: entry.id };
+      cloneChangedText(category, entry, { title: ["La etiqueta de la categoría", 120, true], alt: ["El texto alternativo", 180, true] });
+      if (Object.hasOwn(entry, "image")) category.image = asLink(entry.image, { image: true, optional: true, name: "La imagen de la categoría" });
+      return category;
+    });
+  }
+  if (Object.hasOwn(data, "cards")) {
+    const slugs = new Set();
+    beliefs.cards = asArray(data.cards, beliefCatalog.beliefs.length, "Las fichas").map(value => {
+      const entry = asObject(value, "La ficha");
+      requireCondition(beliefCatalog.beliefs.some(belief => belief.slug === entry.slug) && !slugs.has(entry.slug), "La ficha de creencia debe existir y ser única.");
+      slugs.add(entry.slug);
+      const card = { slug: entry.slug };
+      cloneChangedText(card, entry, { title: ["El título de la ficha", 180, true], summary: ["El resumen de la ficha", 1000, true] });
+      return card;
+    });
+  }
+  site.beliefs = beliefs;
+}
+
 function updateSite(snapshot, data) {
   const { site } = snapshot;
+  if (Object.hasOwn(data, "appearance")) updateAppearance(site, data.appearance);
+  if (Object.hasOwn(data, "beliefs")) updateBeliefs(site, data.beliefs);
+  if (Object.hasOwn(data, "readers")) {
+    site.readers = { ...site.readers };
+    cloneChangedText(site.readers, asObject(data.readers, "Los lectores"), {
+      bibleCredit: ["El crédito del lector bíblico", 240, true], commentaryCredit: ["El crédito del comentario", 240, true],
+      articleCredit: ["El crédito de los artículos", 240, true],
+    });
+  }
   if (Object.hasOwn(data, "navigation")) updateNavigation(site, data.navigation);
   if (Object.hasOwn(data, "theme")) {
     const theme = asObject(data.theme, "La apariencia");
@@ -654,12 +983,15 @@ function updateSite(snapshot, data) {
   if (Object.hasOwn(data, "widgets")) updateWidgets(site, snapshot, data.widgets);
   if (Object.hasOwn(data, "seo")) {
     const seo = asObject(data.seo, "Los metadatos");
-    cloneChangedText(site.seo, seo, { title: ["El nombre del sitio", 96], description: ["La descripción", 255, true] });
-    if (Object.hasOwn(seo, "image")) site.seo.image = asLink(seo.image, { image: true, optional: true, name: "La imagen de portada social" });
+    cloneChangedText(site.seo, seo, { title: ["El nombre del sitio", 96], description: ["La descripción", 255, true],
+      imageAlt: ["El texto alternativo de la imagen social", 180, true] });
+    updatePicture(site.seo, seo, "image", "site", "social");
+    updatePicture(site.seo, seo, "favicon", "site", "favicon");
   }
   if (Object.hasOwn(data, "footer")) {
     const footer = asObject(data.footer, "El pie de página");
-    cloneChangedText(site.footer, footer, { brand: ["La marca", 100], credits: ["Los créditos", 180, true] });
+    cloneChangedText(site.footer, footer, { brand: ["La marca", 100], credits: ["Los créditos", 180, true],
+      featuredTitle: ["El título de los enlaces destacados", 120] });
     if (Object.hasOwn(footer, "links")) {
       site.footer.links = asArray(footer.links, 16, "Los enlaces destacados").map(value => {
         const link = asObject(value, "El enlace destacado");
@@ -676,7 +1008,57 @@ function updateSite(snapshot, data) {
   }
 }
 
-export function applyChange(snapshot, action, input) {
+function indexSourceAddress(quarter, address, extraHosts) {
+  const url = new URL(address);
+  requireCondition(![...url.searchParams.keys()].some(key => /(?:token|secret|password|credential|signature|authorization|api.?key)/i.test(key)),
+    "Usa una dirección pública que no lleve claves ni credenciales.");
+  url.hash = "";
+  allowResourceHost(quarter, url.hostname);
+  if (url.hostname === "github.com") {
+    allowResourceHost(quarter, "api.github.com");
+    allowResourceHost(quarter, "raw.githubusercontent.com");
+  }
+  for (const host of extraHosts) allowResourceHost(quarter, host);
+  return url.href;
+}
+
+function setReviewSource(quarter, data) {
+  const settings = quarter.resourceAutomation ??= { schemaVersion: 1, maxDownloadBytes: 50_000_000 };
+  const sources = settings.reviewSources ??= [];
+  const id = asString(data.id, "El identificador de la fuente", { max: 64 });
+  requireCondition(/^[a-z0-9][a-z0-9-]*$/.test(id), "El identificador de la fuente no es válido.");
+  const index = sources.findIndex(source => source.id === id);
+  if (data.remove === true) {
+    requireCondition(index >= 0, "Esta fuente ya no está configurada.");
+    sources.splice(index, 1);
+    if (settings.reviewSourceResults) delete settings.reviewSourceResults[id];
+    return;
+  }
+  requireCondition(index >= 0 || sources.length < 16, "Este trimestre admite hasta 16 fuentes de revisión de texto.");
+  const name = asString(data.name, "El nombre de la fuente", { max: 120 });
+  const type = asOption(data.type, ["lesson", "reading"], "El tipo de fuente");
+  const extraHosts = [...new Set(asArray(data.extraHosts ?? [], 8, "Los dominios adicionales").map(asHost))];
+  const url = indexSourceAddress(quarter, asLink(data.url, { local: false, name: "El enlace de la fuente" }), extraHosts);
+  const scopeInput = asObject(data.scope ?? {}, "El alcance de la fuente");
+  const scope = {};
+  if (scopeInput.lessonId) scope.lessonId = getLesson(quarter, scopeInput.lessonId).id;
+  if (scopeInput.dayId) {
+    requireCondition(scope.lessonId, "Elige la lección del día que se va a vigilar.");
+    scope.dayId = getDay(getLesson(quarter, scope.lessonId), scopeInput.dayId).id;
+  }
+  const mode = asOption(data.mode, ["manual", "automatic"], "La forma de revisión");
+  const enabled = data.enabled === undefined ? true : asBoolean(data.enabled, "La actividad de la fuente");
+  const next = { id, name, type, url, scope, mode, enabled, extraHosts };
+  const prior = sources[index];
+  if (prior && settings.reviewSourceResults && (
+    prior.url !== next.url || prior.type !== next.type || JSON.stringify(prior.scope) !== JSON.stringify(next.scope) ||
+    JSON.stringify(prior.extraHosts ?? []) !== JSON.stringify(extraHosts)
+  )) delete settings.reviewSourceResults[id];
+  if (prior) sources[index] = next;
+  else sources.push(next);
+}
+
+export function applyChange(snapshot, action, input, options = {}) {
   const data = asObject(input, "La edición");
   const next = structuredClone(snapshot);
   if (action === "year.create") {
@@ -696,26 +1078,37 @@ export function applyChange(snapshot, action, input) {
   const quarter = getQuarter(next, data.quarterId);
   switch (action) {
     case "quarter.update": updateQuarter(quarter, data); break;
-    case "quarter.status": updateQuarterStatus(next, quarter, data); break;
+    case "quarter.status": updateQuarterStatus(next, quarter, data, options); break;
+    case "quarter.activate": updateQuarterStatus(next, quarter, { status: "published", active: true }, options); break;
+    case "quarter.schedule": scheduleQuarter(next, quarter, data.date, options); break;
     case "lesson.update": {
       const lesson = getLesson(quarter, data.lessonId);
       cloneChangedText(lesson, data, {
         title: ["El título de la lección", 180], summary: ["El resumen", 8000, true], dateRange: ["El período", 120],
+        imageAlt: ["El texto alternativo de la carátula", 180, true],
       });
       if (Object.hasOwn(data, "image")) {
         const image = asLink(data.image, { optional: true, image: true, name: "La imagen de la lección" });
         if (image) lesson.image = image;
         else delete lesson.image;
+        delete lesson.imageAsset;
+      }
+      if (Object.hasOwn(data, "imageAsset")) {
+        lesson.imageAsset = managedImageAsset(quarter.id, `leccion-${String(lesson.number).padStart(2, "0")}`, data.imageAsset);
+        lesson.image = lesson.imageAsset.url;
       }
       break;
     }
     case "day.update": {
       const lesson = getLesson(quarter, data.lessonId);
-      updateDay(lesson, getDay(lesson, data.dayId), data);
+      updateDay(quarter, lesson, getDay(lesson, data.dayId), data);
       break;
     }
+    case "reading-image.attach": attachReadingImage(quarter, data); break;
     case "reading.upsert": upsertReading(quarter, data); break;
-    case "resource.upsert": upsertResource(quarter, data); break;
+    case "library.collections": setLibraryCollections(quarter, data.collections); break;
+    case "resource.upsert": upsertResource(quarter, data, next.site.widgets ?? []); break;
+    case "resource.review-source": setReviewSource(quarter, data); break;
     case "resource.remove": removeResource(quarter, data.id); break;
     case "resource.host.allow": allowResourceHost(quarter, data.host); break;
     case "resource.index": {
@@ -724,13 +1117,9 @@ export function applyChange(snapshot, action, input) {
       const settings = quarter.resourceAutomation ??= { schemaVersion: 1, maxDownloadBytes: 50_000_000 };
       const sources = settings.sourceIndexes ??= {};
       if (url) {
-        const host = new URL(url).hostname;
-        allowResourceHost(quarter, host);
-        if (host === "github.com") {
-          allowResourceHost(quarter, "api.github.com");
-          allowResourceHost(quarter, "raw.githubusercontent.com");
-        }
-        sources[type] = { url };
+        const extraHosts = [...new Set(asArray(data.extraHosts ?? sources[type]?.extraHosts ?? [], 8, "Los dominios adicionales").map(asHost))];
+        const mode = data.mode === undefined ? sources[type]?.mode : asOption(data.mode, ["automatic", "manual"], "La forma de revisión");
+        sources[type] = { url: indexSourceAddress(quarter, url, extraHosts), ...(mode && { mode }), ...(extraHosts.length && { extraHosts }) };
       } else {
         delete sources[type];
       }
@@ -741,10 +1130,9 @@ export function applyChange(snapshot, action, input) {
   return next;
 }
 
-function quarterIssues(quarter, status) {
-  if (status === "draft") return [];
+function quarterIssues(quarter, _status, { allowIncomplete = false, verifyDates = !allowIncomplete } = {}) {
   const issues = [];
-  if (!quarter.title?.trim() || !quarter.description?.trim() || !quarter.dateRange?.trim()) {
+  if (!allowIncomplete && (!quarter.title?.trim() || !quarter.description?.trim() || !quarter.dateRange?.trim())) {
     issues.push(`${quarter.id}: completa el título, el período y la introducción del trimestre.`);
   }
   if (quarter.lessons.length < 13 || quarter.lessons.length > 14) {
@@ -753,37 +1141,62 @@ function quarterIssues(quarter, status) {
   let previousDate;
   for (const lesson of quarter.lessons) {
     const label = `${quarter.id} · Lección ${lesson.number}`;
-    if (!lesson.title?.trim() || /^Lección \d+$/i.test(lesson.title)) issues.push(`${label}: agrega un título.`);
     if (lesson.days.length !== 7 || lesson.days.some((day, index) => day.id !== days[index][0])) {
       issues.push(`${label}: deben existir los siete días de sábado a viernes.`);
     }
-    const missing = lesson.days.filter(day => !day.title?.trim() || !day.contentMarkdown?.trim()).map(day => day.dayName);
-    if (missing.length) issues.push(`${label}: falta contenido en ${missing.join(", ")}.`);
+    if (!allowIncomplete) {
+      if (!lesson.title?.trim() || /^Lección \d+$/i.test(lesson.title)) issues.push(`${label}: agrega un título.`);
+      const missing = lesson.days.filter(day => !day.title?.trim() || !day.contentMarkdown?.trim()).map(day => day.dayName);
+      if (missing.length) issues.push(`${label}: falta contenido en ${missing.join(", ")}.`);
+    }
     for (const day of lesson.days) {
       const date = timestampFor(day.date);
-      if (!Number.isFinite(date) || (previousDate !== undefined && date !== previousDate + 86_400_000)) {
+      if (verifyDates && (!Number.isFinite(date) || (previousDate !== undefined && date !== previousDate + 86_400_000))) {
         issues.push(`${label}: revisa la continuidad de la fecha de ${day.dayName}.`);
       }
       previousDate = Number.isFinite(date) ? date : undefined;
     }
     const friday = lesson.days.find(day => day.id === "viernes");
-    if (friday?.fridayReadingAnchor && !friday.contentMarkdown?.split("\n").includes(friday.fridayReadingAnchor)) {
+    if (!allowIncomplete && friday?.fridayReadingAnchor && !friday.contentMarkdown?.split("\n").includes(friday.fridayReadingAnchor)) {
       issues.push(`${label}: la invitación a la lectura del viernes debe coincidir con una línea del texto.`);
     }
   }
   return issues;
 }
 
-export function publicationIssues(snapshot) {
+function stagingActivationIssues(quarter) {
+  const issues = quarterIssues(quarter, "published", { allowIncomplete: true, verifyDates: true });
+  const readable = quarter.description?.trim()
+    || quarter.lessons.some(lesson => lesson.days.some(day => day.contentMarkdown?.trim() || day.contentBlocks?.length));
+  if (!quarter.title?.trim() || !quarter.dateRange?.trim() || !readable) {
+    issues.push(`${quarter.id}: guarda el título, las fechas y al menos una lectura antes de activar.`);
+  }
+  return issues;
+}
+
+export function publicationIssues(snapshot, { allowPartialNonActive = false, allowTestActivation = false } = {}) {
   const { registry, quarters } = snapshot;
   const issues = [];
   const active = registry.quarters.find(entry => entry.catalog === registry.activeCatalog);
   if (!active || active.status !== "published") issues.push("Debe haber un trimestre activo publicado.");
+  const schedule = registry.scheduledActivation;
+  if (schedule !== undefined) {
+    const target = registry.quarters.find(entry => entry.id === schedule?.quarterId);
+    if (!Number.isFinite(timestampFor(schedule?.date)) || target?.status !== "published" || target.id === active?.id) {
+      issues.push("La activación programada debe indicar una fecha y un trimestre publicado distinto del vigente.");
+    }
+  }
   const legacy = registry.quarters.find(entry => entry.id === registry.legacyQuarterId);
   if (!legacy || legacy.status === "draft") issues.push("El trimestre histórico debe seguir disponible para los enlaces existentes.");
   for (const entry of registry.quarters) {
     if (!quarters[entry.id]) issues.push(`${entry.id}: falta su catálogo.`);
-    else issues.push(...quarterIssues(quarters[entry.id], entry.status));
+    else if (!statuses.includes(entry.status)) issues.push(`${entry.id}: el estado del trimestre no es válido.`);
+    else if (allowTestActivation && (entry === active || entry.id === schedule?.quarterId)) {
+      issues.push(...stagingActivationIssues(quarters[entry.id]));
+    } else issues.push(...quarterIssues(quarters[entry.id], entry.status, {
+      allowIncomplete: entry.status === "draft" || allowPartialNonActive
+        && entry.catalog !== registry.activeCatalog && entry.id !== schedule?.quarterId,
+    }));
   }
   return issues;
 }

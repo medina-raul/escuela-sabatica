@@ -30,6 +30,7 @@ export type ResourceSource =
       providerUrl?: string;
       credit?: string;
       currentChecksum?: string;
+      editorSelected?: boolean;
     }
   | {
       kind: "manual";
@@ -41,6 +42,10 @@ export type ResourceSource =
       credit?: string;
     };
 
+export type ResourcePlacement =
+  | { surface: "library" }
+  | { surface: "study"; lessonNumber?: number; dayId?: string; widgetId?: string };
+
 export type Resource = {
   id: string;
   type: ResourceType;
@@ -48,8 +53,12 @@ export type Resource = {
   description?: string;
   url: string;
   duration?: string;
+  placements?: ResourcePlacement[];
+  collection?: string;
+  collectionId?: string;
   fileSize?: string;
   thumbnail?: string;
+  thumbnailAlt?: string;
   external?: boolean;
   role: ResourceRole;
   lessonNumber?: number;
@@ -113,8 +122,40 @@ export type TeacherReadingDiscoveryConfig = {
   reviewRequired: boolean;
 };
 
+export type ReviewSourceScope = { lessonId?: string; dayId?: string };
+export type ReviewSource = {
+  id: string;
+  name: string;
+  type: "lesson" | "reading";
+  url: string;
+  mode: "manual" | "automatic";
+  enabled: boolean;
+  scope: ReviewSourceScope;
+  extraHosts?: string[];
+};
+export type ReviewSourceCandidate = {
+  url: string;
+  title: string;
+  kind: "html" | "markdown" | "text" | "pdf" | "document";
+  lessonNumber?: number;
+  lessonId?: string;
+  dayId?: string;
+  target?: "introduction";
+  checksum?: string;
+};
+export type ReviewSourceResult = {
+  state: "ready" | "pending";
+  candidates: ReviewSourceCandidate[];
+  warnings: string[];
+  lastCheckedAt: string;
+  sourceSignature: string;
+};
+
 export type ResourceAutomationConfig = {
   schemaVersion: number;
+  reviewSources?: ReviewSource[];
+  reviewSourceResults?: Record<string, ReviewSourceResult>;
+  sourceIndexes?: Partial<Record<"audio" | "ppt", { url: string; mode?: "automatic" | "manual"; extraHosts?: string[] }>>;
   manifestPath: string;
   allowedSourceHosts: string[];
   maxDownloadBytes: number;

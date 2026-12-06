@@ -6,15 +6,26 @@ import { editorialResourcePath } from "./lib/publication-model.mjs";
 
 const allowedData = /^(?:resource-automation\.json|src\/data\/(?:site-config\.json|quarters\/\d{4}-q[1-4]\.json))$/;
 const allowedAsset = /\.(?:html|pdf|pptx|mp3|mp4|download)$/i;
+const allowedImage = /\.(?:png|jpe?g|gif|webp)$/i;
 const articleTags = new Set(["html", "head", "meta", "title", "body", "article", "h2", "p", "blockquote"]);
 const [base, candidate] = process.argv.slice(2);
+const allowStagingDrafts = process.env.CMS_ALLOW_DRAFT_QUARTERS === "1"
+  && process.env.GITHUB_REPOSITORY === "jsilvacode/escsab-temporal";
 
 function git(...args) {
   return execFileSync("git", args, { maxBuffer: 34 * 1024 * 1024 });
 }
 
+function assetPath(path) {
+  if (!path.startsWith("public/")) return false;
+  const allowed = path.startsWith("public/images/editorial/") ? allowedImage : allowedAsset;
+  if (!allowed.test(path)) return false;
+  try { return editorialResourcePath(path.slice(6)) === path; }
+  catch { return false; }
+}
+
 function blob(ref, path) {
-  if (!allowedData.test(path) && !path.startsWith("public/recursos/")) throw new Error("Ruta no permitida: " + path);
+  if (!allowedData.test(path) && !assetPath(path)) throw new Error("Ruta no permitida: " + path);
   return git("show", ref + ":" + path);
 }
 
@@ -48,8 +59,7 @@ function verify() {
     if (!["000000", "100644"].includes(before) || !["000000", "100644"].includes(after) || !["A", "M", "D"].includes(status)) {
       throw new Error("La publicación incluye un archivo no permitido.");
     }
-    if (!allowedData.test(path) && (!path.startsWith("public/") ||
-        editorialResourcePath(path.slice(6)) !== path || !allowedAsset.test(path))) {
+    if (!allowedData.test(path) && !assetPath(path)) {
       throw new Error("La publicación solo puede editar contenido y materiales: " + path);
     }
     changes.set(path, status);
@@ -58,7 +68,14 @@ function verify() {
   const load = ref => snapshotFromDocuments(path => JSON.parse(blob(ref, path).toString("utf8")));
   const previous = load(base);
   const snapshot = load(candidate);
-  const issues = publicationIssues(snapshot);
+  const message = git("show", "-s", "--format=%B", candidate).toString("utf8");
+  const restoreFrom = /^CMS-Restore-From: ([a-f0-9]{40})$/m.exec(message)?.[1];
+  let restoredPaths = new Set();
+  if (restoreFrom) {
+    git("merge-base", "--is-ancestor", restoreFrom, base);
+    restoredPaths = new Set(localResourceUrls(load(restoreFrom)).map(editorialResourcePath));
+  }
+  const issues = publicationIssues(snapshot, { allowPartialNonActive: allowStagingDrafts, allowTestActivation: allowStagingDrafts });
   if (issues.length) throw new Error(issues.join("\n"));
   if (snapshot.registry.legacyQuarterId !== previous.registry.legacyQuarterId || snapshot.registry.schemaVersion !== previous.registry.schemaVersion) {
     throw new Error("El registro cambió campos que el CMS no puede modificar.");
@@ -67,8 +84,11 @@ function verify() {
   const entries = new Map(snapshot.registry.quarters.map(entry => [entry.catalog, entry]));
   const previousEntries = new Map(previous.registry.quarters.map(entry => [entry.id, entry]));
   for (const entry of snapshot.registry.quarters) {
-    if (entry.status === "draft" && (previousEntries.get(entry.id)?.status !== "draft" || changes.has(entry.catalog))) {
-      throw new Error("Los trimestres en preparación se guardan en el navegador.");
+    const previousEntry = previousEntries.get(entry.id);
+    const changedDraft = entry.status === "draft"
+      && (previousEntry?.status !== "draft" || changes.has(entry.catalog));
+    if (changedDraft && (!allowStagingDrafts || entry.catalog === snapshot.registry.activeCatalog)) {
+      throw new Error("Este sitio no admite la publicación de un trimestre en preparación.");
     }
   }
   const assets = new Map(resourceAssetUrls(snapshot).map(({ url, sha256 }) => [editorialResourcePath(url), sha256]));
@@ -83,6 +103,11 @@ function verify() {
       if (!previousUrls.has(path) || local.has(path)) throw new Error("El recurso eliminado sigue en uso.");
       continue;
     }
+    if (restoredPaths.has(path) && local.has(path) &&
+      git("rev-parse", candidate + ":" + path).equals(git("rev-parse", restoreFrom + ":" + path))) {
+      if (assets.has(path) && checksum(blob(candidate, path)) !== assets.get(path)) throw new Error("La huella publicada no coincide con el archivo restaurado.");
+      continue;
+    }
     const bytes = blob(candidate, path);
     if (!bytes.length || bytes.length > 32 * 1024 * 1024 || checksum(bytes) !== assets.get(path)) {
       throw new Error("Hay un recurso sin registro o con una huella distinta: " + path);
@@ -94,6 +119,11 @@ function verify() {
     } else if (!/^public\/recursos\/\d{4}-q[1-4]\/adjuntos\//.test(path)) {
       throw new Error("Los adjuntos deben servirse exclusivamente como descargas.");
     }
+  }
+  const previousAssets = new Map(resourceAssetUrls(previous).map(({ url, sha256 }) => [editorialResourcePath(url), sha256]));
+  for (const [path, expected] of assets) {
+    if (previousAssets.get(path) === expected || changes.has(path)) continue;
+    if (checksum(blob(candidate, path)) !== expected) throw new Error("El catálogo apunta a un archivo que no coincide: " + path);
   }
   return snapshot;
 }

@@ -5,6 +5,9 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import registry from "./resource-automation.json" with { type: "json" };
 
+const includeDraftQuarters = process.env.VERCEL_ENV !== "production" && process.env.INCLUDE_DRAFT_QUARTERS === "1";
+process.env.INCLUDE_DRAFT_QUARTERS = includeDraftQuarters ? "1" : "0";
+
 const mimeTypes = {
   ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
   ".ppt": "application/vnd.ms-powerpoint",
@@ -17,19 +20,23 @@ export default defineConfig({
     name: "exclude-unpublished-quarter-assets",
     hooks: {
       "astro:build:done": async ({ dir }) => {
-        if (process.env.INCLUDE_DRAFT_QUARTERS === "1") return;
+        if (includeDraftQuarters) return;
         const output = fileURLToPath(dir);
         for (const quarter of registry.quarters) {
           if (quarter.status !== "draft") continue;
           if (!/^\d{4}-q[1-4]$/.test(quarter.id)) throw new Error("Invalid draft quarter id");
           await fs.rm(path.join(output, "recursos", quarter.id), { recursive: true, force: true });
           await fs.rm(path.join(output, "images", quarter.id), { recursive: true, force: true });
+          await fs.rm(path.join(output, "images", "editorial", quarter.id), { recursive: true, force: true });
           await fs.rm(path.join(output, "manifests", `${quarter.id}.json`), { force: true });
         }
       },
     },
   }],
   vite: {
+    define: {
+      "import.meta.env.INCLUDE_DRAFT_QUARTERS": JSON.stringify(includeDraftQuarters ? "1" : "0"),
+    },
     optimizeDeps: {
       include: ["html2pdf.js"],
     },

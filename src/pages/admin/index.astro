@@ -1,14 +1,16 @@
 ---
 import "../../../cms/ui/styles.css";
+const isStagingSite = process.env.INCLUDE_DRAFT_QUARTERS === "1";
 ---
 <!doctype html>
-<html lang="es-CL" data-cms-browser>
+<html lang="es-CL" data-cms-browser data-cms-staging={isStagingSite ? "" : undefined} data-cms-sandbox={process.env.CMS_SANDBOX === "1" ? "" : undefined}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="robots" content="noindex,nofollow" />
     <meta name="color-scheme" content="light" />
-    <title>Administración | Escuela Sabática CL</title>
+    <link rel="icon" href="/favicon.svg" />
+    <title>Administrador del sitio | Escuela Sabática CL</title>
   </head>
   <body>
     <div id="app"><p class="boot" role="status">Cargando el panel editorial…</p></div>

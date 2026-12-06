@@ -10,7 +10,7 @@ import { loadSnapshot } from "./lib/catalog.mjs";
 import { acceptChange, applyImport, createDraft, describeDraft, draftRow, listDrafts, liveSummary, requireDraftEditor, versionCheck, workflow } from "./lib/drafts.mjs";
 import { HttpError, json, originHeaders, readJson, requireCondition } from "./lib/http.mjs";
 import { adventechLessonUrls } from "./lib/ingest.mjs";
-import { approvedHosts, enqueueImport, getJob, listJobs, listSources, normalizeHost, originalForJob, processJob, receiveAsset, receiveImport, retryImport, runSource, saveSource, scheduleSources } from "./lib/jobs.mjs";
+import { approvedHosts, enqueueImport, getJob, listJobs, listSources, normalizeHost, originalForJob, processJob, receiveAsset, receiveImport, retryImport, runSource, saveSource, scheduleSources, validatedTarget } from "./lib/jobs.mjs";
 import { createPublisher } from "./lib/releases.mjs";
 import { openStore } from "./lib/store.mjs";
 
@@ -71,6 +71,16 @@ function requireOwnDraft(user, row) {
 async function serveUi(request, response, path) {
   requireCondition(["GET", "HEAD"].includes(request.method), 405, "Método no permitido.");
   if (path === "/admin") return redirect(response, "/admin/");
+  const fontMatch = path.match(/^\/fonts\/cms\/([a-z0-9-]+\.woff2)$/);
+  if (fontMatch) {
+    const content = await readFile(join(projectRoot, "public", "fonts", "cms", fontMatch[1])).catch(error => {
+      if (error.code === "ENOENT") throw new HttpError(404, "Archivo desconocido.");
+      throw error;
+    });
+    response.writeHead(200, { "Content-Type": "font/woff2", "Content-Length": content.length });
+    response.end(request.method === "HEAD" ? undefined : content);
+    return;
+  }
   let asset = "index.html";
   if (path !== "/admin/") {
     const match = path.match(/^\/admin\/assets\/([a-z0-9-]+\.(?:mjs|css|svg))$/);
@@ -117,19 +127,20 @@ async function handleDraft({ request, response, store, root, publisher, user, se
   }
   if (action === "import" && !id2) {
     requireDraftEditor(user, row);
-    const items = await receiveImport(store, request);
+    const { items, target } = await receiveImport(store, request, JSON.parse(row.snapshot));
     requireDraftEditor(user, draftRow(store, id));
-    return json(response, 202, { job: enqueueImport(store, { draftId: id, userId: user.id, items }) });
+    return json(response, 202, { job: enqueueImport(store, { draftId: id, userId: user.id, items, target }) });
   }
   if (action === "import" && id2 === "adventech" && !subAction) {
     requireDraftEditor(user, row);
     const body = await readJson(request);
+    const target = validatedTarget(JSON.parse(row.snapshot), JSON.stringify(body.target));
     requireCondition(approvedHosts(store).includes("raw.githubusercontent.com"), 422, "Autoriza primero el dominio oficial de Adventech.");
     let urls;
     try { urls = adventechLessonUrls(body); }
     catch (error) { throw new HttpError(422, error.message); }
     const items = urls.map(url => ({ url, name: new URL(url).pathname.split("/").pop(), kind: "adventech", status: "queued" }));
-    return json(response, 202, { job: enqueueImport(store, { draftId: id, userId: user.id, items }) });
+    return json(response, 202, { job: enqueueImport(store, { draftId: id, userId: user.id, items, target }) });
   }
   if (action === "import" && subAction === "apply") {
     row = applyImport(store, user, id, requireId(id2), await readJson(request));

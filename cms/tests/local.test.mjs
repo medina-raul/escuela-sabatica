@@ -102,6 +102,43 @@ test("panel local de extremo a extremo con los dos catálogos y recuperación de
     await change("quarter.create", { year: 2027, quarterNumber: 1, title: "Trimestre futuro privado", startDate: "2027-01-02" });
     await post(`${base}/change`, editor, { version: draft.version, action: "site.update", data: { theme: {} } }, 403);
 
+    const introImageUpload = new FormData();
+    introImageUpload.append("file", new File([Uint8Array.of(0xff, 0xd8, 0xff, 0xd9, 1)], "introduccion.jpg"));
+    const { body: { asset: introImage } } = await post(`${base}/assets`, editor, introImageUpload, 201);
+    assert.equal(introImage.kind, "image");
+    await change("quarter.update", { quarterId: "2026-q4", introduction: { imageAssetId: introImage.id } });
+    const introImageUrl = draft.snapshot.quarters["2026-q4"].introduction.image;
+    assert.match(introImageUrl, /^\/images\/editorial\/2026-q4\/introduccion-[a-f0-9]{12}\.jpg$/);
+
+    const lessonImageUpload = new FormData();
+    lessonImageUpload.append("file", new File([Uint8Array.of(0xff, 0xd8, 0xff, 0xd9, 2)], "leccion.jpg"));
+    const { body: { asset: lessonImage } } = await post(`${base}/assets`, editor, lessonImageUpload, 201);
+    assert.equal(lessonImage.kind, "image");
+    await change("lesson.update", { quarterId: "2026-q4", lessonId: "leccion-01", imageAssetId: lessonImage.id });
+    const lessonImageUrl = draft.snapshot.quarters["2026-q4"].lessons[0].image;
+    assert.match(lessonImageUrl, /^\/images\/editorial\/2026-q4\/leccion-01-[a-f0-9]{12}\.jpg$/);
+
+    const q1 = draft.snapshot.quarters["2027-q1"];
+    const q1Lesson = q1.lessons[0];
+    const weekHtml = ["Sábado", "Domingo", "Lunes", "Martes", "Miércoles", "Jueves", "Viernes"]
+      .map((day, index) => `<article class="card"><h2>${day}</h2><p>${day} de prueba: Juan 3:${16 + index}.</p></article>`).join("");
+    const weekImport = new FormData();
+    weekImport.append("files", new File([`<main><h1>Lección 1 · Prueba</h1>${weekHtml}</main>`], "leccion 1.html"));
+    weekImport.set("target", JSON.stringify({ level: "week", element: "lesson", year: 2027,
+      quarterId: q1.id, lessonId: q1Lesson.id }));
+    const { body: { job: weekJob } } = await post(`${base}/import`, editor, weekImport, 202);
+    await cms.step();
+    const { body: { job: parsedWeek } } = await get(`${base}/import/${weekJob.id}`);
+    assert.equal(parsedWeek.target.element, "lesson");
+    assert.deepEqual(parsedWeek.items[0].result.fragments.map(fragment => fragment.destination?.dayId),
+      ["sabado", "domingo", "lunes", "martes", "miercoles", "jueves", "viernes"]);
+    const fullLessonAssignments = parsedWeek.items[0].result.fragments.map((fragment, index) => ({
+      item: 0, fragment: index, ...fragment.destination,
+    }));
+    ({ body: { draft } } = await post(`${base}/import/${weekJob.id}/apply`, editor,
+      { version: draft.version, assignments: fullLessonAssignments }));
+    assert.ok(draft.snapshot.quarters["2027-q1"].lessons[0].days.every(day => /de prueba/.test(day.contentMarkdown)));
+
     const mixed = new FormData();
     mixed.append("files", new File(["# Lunes\n\nLee Mateo 6:19-7:9."], "lectura.md"));
     mixed.append("files", new File(["<main><h1>Martes</h1><p>Lee Salmos 23:1-3.</p></main>"], "lectura.html"));
@@ -139,6 +176,17 @@ test("panel local de extremo a extremo con los dos catálogos y recuperación de
     await change("resource.upsert", {
       quarterId: "2026-q4", type: "article", role: "general-reading", title: "Artículo de muestra", assetId: articleFile.id,
     });
+
+    // The official catalogue changes weekly. Reserve the simulated pending slots in this draft.
+    const q4 = draft.snapshot.quarters["2026-q4"];
+    const installed = [...(q4.resources ?? []), ...q4.lessons.flatMap(lesson => [
+      ...(lesson.resources ?? []), ...lesson.days.flatMap(day => day.resources ?? []),
+    ])];
+    for (const entry of installed) {
+      const audioSlot = entry.role === "daily-audio" && entry.lessonNumber === 10 && ["jueves", "viernes"].includes(entry.dayId);
+      const presentationSlot = entry.role === "weekly-presentation" && [11, 13].includes(entry.lessonNumber);
+      if (audioSlot || presentationSlot) await change("resource.remove", { quarterId: "2026-q4", id: entry.id });
+    }
 
     const { body: { source } } = await post("sources", editor, {
       name: "Audios semanales", url: nextUrl, draftId: draft.id, purpose: "resource-index",
@@ -182,6 +230,8 @@ test("panel local de extremo a extremo con los dos catálogos y recuperación de
     assert.equal(state.release?.status, "ready", state.release?.error);
     assert.ok(state.release.changes.includes(`public${presentation.url}`));
     assert.ok(state.release.changes.includes(`public${attachment.url}`));
+    assert.ok(state.release.changes.includes(`public${introImageUrl}`));
+    assert.ok(state.release.changes.includes(`public${lessonImageUrl}`));
     assert.ok(!state.release.changes.some(path => path.includes("2027-q1")));
     const previewRedirect = await fetch(new URL(state.release.previewUrl, origin), { headers: { cookie: editor.cookie }, redirect: "manual" });
     assert.equal(previewRedirect.status, 303);
@@ -191,7 +241,12 @@ test("panel local de extremo a extremo con los dos catálogos y recuperación de
     const getPreview = path => fetch(previewOrigin + path, { headers: { cookie: previewCookie } });
     const reading = await getPreview("/trimestres/2026-q4/lecciones/leccion-01/domingo");
     assert.equal(reading.status, 200);
-    assert.match(await reading.text(), /Juan 3:16/);
+    const readingHtml = await reading.text();
+    assert.match(readingHtml, /Juan 3:16/);
+    assert.ok(readingHtml.includes(lessonImageUrl));
+    const quarterHome = await getPreview("/trimestres/2026-q4/");
+    assert.equal(quarterHome.status, 200);
+    assert.match(await quarterHome.text(), new RegExp(introImageUrl.replaceAll("/", "\\/")));
     const historical = await getPreview("/trimestres/2026-q3/");
     assert.equal(historical.status, 200);
     assert.match(await historical.text(), /a los Corintios/);

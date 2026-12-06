@@ -1,3 +1,5 @@
+import { legacyLessonResource, quarterResourceList } from "./resourcePlacements";
+import { readerQuarter } from "./editorialVisibility.mjs";
 import registry from "../../resource-automation.json";
 import type { Lesson, LessonDay, Quarter } from "@app-types/lesson";
 import type { Resource, ResourceRole } from "@app-types/resource";
@@ -12,7 +14,7 @@ export function getQuarter(quarterId = activeQuarterId): Quarter {
   const entry = registry.quarters.find(item => item.id === quarterId);
   const catalog = entry && catalogs[`../data/quarters/${entry.id}.json`]?.default;
   if (!catalog || catalog.id !== quarterId) throw new Error(`Trimestre desconocido: ${quarterId}`);
-  return catalog;
+  return readerQuarter(catalog, entry.status === "draft" || import.meta.env.INCLUDE_DRAFT_QUARTERS === "1");
 }
 
 export function getQuarters(): Quarter[] {
@@ -38,9 +40,8 @@ export function getDay(lessonId: string, dayId: string, quarterId = activeQuarte
 }
 
 export function getAllResources(quarterId = activeQuarterId): Resource[] {
-  const quarter = getQuarter(quarterId);
-  const lessonResources = quarter.lessons.flatMap((lesson) => lesson.resources ?? []);
-  return [...(quarter.resources ?? []), ...lessonResources];
+  const quarter = catalogs[`../data/quarters/${quarterId}.json`]?.default ?? getQuarter(quarterId);
+  return quarterResourceList(quarter);
 }
 
 export function getResource(resourceId: string, quarterId = activeQuarterId): Resource | undefined {
@@ -48,9 +49,7 @@ export function getResource(resourceId: string, quarterId = activeQuarterId): Re
 }
 
 export function getLessonResource(lessonNumber: number, role: ResourceRole, quarterId = activeQuarterId): Resource | undefined {
-  return getAllResources(quarterId).find(
-    (resource) => resource.lessonNumber === lessonNumber && resource.role === role && !!resource.url && resource.url !== "#",
-  );
+  return legacyLessonResource(getAllResources(quarterId), lessonNumber, role);
 }
 
 export function getFridayResource(lessonNumber: number, quarterId = activeQuarterId): Resource | undefined {

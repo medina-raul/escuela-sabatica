@@ -15,7 +15,7 @@ import { randomBytes } from "node:crypto";
 const execute = promisify(execFile);
 const releaseCookie = "es_cms_preview";
 const previewLifetime = 30 * 60 * 1000;
-const allowedReleasePath = /^(?:resource-automation\.json|src\/data\/(?:site-config\.json|cms-years\.json|quarters\/\d{4}-q[1-4]\.json)|public\/(?:resource-manifest\.json|manifests\/\d{4}-q[1-4]\.json|recursos\/\d{4}-q[1-4]\/[A-Za-z0-9._/-]+))$/;
+const allowedReleasePath = /^(?:resource-automation\.json|src\/data\/(?:site-config\.json|cms-years\.json|quarters\/\d{4}-q[1-4]\.json)|public\/(?:resource-manifest\.json|manifests\/\d{4}-q[1-4]\.json|(?:recursos|images\/editorial)\/\d{4}-q[1-4]\/[A-Za-z0-9._/-]+))$/;
 
 function inside(root, relativePath) {
   const absolute = resolve(root, relativePath);
@@ -153,6 +153,49 @@ async function createBundle(workspace, root, original, snapshot, draft, commit, 
   return [...changes.map(item => item.path), ...removedFiles.map(item => `Eliminar: ${item.path}`)];
 }
 
+export async function buildEditorialSite({ root, workspace, original, snapshot, readAsset, previewDrafts = false, revision }) {
+  const projectEntries = ["src", "public", "scripts", "content", "node_modules", "cms", "astro.config.mjs",
+    "tsconfig.json", "package.json", "package-lock.json", "resource-automation.json"];
+  await mkdir(workspace);
+  for (const name of projectEntries) {
+    const source = join(root, name);
+    await access(source);
+    await cp(source, join(workspace, name), {
+      recursive: true, mode: constants.COPYFILE_FICLONE,
+      verbatimSymlinks: true,
+      filter: sourcePath => ![".DS_Store", "__pycache__", ".vite", ".vite-temp", ".astro", ".cache"].includes(sourcePath.split(sep).at(-1)),
+    });
+  }
+  for (const [path, data] of stableFiles(snapshot)) await writeTo(workspace, path, data);
+  for (const path of absentAssets(original, snapshot)) await rm(inside(workspace, path), { force: true });
+  for (const [path, checksum] of expectedAssets(snapshot)) {
+    const local = await readOptional(workspace, path);
+    if (!local || sha256(local) !== checksum) {
+      const bytes = await readAsset(checksum);
+      requireCondition(sha256(bytes) === checksum, 422, "Un archivo no coincide con la huella del borrador.");
+      await writeTo(workspace, path, bytes);
+    }
+  }
+  const baseFiles = snapshotFiles(original);
+  const nextFiles = snapshotFiles(snapshot);
+  for (const entry of snapshot.registry.quarters) {
+    if (entry.status === "draft") continue;
+    const changed = !baseFiles.has(entry.catalog) || sha256(baseFiles.get(entry.catalog)) !== sha256(nextFiles.get(entry.catalog));
+    if (changed) await makeManifest(workspace, entry, `public/manifests/${entry.id}.json`);
+  }
+  const active = snapshot.registry.quarters.find(entry => entry.catalog === snapshot.registry.activeCatalog);
+  await makeManifest(workspace, active, "public/resource-manifest.json");
+  const env = revision ? { VERCEL_GIT_COMMIT_SHA: revision, CMS_SANDBOX: "1" } : {};
+  async function buildAndAudit(includeDrafts) {
+    await runNode(workspace, ["node_modules/astro/bin/astro.mjs", "build"], {
+      ...env, INCLUDE_DRAFT_QUARTERS: includeDrafts ? "1" : "0", CMS_PRIVATE_PREVIEW: "1",
+    });
+    await runNode(workspace, ["scripts/run_python.mjs", "scripts/audit_site_build.py"]);
+  }
+  await buildAndAudit(false);
+  if (previewDrafts && snapshot.registry.quarters.some(entry => entry.status === "draft")) await buildAndAudit(true);
+}
+
 export function createPublisher({ store, root, issueCheck = publicationIssues }) {
   const workspaces = new Map();
   const tickets = new Map();
@@ -200,41 +243,10 @@ export function createPublisher({ store, root, issueCheck = publicationIssues })
     const bundle = join(store.dataDir, "entregas", `${id}.zip`);
     const nextBundle = `${bundle}.tmp`;
     try {
-      const projectEntries = ["src", "public", "scripts", "content", "node_modules", "cms", "astro.config.mjs", "tsconfig.json", "package.json", "package-lock.json", "resource-automation.json"];
       store.run("UPDATE releases SET status = 'building' WHERE id = ?", id);
       dir = await mkdtemp(join(tmpdir(), "escuela-cms-preview-"));
       const workspace = join(dir, "site");
-      await mkdir(workspace);
-      for (const name of projectEntries) {
-        const source = join(root, name);
-        await access(source);
-        await cp(source, join(workspace, name), {
-          recursive: true, mode: constants.COPYFILE_FICLONE,
-          verbatimSymlinks: true,
-          filter: sourcePath => ![".DS_Store", "__pycache__", ".vite", ".vite-temp", ".astro", ".cache"].includes(sourcePath.split(sep).at(-1)),
-        });
-      }
-      for (const [path, data] of stableFiles(snapshot)) await writeTo(workspace, path, data);
-      for (const path of absentAssets(original, snapshot)) await rm(inside(workspace, path), { force: true });
-      for (const [path, checksum] of expectedAssets(snapshot)) {
-        const local = await readOptional(workspace, path);
-        if (!local || sha256(local) !== checksum) await writeTo(workspace, path, readBlob(store, checksum));
-      }
-      const baseFiles = snapshotFiles(original);
-      const nextFiles = snapshotFiles(snapshot);
-      for (const entry of snapshot.registry.quarters) {
-        if (entry.status === "draft") continue;
-        const changed = !baseFiles.has(entry.catalog) || sha256(baseFiles.get(entry.catalog)) !== sha256(nextFiles.get(entry.catalog));
-        if (changed) await makeManifest(workspace, entry, `public/manifests/${entry.id}.json`);
-      }
-      const active = snapshot.registry.quarters.find(entry => entry.catalog === snapshot.registry.activeCatalog);
-      await makeManifest(workspace, active, "public/resource-manifest.json");
-      async function buildAndAudit(includeDrafts) {
-        await runNode(workspace, ["node_modules/astro/bin/astro.mjs", "build"], { INCLUDE_DRAFT_QUARTERS: includeDrafts ? "1" : "0", CMS_PRIVATE_PREVIEW: "1" });
-        await runNode(workspace, ["scripts/run_python.mjs", "scripts/audit_site_build.py"]);
-      }
-      await buildAndAudit(false);
-      if (snapshot.registry.quarters.some(entry => entry.status === "draft")) await buildAndAudit(true);
+      await buildEditorialSite({ root, workspace, original, snapshot, readAsset: checksum => readBlob(store, checksum), previewDrafts: true });
       await mkdir(join(store.dataDir, "entregas"), { mode: 0o700, recursive: true });
       const { stdout: commit } = await execute("git", ["rev-parse", "HEAD"], { cwd: root, timeout: 5000 });
       checkBase(root, draft);
@@ -321,10 +333,10 @@ const contentTypes = {
   html: "text/html; charset=utf-8", css: "text/css; charset=utf-8", js: "text/javascript; charset=utf-8",
   mjs: "text/javascript; charset=utf-8", json: "application/json", png: "image/png", jpg: "image/jpeg",
   jpeg: "image/jpeg", svg: "image/svg+xml", webp: "image/webp", woff2: "font/woff2",
-  pdf: "application/pdf", mp3: "audio/mpeg", mp4: "video/mp4", pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+  wasm: "application/wasm", gz: "application/octet-stream", pdf: "application/pdf", mp3: "audio/mpeg", mp4: "video/mp4", pptx: "application/vnd.openxmlformats-officedocument.presentationml.presentation",
 };
 
-async function sendPreviewFile(request, response, directory, pathname) {
+export async function sendPreviewFile(request, response, directory, pathname) {
   let clean;
   try {
     clean = decodeURIComponent(pathname).replace(/^\/+/, "");

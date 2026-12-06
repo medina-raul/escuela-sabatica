@@ -18,14 +18,29 @@ export function publishableSnapshot(snapshot, live) {
 }
 
 export function editorialResourcePath(url) {
-  if (typeof url !== "string" || !/^\/recursos\/\d{4}-q[1-4]\/(?:[a-z0-9][a-z0-9._-]*\/)*[a-z0-9][a-z0-9._-]*$/i.test(url)) {
+  const allowed = typeof url === "string" && (
+    /^\/recursos\/\d{4}-q[1-4]\/(?:[a-z0-9][a-z0-9._-]*\/)*[a-z0-9][a-z0-9._-]*$/i.test(url)
+    || /^\/images\/editorial\/(?:\d{4}-q[1-4]|site)\/(?:[a-z0-9][a-z0-9._-]*\/)*[a-z0-9][a-z0-9._-]*$/i.test(url)
+  );
+  if (!allowed || url.split("/").some(segment => segment === "." || segment === "..")) {
     throw new Error("El archivo no tiene una ruta editorial válida.");
   }
   return "public" + url;
 }
 
 const isRecord = value => value !== null && typeof value === "object" && !Array.isArray(value);
-const equal = (left, right) => JSON.stringify(left) === JSON.stringify(right);
+export function sameEditorialValue(left, right) {
+  if (left === right) return true;
+  if (Array.isArray(left) && Array.isArray(right)) {
+    return left.length === right.length && left.every((item, index) => sameEditorialValue(item, right[index]));
+  }
+  if (!isRecord(left) || !isRecord(right)) return false;
+  const keys = Object.keys(left);
+  return keys.length === Object.keys(right).length
+    && keys.every(key => Object.hasOwn(right, key) && sameEditorialValue(left[key], right[key]));
+}
+
+const equal = sameEditorialValue;
 
 function keyed(value) {
   if (!Array.isArray(value)) return false;
@@ -33,10 +48,17 @@ function keyed(value) {
   return ids.every(id => typeof id === "string" && id.length) && new Set(ids).size === ids.length;
 }
 
+export function reviewSourceIdentity(source) {
+  const scope = source.scope ?? {};
+  return JSON.stringify([source.type, source.url, scope.lessonId ?? "", scope.dayId ?? "", [...(source.extraHosts ?? [])].sort()]);
+}
+
 function mergeValue(base, editor, latest, path, conflicts) {
   if (equal(base, editor)) return latest;
   if (equal(editor, latest) || equal(base, latest)) return editor;
-  if (isRecord(base) && isRecord(editor) && isRecord(latest)) {
+  if (path.endsWith("/resourceAutomation/reviewSourceResults")) return latest;
+  if ((base === undefined || isRecord(base)) && isRecord(editor) && isRecord(latest)) {
+    base ??= {};
     const keys = new Set([...Object.keys(latest), ...Object.keys(editor), ...Object.keys(base)]);
     return Object.fromEntries([...keys].flatMap(key => {
       const next = mergeValue(
@@ -69,11 +91,25 @@ function mergeValue(base, editor, latest, path, conflicts) {
 
 export function mergeEditorialSnapshot(base, edited, latest) {
   const conflicts = [];
-  const result = mergeValue(base, edited, latest, "", conflicts);
+  let result = mergeValue(base, edited, latest, "", conflicts);
   if (conflicts.length) {
     const error = new Error("El sitio también cambió en estas secciones. Tus cambios siguen guardados.");
     error.details = conflicts.slice(0, 8).map(path => path.replace(/^\//, "").replaceAll("/", " · "));
     throw error;
+  }
+  let cloned = false;
+  for (const [quarterId, quarter] of Object.entries(result.quarters)) {
+    const settings = quarter.resourceAutomation;
+    if (!settings?.reviewSourceResults) continue;
+    const current = new Map((settings.reviewSources ?? []).map(source => [source.id, reviewSourceIdentity(source)]));
+    const stale = Object.entries(settings.reviewSourceResults).filter(([id, outcome]) =>
+      !current.has(id) || outcome.sourceSignature !== current.get(id));
+    if (!stale.length) continue;
+    if (!cloned) {
+      result = structuredClone(result);
+      cloned = true;
+    }
+    for (const [id] of stale) delete result.quarters[quarterId].resourceAutomation.reviewSourceResults[id];
   }
   return result;
 }
