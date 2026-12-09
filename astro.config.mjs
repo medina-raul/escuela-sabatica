@@ -5,8 +5,8 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import registry from "./resource-automation.json" with { type: "json" };
 
-const includeDraftQuarters = process.env.VERCEL_ENV !== "production" && process.env.INCLUDE_DRAFT_QUARTERS === "1";
-process.env.INCLUDE_DRAFT_QUARTERS = includeDraftQuarters ? "1" : "0";
+const isStagingSite = process.env.VERCEL_ENV !== "production" && process.env.INCLUDE_DRAFT_QUARTERS === "1";
+const excludeDraftQuarters = process.env.INCLUDE_DRAFT_QUARTERS === "0";
 
 const mimeTypes = {
   ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
@@ -20,7 +20,7 @@ export default defineConfig({
     name: "exclude-unpublished-quarter-assets",
     hooks: {
       "astro:build:done": async ({ dir }) => {
-        if (includeDraftQuarters) return;
+        if (!excludeDraftQuarters) return;
         const output = fileURLToPath(dir);
         for (const quarter of registry.quarters) {
           if (quarter.status !== "draft") continue;
@@ -35,7 +35,9 @@ export default defineConfig({
   }],
   vite: {
     define: {
-      "import.meta.env.INCLUDE_DRAFT_QUARTERS": JSON.stringify(includeDraftQuarters ? "1" : "0"),
+      "import.meta.env.CMS_STAGING_SITE": JSON.stringify(isStagingSite ? "1" : "0"),
+      "import.meta.env.EXCLUDE_DRAFT_QUARTERS": JSON.stringify(excludeDraftQuarters ? "1" : "0"),
+      "import.meta.env.INCLUDE_DRAFT_QUARTERS": JSON.stringify(isStagingSite ? "1" : "0"),
     },
     optimizeDeps: {
       include: ["html2pdf.js"],

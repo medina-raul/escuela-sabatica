@@ -222,7 +222,7 @@ test("el lector mantiene filas, casillas de respuesta y el orden del texto", () 
   assert.deepEqual(groups[1].rows, [["Daniel 2:28", "____"]]);
 });
 
-test("producción abre el catálogo oficial y publica una pieza sin enviar un trimestre privado", async t => {
+test("producción abre el catálogo oficial y admite publicación gradual de un trimestre en preparación", async t => {
   const base = loadSnapshot(root);
   globalThis.location = new URL("https://escuelasabatica.cl/admin/");
   globalThis.document = { documentElement: { hasAttribute: () => false } };
@@ -230,6 +230,8 @@ test("producción abre el catálogo oficial y publica una pieza sin enviar un tr
   let stored;
   let unlocked = false;
   let sent;
+  let deployed = { snapshot: base, commit: "a".repeat(40) };
+  const verifiedPages = [];
   const vault = {
     get unlocked() { return unlocked; },
     exists: async () => Boolean(stored),
@@ -241,15 +243,20 @@ test("producción abre el catálogo oficial y publica una pieza sin enviar un tr
       return value;
     },
   };
-  const commit = "a".repeat(40);
+  let nextCommit = 0;
   const request = await createBrowserRequest({
-    open: async () => vault, readDeployed: async () => ({ snapshot: base, commit }),
+    open: async () => vault, readDeployed: async () => deployed,
+    checkPage: async path => { verifiedPages.push(path); return true; },
     createGitHub: () => ({
-      validate: async () => ({ main: commit }),
+      validate: async () => ({ main: deployed.commit }),
       async prepare(fields) {
         sent = fields;
-        return { candidate: "b".repeat(40), main: commit, branch: "cms/publicar/sintetica" };
+        const candidate = String(++nextCommit).repeat(40).slice(0, 40);
+        return { candidate, main: deployed.commit, branch: "cms/publicar/sintetica-" + nextCommit, queuedAt: new Date().toISOString() };
       },
+      submit: async () => {},
+      check: async () => ({ state: "deploying" }),
+      includes: async (head, candidate) => head === candidate,
     }),
   });
   const post = (path, data) => request(path, { method: "POST", data });
@@ -260,19 +267,42 @@ test("producción abre el catálogo oficial y publica una pieza sin enviar un tr
   assert.deepEqual(dashboard.live.quarters.map(quarter => quarter.id), ["2026-q3", "2026-q4"]);
   const change = (version, action, data) => post("drafts/cambios/change", { version, action, data });
   const created = await change(1, "quarter.create", {
-    year: 2032, quarterNumber: 1, startDate: "2032-01-03", title: "Trimestre privado de ensayo",
+    year: 2032, quarterNumber: 1, startDate: "2032-01-03", title: "Trimestre futuro en preparación",
   });
+  const draftPiece = created.pieces.find(piece => piece.id === "2032-q1/portada");
+  assert.ok(draftPiece);
+  assert.equal(draftPiece.localOnly, undefined);
+  await assert.rejects(change(created.draft.version, "quarter.activate", { quarterId: "2032-q1" }), /completa|contenido|título/i);
+
   const edited = await change(created.draft.version, "quarter.update", { quarterId: "2026-q4", subtitle: "Solo la portada oficial" });
-  assert.equal(edited.pieces.find(piece => piece.id === "2032-q1/portada")?.localOnly, true);
   await post("publication/connect", { token: "github_pat_" + "t".repeat(40) });
-  const publish = pieces => post("drafts/cambios/publish", { version: edited.draft.version, pieces });
-  await assert.rejects(publish(["2032-q1/portada"]), /Estado del trimestre/);
-  assert.equal(sent, undefined);
-  const result = await publish(["2026-q4/portada"]);
-  assert.equal(sent.includeDrafts, false);
+
+  // Publishing only 2026-q4/portada keeps 2032-q1 out of the submitted snapshot.
+  const firstRelease = await post("drafts/cambios/publish", { version: edited.draft.version, pieces: ["2026-q4/portada"] });
+  assert.equal(sent.includeDrafts, true);
+  assert.equal(sent.allowTestActivation, false);
   assert.equal(sent.snapshot.quarters["2032-q1"], undefined);
   assert.equal(sent.snapshot.quarters["2026-q4"].subtitle, "Solo la portada oficial");
-  assert.ok(result.draft.snapshot.quarters["2032-q1"]);
+  assert.ok(firstRelease.draft.snapshot.quarters["2032-q1"]);
+  await post("drafts/cambios/check", {});
+  deployed = { snapshot: sent.snapshot, commit: firstRelease.release.candidate };
+  const afterFirst = await post("drafts/cambios/check", {});
+  assert.equal(afterFirst.release.state, "published");
+  assert.deepEqual(afterFirst.pieces.filter(piece => !piece.localOnly && !piece.parent).map(piece => piece.id), ["2032-q1/portada"]);
+
+  // Now publish the new 2032-q1 quarter gradually without changing the active homepage quarter.
+  const draftRelease = await post("drafts/cambios/publish", { version: afterFirst.draft.version, pieces: ["2032-q1/portada"] });
+  assert.equal(sent.includeDrafts, true);
+  assert.equal(sent.allowTestActivation, false);
+  assert.equal(sent.snapshot.registry.activeCatalog, base.registry.activeCatalog);
+  assert.equal(sent.snapshot.registry.quarters.find(entry => entry.id === "2032-q1").status, "draft");
+  assert.deepEqual(draftRelease.release.pages, ["/trimestres/2032-q1/"]);
+  await post("drafts/cambios/check", {});
+  deployed = { snapshot: sent.snapshot, commit: draftRelease.release.candidate };
+  const afterDraft = await post("drafts/cambios/check", {});
+  assert.equal(afterDraft.release.state, "published");
+  assert.deepEqual(afterDraft.pieces, []);
+  assert.ok(verifiedPages.includes("/trimestres/2032-q1/"));
 });
 
 test("la vigencia en pruebas puede programarse o aplicarse por separado con contenido legible", () => {

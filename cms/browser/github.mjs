@@ -79,7 +79,7 @@ export function githubClient(token, fetcher = fetch) {
     return snapshotFromDocuments(path => documents.get(path));
   }
 
-  async function prepare({ base, snapshot, readAsset, restoreFrom, includeDrafts = false }) {
+  async function prepare({ base, snapshot, readAsset, restoreFrom, includeDrafts = true, allowTestActivation = false }) {
     const main = (await call("/git/ref/heads/main")).object.sha;
     const [commit, latest] = await Promise.all([call("/git/commits/" + main), readSnapshot(main)]);
     const editorial = includeDrafts ? snapshot : publishableSnapshot(snapshot, base);
@@ -92,7 +92,7 @@ export function githubClient(token, fetcher = fetch) {
       merged.registry = { ...merged.registry };
       delete merged.registry.scheduledActivation;
     }
-    const issues = publicationIssues(merged, { allowPartialNonActive: includeDrafts, allowTestActivation: includeDrafts });
+    const issues = publicationIssues(merged, { allowPartialNonActive: allowTestActivation, allowTestActivation });
     if (issues.length) throw Object.assign(new Error("Completa las lecciones antes de publicar el trimestre."), { details: issues.slice(0, 12) });
     const files = snapshotFiles(latest);
     const currentAssets = new Map(resourceAssetUrls(latest).map(({ url, sha256 }) => [url, sha256]));
@@ -129,10 +129,10 @@ export function githubClient(token, fetcher = fetch) {
     return { candidate, main, snapshot: merged, branch: "cms/publicar/" + crypto.randomUUID(), queuedAt: new Date().toISOString() };
   }
 
-  async function undo(revision, { includeDrafts = false } = {}) {
+  async function undo(revision, { includeDrafts = true, allowTestActivation = false } = {}) {
     if (![revision.id, revision.before].every(sha => /^[a-f0-9]{40}$/.test(sha ?? ""))) throw new Error("La versión anterior no está disponible.");
     const [base, snapshot] = await Promise.all([readSnapshot(revision.id), readSnapshot(revision.before)]);
-    return prepare({ base, snapshot, restoreFrom: revision.before, includeDrafts });
+    return prepare({ base, snapshot, restoreFrom: revision.before, includeDrafts, allowTestActivation });
   }
 
   async function submit(publication) {

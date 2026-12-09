@@ -85,10 +85,11 @@ function verify() {
   const previousEntries = new Map(previous.registry.quarters.map(entry => [entry.id, entry]));
   for (const entry of snapshot.registry.quarters) {
     const previousEntry = previousEntries.get(entry.id);
-    const changedDraft = entry.status === "draft"
-      && (previousEntry?.status !== "draft" || changes.has(entry.catalog));
-    if (changedDraft && (!allowStagingDrafts || entry.catalog === snapshot.registry.activeCatalog)) {
-      throw new Error("Este sitio no admite la publicación de un trimestre en preparación.");
+    if (entry.status === "draft" && entry.catalog === snapshot.registry.activeCatalog) {
+      throw new Error("No se puede activar en portada un trimestre en preparación.");
+    }
+    if (entry.status === "draft" && previousEntry && previousEntry.status !== "draft") {
+      throw new Error("Un trimestre publicado o archivado no puede volver a preparación.");
     }
   }
   const assets = new Map(resourceAssetUrls(snapshot).map(({ url, sha256 }) => [editorialResourcePath(url), sha256]));

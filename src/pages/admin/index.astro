@@ -1,6 +1,6 @@
 ---
 import "../../../cms/ui/styles.css";
-const isStagingSite = process.env.INCLUDE_DRAFT_QUARTERS === "1";
+const isStagingSite = import.meta.env.CMS_STAGING_SITE === "1";
 ---
 <!doctype html>
 <html lang="es-CL" data-cms-browser data-cms-staging={isStagingSite ? "" : undefined} data-cms-sandbox={process.env.CMS_SANDBOX === "1" ? "" : undefined}>

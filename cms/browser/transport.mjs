@@ -4,7 +4,7 @@ import { findBibleReferenceMatches } from "../../src/lib/bibleReferenceParser.ts
 import { applyChange, chileDate, listQuarters, publicationIssues, resourceAssetUrls } from "../lib/catalog-model.mjs";
 import { adventechLessonUrls, lessonIndexLinks } from "../lib/ingest-text.mjs";
 import { assignImportedFragment, importDestination, referenceLabels } from "../lib/lesson-import.mjs";
-import { editorialResourcePath, mergeEditorialSnapshot, publishableSnapshot, reviewSourceIdentity, sameEditorialValue } from "../lib/publication-model.mjs";
+import { editorialResourcePath, mergeEditorialSnapshot, reviewSourceIdentity, sameEditorialValue } from "../lib/publication-model.mjs";
 import { pendingEditorialPieces, projectEditorialSelection, releasePages } from "../lib/editorial-selection.mjs";
 import { discoverResourceIndex } from "../lib/resource-discovery.mjs";
 import { inspectCandidate, resourceAt } from "../lib/resource-media.mjs";
@@ -55,10 +55,7 @@ function heading({ draft }) {
 
 function publicationPieces(state) {
   const { base, snapshot } = state.draft;
-  const pieces = pendingEditorialPieces(base, snapshot);
-  if (state.staging) return pieces;
-  const drafts = new Set(snapshot.registry.quarters.filter(entry => entry.status === "draft").map(entry => entry.id));
-  return pieces.map(piece => drafts.has(piece.quarterId) ? { ...piece, localOnly: true } : piece);
+  return pendingEditorialPieces(base, snapshot);
 }
 
 function description(state) {
@@ -655,14 +652,7 @@ export async function createBrowserRequest({
         const { base, snapshot } = state.draft;
         const projected = projectEditorialSelection(base, snapshot, data?.pieces);
         const pieces = publicationPieces(state).filter(item => data.pieces.includes(item.id));
-        if (!state.staging) {
-          const privateQuarter = pieces.find(piece => piece.localOnly ||
-            projected.registry.quarters.some(entry => entry.id === piece.quarterId && entry.status === "draft"));
-          if (privateQuarter) {
-            throw new Error("Para publicar «" + privateQuarter.quarterTitle + "», marca también Estado del trimestre cuando esté listo.");
-          }
-        }
-        const selected = state.staging ? projected : publishableSnapshot(projected, base);
+        const selected = projected;
         const issues = publicationIssues(selected, { allowPartialNonActive: state.staging, allowTestActivation: state.staging });
         if (issues.length) throw Object.assign(new Error("Revisa las piezas seleccionadas."), { details: issues.slice(0, 12) });
         if (sandbox) {
@@ -671,7 +661,7 @@ export async function createBrowserRequest({
           if (local) throw new Error("Para ensayar la publicación local, abre la copia de pruebas del sitio.");
           if (!state.connection) throw new Error("Conecta GitHub desde Ajustes técnicos.");
           const { snapshot: _sent, ...publication } = await createGitHub(state.connection).prepare({
-            base, snapshot: selected, readAsset: vault.getAsset, includeDrafts: state.staging,
+            base, snapshot: selected, readAsset: vault.getAsset, includeDrafts: true, allowTestActivation: state.staging,
           });
           state.publication = { ...publication, before: publication.main, state: "submitting", startedAt: new Date().toISOString() };
         }
@@ -689,7 +679,9 @@ export async function createBrowserRequest({
           if (local || !state.connection) throw new Error("Conecta GitHub para revertir una publicación.");
           const revision = state.revisions?.find(item => item.id === data.id && item.canUndo);
           if (!revision) throw new Error("Elige una actualización que figure en el historial.");
-          const { snapshot: _sent, ...publication } = await createGitHub(state.connection).undo(revision, { includeDrafts: state.staging });
+          const { snapshot: _sent, ...publication } = await createGitHub(state.connection).undo(revision, {
+            includeDrafts: true, allowTestActivation: state.staging,
+          });
           state.publicationSnapshot = state.draft.base;
           state.publication = { ...publication, before: publication.main, kind: "undo", state: "submitting", intent: "manual", startedAt: new Date().toISOString() };
         }

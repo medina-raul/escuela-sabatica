@@ -23,7 +23,7 @@ async function writeSnapshot(directory, snapshot) {
   }
 }
 
-test("el sitio temporal publica borradores parciales sin cambiar el trimestre vigente", async () => {
+test("producción publica avances de trimestres en preparación sin cambiar el trimestre vigente", async () => {
   const directory = await mkdtemp(join(tmpdir(), "escuela-publication-gate-"));
   try {
     const baseSnapshot = loadSnapshot(root);
@@ -37,7 +37,7 @@ test("el sitio temporal publica borradores parciales sin cambiar el trimestre vi
 
     let candidateSnapshot = applyChange(baseSnapshot, "year.create", { year: 2027 });
     candidateSnapshot = applyChange(candidateSnapshot, "quarter.create", {
-      year: 2027, quarterNumber: 1, startDate: "2027-01-02", title: "Trimestre parcial para probar",
+      year: 2027, quarterNumber: 1, startDate: "2027-01-02", title: "Trimestre parcial en preparación",
     });
     const png = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jK8kAAAAASUVORK5CYII=", "base64");
     const imageAsset = { name: "portada.png", kind: "image", sizeBytes: png.length,
@@ -52,34 +52,66 @@ test("el sitio temporal publica borradores parciales sin cambiar el trimestre vi
     git(directory, "commit", "-m", "cms draft");
     const candidate = git(directory, "rev-parse", "HEAD");
 
-    const withoutStagingFlag = spawnSync(process.execPath, [verifier, base, candidate], { cwd: directory, encoding: "utf8" });
-    assert.notEqual(withoutStagingFlag.status, 0);
-    assert.match(withoutStagingFlag.stderr, /no admite la publicación de un trimestre en preparación/i);
-
-    const staging = spawnSync(process.execPath, [verifier, base, candidate], {
+    const production = spawnSync(process.execPath, [verifier, base, candidate], {
       cwd: directory,
       encoding: "utf8",
-      env: { ...process.env, CMS_ALLOW_DRAFT_QUARTERS: "1", GITHUB_REPOSITORY: "jsilvacode/escsab-temporal" },
+      env: { ...process.env, GITHUB_REPOSITORY: "medina-raul/escuela-sabatica" },
     });
-    assert.equal(staging.status, 0, staging.stderr);
+    assert.equal(production.status, 0, production.stderr);
+
+    // A corrupt asset hash must still be rejected.
     await writeFile(path, "No es una imagen PNG");
     git(directory, "add", ".");
     git(directory, "commit", "--amend", "--no-edit");
     const invalid = spawnSync(process.execPath, [verifier, base, git(directory, "rev-parse", "HEAD")], {
       cwd: directory,
       encoding: "utf8",
-      env: { ...process.env, CMS_ALLOW_DRAFT_QUARTERS: "1", GITHUB_REPOSITORY: "jsilvacode/escsab-temporal" },
+      env: { ...process.env, GITHUB_REPOSITORY: "medina-raul/escuela-sabatica" },
     });
     assert.notEqual(invalid.status, 0);
     assert.match(invalid.stderr, /huella distinta/);
 
-    const wrongRepository = spawnSync(process.execPath, [verifier, base, candidate], {
+    // Restore valid PNG and verify a draft quarter can never be set as active homepage quarter.
+    await writeFile(path, png);
+    const activeDraftSnapshot = structuredClone(candidateSnapshot);
+    activeDraftSnapshot.registry.activeCatalog = "src/data/quarters/2027-q1.json";
+    await writeSnapshot(directory, activeDraftSnapshot);
+    git(directory, "add", ".");
+    git(directory, "commit", "--amend", "--no-edit");
+    const activeDraft = spawnSync(process.execPath, [verifier, base, git(directory, "rev-parse", "HEAD")], {
       cwd: directory,
       encoding: "utf8",
-      env: { ...process.env, CMS_ALLOW_DRAFT_QUARTERS: "1", GITHUB_REPOSITORY: "medina-raul/escuela-sabatica" },
+      env: { ...process.env, GITHUB_REPOSITORY: "medina-raul/escuela-sabatica" },
     });
-    assert.notEqual(wrongRepository.status, 0);
-    assert.match(wrongRepository.stderr, /no admite la publicación de un trimestre en preparación/i);
+    assert.notEqual(activeDraft.status, 0);
+    assert.match(activeDraft.stderr, /trimestre activo publicado/i);
+
+    // Promoting an incomplete draft quarter to published in production must still be rejected.
+    const publishedIncompleteSnapshot = structuredClone(candidateSnapshot);
+    publishedIncompleteSnapshot.registry.quarters.find(entry => entry.id === "2027-q1").status = "published";
+    await writeSnapshot(directory, publishedIncompleteSnapshot);
+    git(directory, "add", ".");
+    git(directory, "commit", "--amend", "--no-edit");
+    const publishedIncomplete = spawnSync(process.execPath, [verifier, base, git(directory, "rev-parse", "HEAD")], {
+      cwd: directory,
+      encoding: "utf8",
+      env: { ...process.env, GITHUB_REPOSITORY: "medina-raul/escuela-sabatica" },
+    });
+    assert.notEqual(publishedIncomplete.status, 0);
+    assert.match(publishedIncomplete.stderr, /falta contenido/i);
+
+    // Downgrading an existing published/archived quarter to draft must be rejected.
+    const downgradedSnapshot = structuredClone(candidateSnapshot);
+    downgradedSnapshot.registry.quarters.find(entry => entry.id === "2026-q3").status = "draft";
+    await writeSnapshot(directory, downgradedSnapshot);
+    git(directory, "add", ".");
+    git(directory, "commit", "--amend", "--no-edit");
+    const downgraded = spawnSync(process.execPath, [verifier, base, git(directory, "rev-parse", "HEAD")], {
+      cwd: directory,
+      encoding: "utf8",
+      env: { ...process.env, GITHUB_REPOSITORY: "medina-raul/escuela-sabatica" },
+    });
+    assert.notEqual(downgraded.status, 0);
 
     assert.equal(candidateSnapshot.registry.activeCatalog, baseSnapshot.registry.activeCatalog);
     assert.equal(candidateSnapshot.registry.quarters.find(entry => entry.id === "2027-q1").status, "draft");

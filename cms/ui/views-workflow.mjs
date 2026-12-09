@@ -694,7 +694,10 @@ function browserPublication(ctx) {
   const pending = ["submitting", "validating", "deploying"].includes(release?.state);
   const releaseUrl = release?.pages?.[0] ?? "/";
   const pieces = ctx.pieces.filter(piece => !piece.localOnly);
-  const privatePieces = ctx.pieces.some(piece => piece.localOnly);
+  const privatePieces = ctx.pieces.filter(piece => piece.localOnly && !piece.parent);
+  const draftQuarters = new Set((ctx.draft?.snapshot?.registry?.quarters ?? [])
+    .filter(entry => entry.status === "draft").map(entry => entry.id));
+  const hasDraftPieces = pieces.some(piece => draftQuarters.has(piece.quarterId));
   const choices = new Map();
   const review = el("ul", { class: "publication-pieces" });
   const publishTitle = testSite ? "Publicar selección en pruebas" : "Publicar selección";
@@ -703,11 +706,16 @@ function browserPublication(ctx) {
     if (!ids.length) return;
     const selection = pieces.filter(piece => ids.includes(piece.id));
     const activation = ids.includes("vigencia");
+    const onlyDrafts = selection.length > 0 && selection.every(piece => draftQuarters.has(piece.quarterId));
     const widgets = [...new Set(selection.flatMap(piece => piece.dependentWidgets ?? []))];
     const summary = selection.map(piece => piece.label).join(" · ") +
       (widgets.length && !ids.includes("site") ? ". Se añadirán sus widgets: " + widgets.join(", ") : "");
-    if (!await confirmDialog(publishTitle,
-      activation ? summary + ". Esta selección incluye el cambio de vigencia." : summary + ".", "Publicar")) return;
+    const confirmation = activation
+      ? summary + ". Esta selección incluye el cambio de vigencia."
+      : onlyDrafts
+        ? summary + ". Este avance quedará disponible en su enlace directo sin cambiar la portada del sitio."
+        : summary + ".";
+    if (!await confirmDialog(publishTitle, confirmation, "Publicar")) return;
     await ctx.publish(ids);
   }, { appearance: "", "data-cms-publish": "", disabled: true, lead: "import" });
   const updateChoices = () => {
@@ -729,8 +737,11 @@ function browserPublication(ctx) {
       return node;
     };
     const days = group(piece.id);
+    const caption = piece.quarterTitle
+      ? piece.quarterTitle + (draftQuarters.has(piece.quarterId) ? " · En preparación" : "")
+      : null;
     review.append(el("li", { class: "publication-piece" },
-      piece.quarterTitle ? el("small", { class: "muted" }, piece.quarterTitle) : null,
+      caption ? el("small", { class: "muted" }, caption) : null,
       makeChoice(piece),
       piece.dependentWidgets?.length ? el("small", { class: "muted" }, "Incluye los widgets " + piece.dependentWidgets.join(", ")) : null,
       days.length ? el("details", {}, el("summary", {}, "Elegir días por separado"), days.map(makeChoice)) : null));
@@ -746,7 +757,10 @@ function browserPublication(ctx) {
         ? el("p", {}, "Marca las piezas que ya revisaste. Las demás quedan en tu borrador.")
         : empty("Aquí aparecerán las ediciones que puedes publicar."),
       pieces.length ? review : null,
-      privatePieces ? el("p", { class: "muted" }, "Los trimestres en preparación siguen en tu borrador. Cuando estén listos, cambia su visibilidad a Publicado.") : null,
+      hasDraftPieces ? el("p", { class: "notice info small" },
+        "Los trimestres en preparación se publican en su enlace directo sin cambiar la portada ni mostrarse en el archivo público hasta que cambies su visibilidad a Publicado.") : null,
+      privatePieces.length ? el("p", { class: "muted small" },
+        privatePieces.length + " pieza(s) en borrador privado todavía no están habilitadas para publicación.") : null,
       !ctx.connected
         ? el("div", { class: "row" }, el("p", { class: "muted" }, "Para publicar, conecta GitHub desde Ajustes técnicos."),
           actionLink("Ir a Ajustes técnicos", "#ajustes"))

@@ -307,6 +307,10 @@ function makeContext() {
   };
 }
 
+function publishablePendingCount(pieces) {
+  return (pieces ?? []).filter(piece => !piece.localOnly && !piece.parent).length;
+}
+
 function updateSavedState() {
   for (const label of document.querySelectorAll("[data-draft-saved]")) {
     label.textContent = "✓ Guardado en este navegador · " + new Intl.DateTimeFormat("es-CL", { hour: "2-digit", minute: "2-digit" })
@@ -314,6 +318,12 @@ function updateSavedState() {
   }
   for (const badge of document.querySelectorAll("[data-piece-id]")) {
     badge.textContent = state.pieces?.some(item => item.id === badge.dataset.pieceId) ? "Cambios privados" : badge.dataset.pieceState;
+  }
+  const pendingCount = publishablePendingCount(state.pieces);
+  for (const badge of document.querySelectorAll("[data-pending-badge]")) {
+    badge.hidden = pendingCount === 0;
+    badge.textContent = String(pendingCount);
+    if (badge.dataset.pendingBadge === "nav") badge.setAttribute("aria-label", pendingCount + " pendientes");
   }
 }
 
@@ -414,7 +424,7 @@ function schedulePublicationCheck() {
 function buildShell(route, ctx, mainContent) {
   const drawer = el("aside", { id: "section-drawer", class: "sidebar" });
   const backdrop = el("div", { class: "drawer-backdrop", hidden: true });
-  const pendingCount = (ctx.pieces ?? []).length;
+  const pendingCount = publishablePendingCount(ctx.pieces);
 
   let toggle;
   const setOpen = open => {
@@ -454,7 +464,10 @@ function buildShell(route, ctx, mainContent) {
         onclick: () => setOpen(false),
       },
         el("span", { class: "nav-link-main" }, icon(pages[name].icon, 18), el("span", { class: "nav-link-text" }, pages[name].title)),
-        name === "publicacion" && pendingCount > 0 ? el("span", { class: "nav-badge", "aria-label": pendingCount + " pendientes" }, pendingCount) : null))));
+        name === "publicacion" ? el("span", {
+          class: "nav-badge", "data-pending-badge": "nav", hidden: pendingCount === 0,
+          "aria-label": pendingCount + " pendientes",
+        }, pendingCount) : null))));
   }
   drawer.append(
     el("div", { class: "sidebar-drawer-head" }, brand(), closeDrawer),
@@ -482,8 +495,8 @@ function buildShell(route, ctx, mainContent) {
   if (publishButton && inFlight) {
     publishButton.prepend(el("span", { class: "spinner spinner-light", "aria-hidden": "true" }));
   }
-  if (publishButton && pendingCount > 0 && !inFlight) {
-    publishButton.append(el("span", { class: "button-badge" }, pendingCount));
+  if (publishButton && !inFlight) {
+    publishButton.append(el("span", { class: "button-badge", "data-pending-badge": "button", hidden: pendingCount === 0 }, pendingCount));
   }
 
   const header = el("header", { class: "topbar" },

@@ -164,8 +164,10 @@ function quarterDetails(ctx, quarter, entry) {
     quarterId: quarter.id, status: data.get("status"),
   }, "Visibilidad guardada. Los cambios se aplicarán al publicar."));
   return card(quarterLabel(quarter), el("div", { class: "stack" }, statusForm,
-    ctx.capabilities.staging && entry.status === "draft"
-      ? el("p", { class: "notice info small" }, "Puedes revisar el borrador desde Mi trimestre y publicar sus piezas por separado en pruebas.") : null), {
+    entry.status === "draft" && (ctx.capabilities.staging || ctx.capabilities.browser)
+      ? el("p", { class: "notice info small" }, ctx.capabilities.staging
+        ? "Puedes revisar el borrador desde Mi trimestre y publicar sus piezas por separado en pruebas."
+        : "Puedes avanzar desde Mi trimestre y publicar piezas por separado desde Publicaciones sin cambiar la portada del sitio.") : null), {
     caption: String(quarter.lessons?.length ?? 0) + " lecciones",
     action: button("Abrir Mi trimestre", { appearance: "small secondary", onClick: () => {
       Object.assign(ctx.selection, { year: quarter.year, quarterId: quarter.id, section: "portada" });

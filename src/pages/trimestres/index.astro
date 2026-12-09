@@ -6,10 +6,13 @@ import { quarterCoverImage } from "@data/siteAppearance.mjs";
 import { siteConfig } from "@data/siteConfig";
 
 const settings = siteConfig.appearance?.archive;
-const entries = getQuarters().slice().reverse().map(quarter => ({
-  id: quarter.id, title: quarter.title, dateRange: quarter.dateRange, image: quarterCoverImage(quarter),
-  active: quarter.id === activeQuarterId, draft: isDraft(quarter.id),
-}));
+const includeDraftsInArchive = import.meta.env.INCLUDE_DRAFT_QUARTERS === "1";
+const entries = getQuarters()
+  .filter(quarter => includeDraftsInArchive || !isDraft(quarter.id))
+  .slice().reverse().map(quarter => ({
+    id: quarter.id, title: quarter.title, dateRange: quarter.dateRange, image: quarterCoverImage(quarter),
+    active: quarter.id === activeQuarterId, draft: isDraft(quarter.id),
+  }));
 ---
 <BaseLayout title={(settings?.title || "Trimestres") + " | Escuela Sabática"} description={settings?.description} activeSection="archive" url="/trimestres">
   <div class="content-wrap">

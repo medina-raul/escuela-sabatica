@@ -19,7 +19,7 @@ export function getQuarter(quarterId = activeQuarterId): Quarter {
 
 export function getQuarters(): Quarter[] {
   return registry.quarters
-    .filter(entry => entry.status !== "draft" || import.meta.env.INCLUDE_DRAFT_QUARTERS === "1")
+    .filter(entry => entry.status !== "draft" || import.meta.env.EXCLUDE_DRAFT_QUARTERS !== "1")
     .map(entry => getQuarter(entry.id));
 }
 

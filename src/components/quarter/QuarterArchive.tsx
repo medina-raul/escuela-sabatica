@@ -21,7 +21,7 @@ export function QuarterArchive({ entries, site }: { entries: ArchiveEntry[]; sit
         style={quarter.image ? { backgroundImage: "url(" + JSON.stringify(quarter.image) + ")" } : undefined}>
         <div className="lesson-card-overlay" />
         <div className="lesson-card-body">
-          <span>{quarter.active ? "Trimestre actual" : quarter.draft ? "En preparación · solo pruebas" : "Histórico"}</span>
+          <span>{quarter.active ? "Trimestre actual" : quarter.draft ? "En preparación" : "Histórico"}</span>
           <h2>{quarter.title}</h2><p>{quarter.dateRange}</p><span className="card-link">Consultar trimestre →</span>
         </div>
       </a>)}
