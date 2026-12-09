@@ -4,12 +4,12 @@
   "quarterNumber": 1,
   "title": "Grandes Profecías Apocalípticas",
   "dateRange": "Enero - Marzo 2027",
-  "description": "",
+  "description": "Este año se cumple un aniversario especial, pero no el de la fundación de una nación, el fin de una guerra o un gran logro científico. Por muy importantes que puedan ser esas conmemoraciones, palidecen en comparación con el aniversario número 2000 del bautismo de Jesús (ver Mat. 3:13-17; Mar. 1:9-11; Luc. 3:21-22), que manifestó públicamente su ungimiento como el Mesías, por medio de cuyo ministerio, muerte y resurrección «fuimos reconciliados con Dios» (Rom. 5:10), y que recibimos la seguridad de la vida eterna en un mundo donde ya no existirá el dolor y sufrimiento que empañan nuestra dicha en esta tierra.\n\nHace 2000 años, y en cumplimiento de la asombrosa profecía de las 70 semanas (Dan. 9:24-27), anunciada por Dios más de medio milenio antes, Jesús de Nazaret fue bautizado en el río Jordán. «Tan pronto como Jesús fue bautizado, subió del agua. En ese momento el cielo se abrió, y Jesús vio al Espíritu de Dios que descendía como paloma y venía sobre él» (Mat. 3:16). La confirmación divina de dicho cumplimiento profético no se hizo esperar, ya que, acto seguido, quienes estaban allí presentes oyeron desde lo alto la siguiente declaración del Padre: «Este es mi Hijo, mi Elegido. Escúchenlo a él» (Luc. 9:35).\n\nEn ese momento, Jesús comenzó su ministerio terrenal de tres años y medio, también descrito en Daniel 9:24-27, que culminó en el Calvario, donde él mismo «llevó nuestros pecados en su cuerpo sobre el madero, para que nosotros podamos morir a los pecados y vivir a la justicia» (1 Ped. 2:24). Pero, aunque nos regocijamos enormemente por la primera venida de Cristo, la consumación de nuestra esperanza en Jesús se encuentra en su pronto regreso. Nuestros seres amados que han fallecido dormirán hasta entonces, al igual que quienes muramos antes de la segunda venida.\n\nDos mil años difíciles e implacables han transcurrido desde la primera venida de Cristo, y la situación empeora. Por eso anhelamos tanto su regreso, el del Cordero que vuelve como León para librarnos de nuestra naturaleza pecaminosa y del mundo doloroso que el mal ha creado.\n\nPara ayudarnos en el camino, para evitar que nos desanimemos durante los largos y duros años, se nos han revelado profecías apocalípticas acerca del fin de los tiempos, las cuales muestran a Jesús en sus múltiples roles divinos. Por ejemplo, en Daniel 2, como aquel que pone fin a este mundo y da paso a uno nuevo, el Jesús de la segunda venida. Lo vemos en Daniel 7 como «un Hijo de Hombre» que pronuncia un veredicto judicial «en favor de los santos» (Dan. 7:13, 22). Daniel 8 lo retrata como el «Príncipe del ejército» en el santuario celestial (Dan. 8:11). A su vez, Daniel 9 lo presenta como el Mesías ungido, a quien «le quitarán la vida» (Dan. 9:26). Por su parte, Apocalipsis 12 lo muestra como el Hijo de la mujer conducido al trono celestial. Y así sucesivamente.\n\nA través de estas y otras profecías, el Señor retira «el velo que se interpone entre el mundo visible y el invisible» (Elena de White, *La educación*, p. 304) y nos revela lo que de otro modo permanecería oculto. El centro mismo de todo lo que estas profecías apocalípticas revelan es Jesús, aquel cuyo bautismo conmemoramos ahora, 2000 años después, mientras nos regocijamos en la esperanza que nos concede en medio de un mundo incapaz de ofrecer algo bueno.",
   "lessons": [
     {
       "id": "leccion-01",
       "number": 1,
-      "title": "Lección 01",
+      "title": "La Interpretación de las Profecías Apocalípticas",
       "dateRange": "26 de diciembre al 1 de enero",
       "startDate": "2026-12-26",
       "endDate": "2027-01-01",
@@ -18,58 +18,510 @@
           "id": "sabado",
           "dayName": "Sábado",
           "date": "2026-12-26",
-          "title": "Sábado",
-          "contentMarkdown": ""
+          "title": "Sábado: LA INTERPRETACIÓN DE LAS PROFECÍAS APOCALÍPTICAS",
+          "contentMarkdown": "**LEE PARA EL ESTUDIO DE ESTA SEMANA:**\n Daniel 2:28; Mateo 24:15-16; 2 Tesalonicenses 2:3–8; Lucas 24:27.\n\n**PARA MEMORIZAR:** «El misterio que el rey demanda, ni sabios, ni astrólogos, ni magos, ni adivinos lo pueden revelar. Pero hay un Dios en el cielo que revela los misterios. Él ha mostrado al rey Nabucodonosor lo que ha de suceder en los últimos días» *(Dan. 2:27-28)*.\n\nEn la filosofía existen diferentes conceptos acerca del tiempo. Para algunos filósofos, el tiempo se desenvuelve de manera circular, cíclica, repetitiva, volviendo constantemente a sus orígenes y repitiendo el mismo ciclo una y otra vez, sin fin. Pero ese no es el modelo bíblico. La Palabra de Dios enseña un concepto lineal del tiempo en el que el mundo tuvo un comienzo en el tiempo y tendrá un final.\n\nY, aunque conocemos el pasado, los seres humanos estamos más preocupados por el futuro. ¿Qué sucederá, cuándo y por qué? Y, lo más importante, ¿cómo nos afectará? Dios conoce esta preocupación, por lo que nos ha revelado el futuro a través de las profecías apocalípticas, en las que usó símbolos e imágenes que a veces resultan desafiantes para nuestra comprensión, pero que destacan la singularidad e importancia de esos mensajes. Por eso, además de utilizar estos símbolos e imágenes para compartir con nosotros su plan para el futuro y exhortarnos, el Señor nos ha proporcionado, dentro de la propia Biblia, el método para interpretar esas imágenes y símbolos. Esta semana exploraremos ese método.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 28,
+              "display": "Daniel 2:28"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 15,
+              "display": "Mateo 24:15-16",
+              "verseEnd": 16
+            },
+            {
+              "book": "2 Tesalonicenses",
+              "chapter": 2,
+              "verseStart": 3,
+              "display": "2 Tesalonicenses 2:3–8",
+              "verseEnd": 8
+            },
+            {
+              "book": "Lucas",
+              "chapter": 24,
+              "verseStart": 27,
+              "display": "Lucas 24:27"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 27,
+              "display": "Dan. 2:27-28",
+              "verseEnd": 28
+            }
+          ],
+          "keyVerse": {
+            "reference": {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 27,
+              "display": "Dan. 2:27-28",
+              "verseEnd": 28
+            },
+            "text": "El misterio que el rey demanda, ni sabios, ni astrólogos, ni magos, ni adivinos lo pueden revelar. Pero hay un Dios en el cielo que revela los misterios. Él ha mostrado al rey Nabucodonosor lo que ha de suceder en los últimos días"
+          },
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:2b13bcec99201c6d4a56b4e9097080bc331b423709a22458a8438f84ca3c3b52",
+            "fingerprints": {
+              "body": "sha256:893088978d739b4a59748d1d92ea9131c3be791298dafe21a00a50cbace6795d",
+              "title": "sha256:20e37d3829fab9c079881a463a8a787fe10b0e97c092a5387837c509a6f89b49",
+              "verse": "sha256:fa0fb732062882b77fe5b157955bd92c9cf5fdeb92b0ebd9eb63f141abe59db2",
+              "date": "sha256:2b35316104d6d369f4e2558736e93bcab4a08a302548e43117232ef676f77737",
+              "lessonTitle": "sha256:bd2de89cdf2016327cc26a251ec06a8c642cb98126f52bbf67edf0aae6514cb9"
+            },
+            "printedDate": "Sábado 26 de diciembre",
+            "language": "es",
+            "location": "Documento · Sabado",
+            "file": "leccion 1.html"
+          }
         },
         {
           "id": "domingo",
           "dayName": "Domingo",
           "date": "2026-12-27",
-          "title": "Domingo",
-          "contentMarkdown": ""
+          "title": "RESUMEN HISTÓRICO",
+          "contentMarkdown": "«Pero hay un Dios en el cielo que revela los misterios. Él ha mostrado al rey Nabucodonosor lo que ha de suceder en los últimos días. Tu sueño y las visiones de tu cabeza son estos» *(Dan. 2:28)*.\n\nEl libro de Daniel contiene algunas de las profecías más poderosas y racionalmente atrayentes. Los estudiosos de la Biblia han investigado desde la antigüedad los escritos de este profeta judío cautivo en Babilonia, y un punto que queda claro en sus textos —especialmente en las profecías de Daniel 2, 7 y 8— es que Daniel abarca un amplio espectro de la historia mundial. No se ocupa solo de un momento y un lugar concretos, sino de algo mucho más amplio, que es la historia del mundo en relación con el pueblo de Dios y el plan que él tiene para la raza humana.\n\nLee Daniel 2:38 y 8:20-21. El profeta menciona en estos versículos tres de los cuatro grandes reinos descritos en las visiones que le fueron mostradas. ¿Qué nos dice eso acerca del alcance histórico de estas profecías? ¿Se limitan a un momento específico del pasado o solo a algunos acontecimientos futuros que aún no han tenido lugar? ¿Qué información proveen los propios textos acerca del método correcto para interpretar estas profecías?\n\nAl abarcar la historia mundial desde su época hasta «el tiempo del fin» (una frase que aparece cinco veces en el libro de Daniel y en ningún otro lugar de las Escrituras), Daniel muestra cuán amplios son los temas que aborda. Es importante saberlo, pues algunos quisieran limitar todas esas profecías al pasado, incluso antes de la era cristiana; otros pretenden situar su cumplimiento en un futuro lejano, en acontecimientos que van más allá incluso de nuestro tiempo. Sin embargo, es difícil entender cómo alguien que lee atentamente los textos y deja que las Escrituras se interpreten a sí mismas podría llegar a otra conclusión que no sea que las profecías de Daniel abarcan un amplio período de la historia mundial, desde su época hasta el fin.\n\nPor ejemplo, el ángel intérprete da prácticamente esa interpretación en Daniel 7:17-18. Por esta razón, muchos intérpretes han entendido estas profecías a lo largo de los siglos como una gran secuencia histórica de reinos sucesivos desde los días del profeta hasta el fin. Este enfoque se conoce como **historicista** y es la base de la comprensión adventista de la profecía, tal y como es explicada por la propia Biblia.\n\nLee Daniel 2 hasta que puedas percibir por ti mismo el recorrido histórico de los imperios mundiales presentado en el capítulo. Asegúrate de familiarizarte suficientemente con él como para ser capaz de compartirlo con otros, ya que sienta las bases para las profecías que aparecen luego.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 28,
+              "display": "Dan. 2:28"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 38,
+              "display": "Daniel 2:38"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 20,
+              "display": "Daniel 8:20-21",
+              "verseEnd": 21
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 17,
+              "display": "Daniel 7:17-18",
+              "verseEnd": 18
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:2b13bcec99201c6d4a56b4e9097080bc331b423709a22458a8438f84ca3c3b52",
+            "fingerprints": {
+              "body": "sha256:36b25a9a2e66913a9de025bb25b42e52ca4aa841e7ae11cf47e8e4967a04f347",
+              "title": "sha256:8abd4d9b07ca4c14906cd5ca4fdc7cc78bd7916aed0d8abe772d9f7c927d7685",
+              "date": "sha256:0718554c3fb28f7067f6745dcdb06a0529b357a1c54266d024f2478081b18f7e"
+            },
+            "printedDate": "Domingo 27 de diciembre",
+            "language": "es",
+            "location": "Documento · Domingo",
+            "file": "leccion 1.html"
+          }
         },
         {
           "id": "lunes",
           "dayName": "Lunes",
           "date": "2026-12-28",
-          "title": "Lunes",
-          "contentMarkdown": ""
+          "title": "EL MÉTODO DE INTERPRETACIÓN EMPLEADO POR JESÚS",
+          "contentMarkdown": "«Cuando vean en el lugar santo la abominación desoladora, predicha por el profeta Daniel –el que lee, entienda–, entonces los que estén en Judea huyan a los montes» *(Mat. 24:15-16; ver también Luc. 21:20-22)*.\n\nEsta es una de las pocas ocasiones en que Jesús mismo interpreta una profecía apocalíptica; en este caso, del libro de Daniel. Debemos prestar mucha atención a lo que el Señor dice, pues revela un principio crucial acerca de la interpretación bíblica.\n\nPresta atención al contexto inmediato de Mateo 24:15-16. ¿A quién se dirigía Jesús? ¿Qué preguntas estaba respondiendo? ¿Cuál es el trasfondo de su interpretación? \n\n> Mateo 24:15-16 15» Por tanto, cuando ustedes vean la abominación de la desolación, de que se habló por medio del profeta Daniel, colocada en el lugar santo, y el que lea que entienda, \n> 16 entonces los que estén en Judea, huyan a los montes.\n\nIndependientemente de las numerosas cuestiones que se plantean, las palabras de Cristo presentan un punto muy importante para quienes están interesados en comprender la profecía apocalíptica y el libro de Daniel en particular. Jesús interpreta las secciones de Daniel acerca de la abominación desoladora (ver Dan. 9:27; 11:31; 12:11) como algo que ocurriría en el futuro, después de su paso por la tierra y del diálogo que estaba manteniendo con sus discípulos alrededor del año 31 d. C.\n\nEste es un punto crucial, pues muchos eruditos e intérpretes de la Biblia han afirmado a lo largo de los años que todas las profecías del libro de Daniel se cumplieron casi dos siglos antes del ministerio de Cristo. En otras palabras, afirman que estas profecías no se refieren al futuro ni a evento alguno relacionado con el fin de los tiempos, sino que se cumplieron en ocasión de la revuelta macabea del siglo II a. C. Obviamente, Jesús no interpretaba de esa manera las profecías de Daniel, ya que situó su cumplimiento después de su propio ministerio terrenal.\n\nVivimos en una época en la que el secularismo está en guerra con la fe cristiana. En tal sentido, una forma de debilitar nuestra fe es hacernos creer que no existe tal cosa como la profecía bíblica predictiva referida a nuestro futuro. ¿Cómo puede la interpretación que Jesús hizo de la profecía de Daniel protegernos de ese insidioso ataque contra nuestra fe?",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 15,
+              "display": "Mateo 24:15-16",
+              "verseEnd": 16
+            },
+            {
+              "book": "Lucas",
+              "chapter": 21,
+              "verseStart": 20,
+              "display": "Luc. 21:20-22",
+              "verseEnd": 22
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 27,
+              "display": "Dan. 9:27"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 11,
+              "verseStart": 31,
+              "display": "Daniel 11:31"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 12,
+              "verseStart": 11,
+              "display": "Daniel 12:11"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:2b13bcec99201c6d4a56b4e9097080bc331b423709a22458a8438f84ca3c3b52",
+            "fingerprints": {
+              "body": "sha256:d0b3451e79832de554d8a119b6ee6c3370ead878983d5ac6ae45123c64a3ad9a",
+              "title": "sha256:c2ec86b6cc41d6f43994d38a0ded86e860c5f4ccf9cd2dfaf3afa8a27cb8274e",
+              "date": "sha256:92d4f18beae26d4159cd788b5d8f6ab89c52c9435fd960b960294b2e2b22402c"
+            },
+            "printedDate": "Lunes 28 de diciembre",
+            "language": "es",
+            "location": "Documento · Lunes",
+            "file": "leccion 1.html"
+          }
         },
         {
           "id": "martes",
           "dayName": "Martes",
           "date": "2026-12-29",
-          "title": "Martes",
-          "contentMarkdown": ""
+          "title": "LA INTERPRETACIÓN DE LOS SÍMBOLOS (DAN. 2:38; 8:21; APOC. 12:9; 17:15)",
+          "contentMarkdown": "La literatura apocalíptica es rica en símbolos que han emocionado, desconcertado e inspirado a los estudiosos de la Biblia durante miles de años. Un símbolo transmite una idea o un concepto distintos del símbolo mismo. En algunos casos, puede que no haya una conexión natural entre el símbolo y lo que simboliza (por ejemplo, un árbol como símbolo de un creyente); en otros, existe una relación clara entre ambos (por ejemplo, el fuego como símbolo de destrucción). A menudo, pero no siempre, la propia Biblia explica el significado de los símbolos utilizados en ella.\n\nEstudia los siguientes símbolos y escribe el significado que se les da en los textos:\n\n| Pasaje | Símbolo | Significado bíblico |\n| --- | --- | --- |\n| Dan. 2:38 | Cabeza de oro | ____ |\n| Dan. 2:44-45 | Piedra | ____ |\n| Dan. 7:17 | Cuatro bestias | ____ |\n| Dan. 8:21 | Macho cabrío | ____ |\n| Apoc. 1:20 | Siete estrellas | ____ |\n| Apoc. 1:20 | Candelabros | ____ |\n| Apoc. 4:5 | Lámparas | ____ |\n| Apoc. 12:9 | Dragón | ____ |\n| Apoc. 17:9-10 | Siete cabezas | ____ |\n| Apoc. 17:12 | Diez cuernos | ____ |\n| Apoc. 17:15 | Agua | ____ |\n\nPresta atención a lo siguiente:\n\n- (1) el significado del símbolo es expresado claramente en el texto bíblico, lo que facilita la tarea del intérprete;\n\n- (2) el significado se encuentra en su entorno inmediato, lo que sugiere que debemos prestar mucha atención al contexto de un versículo; y\n\n- (3) un símbolo puede tener más de un significado, pero debemos aceptar el elegido por el escritor bíblico. \n Por ejemplo, el agua puede ser un símbolo de vida (Juan 4:10-14; Apoc. 21:6), pero en algunos contextos, como en Apocalipsis 17:15, simboliza «muchedumbres».\n\nAl tratar con un símbolo cuyo significado no está claramente expresado en el texto donde aparece, debemos estudiar los diferentes significados que recibe en todos los pasajes donde aparece tal símbolo y seleccionar en oración el que parezca más compatible con el contexto inmediato del texto que nos interesa.\n\n¿Por qué en la Biblia se utilizan símbolos en estas profecías? ¿Por qué no se declaró explícitamente el significado de ellos para que no hubiera dudas al respecto? ¿Será porque Dios desea que estudiemos el tema de manera profunda y personal? ¿Pretende quizá ocultar el significado de algunos símbolos a ciertas personas? ¿Cuáles podrían ser las razones según tu opinión?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 38,
+              "display": "Dan. 2:38"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 21,
+              "display": "Dan. 8:21"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 12,
+              "verseStart": 9,
+              "display": "Apoc. 12:9"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 17,
+              "verseStart": 15,
+              "display": "Apoc. 17:15"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 44,
+              "display": "Dan. 2:44-45",
+              "verseEnd": 45
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 17,
+              "display": "Dan. 7:17"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 1,
+              "verseStart": 20,
+              "display": "Apoc. 1:20"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 4,
+              "verseStart": 5,
+              "display": "Apoc. 4:5"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 17,
+              "verseStart": 9,
+              "display": "Apoc. 17:9-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 17,
+              "verseStart": 12,
+              "display": "Apoc. 17:12"
+            },
+            {
+              "book": "Juan",
+              "chapter": 4,
+              "verseStart": 10,
+              "display": "Juan 4:10-14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 21,
+              "verseStart": 6,
+              "display": "Apoc. 21:6"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:2b13bcec99201c6d4a56b4e9097080bc331b423709a22458a8438f84ca3c3b52",
+            "fingerprints": {
+              "body": "sha256:3e710f9e1fd81d54b16ca8ff4a7b86cd7deacb744ea7bdba51c53124a4546a66",
+              "title": "sha256:63e608c0fae3983db67c6916829c00dca25acfd556a7814851463b3f22a80a63",
+              "date": "sha256:76a08ff6788a34da3bafe158b3d24592188fa0572fcdef1fcddbbc86e1f1e71d"
+            },
+            "printedDate": "Martes 29 de diciembre",
+            "language": "es",
+            "location": "Documento · Martes",
+            "file": "leccion 1.html"
+          }
         },
         {
           "id": "miercoles",
           "dayName": "Miércoles",
           "date": "2026-12-30",
-          "title": "Miércoles",
-          "contentMarkdown": ""
+          "title": "LA OPINIÓN DE PABLO ACERCA DE LA PROFECÍA",
+          "contentMarkdown": "«Nadie los engañe en ninguna manera, porque ese día no vendrá sin que antes venga la apostasía y se manifieste el hombre de pecado, el hijo de perdición, que se opondrá y se exaltará contra todo lo que se llama Dios, o que se adora; hasta sentarse en el templo de Dios como Dios, haciéndose pasar por Dios. ¿No se acuerdan de que cuando estaba todavía con ustedes les decía esto? Ahora saben lo que impide que a su tiempo se manifieste; porque el misterio de iniquidad ya está obrando; solo espera que sea quitado de en medio el que ahora lo detiene. Entonces se manifestará aquel inicuo, a quien el Señor matará con el aliento de su boca y destruirá con el resplandor de su venida» *(2 Tes. 2:3–8)*.\n\nLee atentamente el texto anterior a la luz del tema de la lección de esta semana: cómo interpretar correctamente las profecías. Pablo señala aquí una serie de acontecimientos proféticos que habrían de culminar en la segunda venida. Enumera los acontecimientos mencionados por Pablo en los versículos anteriores en el orden en que aparecen:\n\n1. ____\n\n2. ____\n\n3. ____\n\n4. ____\n\nSegún Pablo, algunos de estos eventos ya habían comenzado a ocurrir en su época («el misterio de iniquidad ya está obrando» [2 Tes. 2:7]). Por lo tanto, Pablo, al igual que Daniel, sitúa el cumplimiento de la profecía apocalíptica dentro del curso de la historia, comenzando en su propia época y culminando en el fin del mundo. Aquí hay otra evidencia en favor de la interpretación **historicista** de la profecía, según la cual los acontecimientos siguen una secuencia histórica que puede rastrearse a lo largo de la historia hasta la segunda venida. Esto significa que Pablo no creía que las profecías se habían cumplido exclusivamente en el pasado (postura conocida como «preterismo»), ni que habrían de cumplirse exclusivamente en un futuro remoto (interpretación conocida como «futurismo»).\n\nAl observar el cumplimiento progresivo de las profecías a lo largo de la historia, tal como fue predicho, ¿cómo resulta fortalecida nuestra confianza en las que aún quedan por cumplirse?",
+          "studyReferences": [
+            {
+              "book": "2 Tesalonicenses",
+              "chapter": 2,
+              "verseStart": 3,
+              "display": "2 Tes. 2:3–8",
+              "verseEnd": 8
+            },
+            {
+              "book": "2 Tesalonicenses",
+              "chapter": 2,
+              "verseStart": 7,
+              "display": "2 Tes. 2:7"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:2b13bcec99201c6d4a56b4e9097080bc331b423709a22458a8438f84ca3c3b52",
+            "fingerprints": {
+              "body": "sha256:52a1e6c1ecdd23d5d503300a8e1071ed0d9980d0f15ecbe01d863f8211f9b0d1",
+              "title": "sha256:879a79330531185f2033a08d18418a71026455613770fed10098fecf4894a2fd",
+              "date": "sha256:fd2b1a0695eb23c1db5d89f75b3e7ce54df2ae341fac8cc9a1be0acab97395df"
+            },
+            "printedDate": "Miércoles 30 de diciembre",
+            "language": "es",
+            "location": "Documento · Miercoles",
+            "file": "leccion 1.html"
+          }
         },
         {
           "id": "jueves",
           "dayName": "Jueves",
           "date": "2026-12-31",
-          "title": "Jueves",
-          "contentMarkdown": ""
+          "title": "LA INTERPRETACIÓN CENTRADA EN CRISTO (LUC. 24:27; JUAN 5:39)",
+          "contentMarkdown": "El propósito principal de la profecía apocalíptica no es predecir los acontecimientos finales, sino destacar el hecho de que Cristo es el único capaz de derrotar al mal que intenta controlar el curso de la historia. El libro de Daniel muestra este enfoque centrado en Cristo mediante la variedad de títulos referidos a Jesús en las diferentes profecías apocalípticas.\n\nRelaciona cada título de Cristo con el pasaje correspondiente del libro de Daniel. Luego, en el espacio en blanco, escribe el significado del título:\n\n| Título | Versículo | Significado |\n| --- | --- | --- |\n| Hijo de Hombre | Dan. 7:13 | ____ |\n| Príncipe de los ejércitos | Dan. 8:11 | ____ |\n| Príncipe de los príncipes | Dan. 8:25 | ____ |\n| Mesías Príncipe | Dan. 9:25 | ____ |\n| Mesías | Dan. 9:26 | ____ |\n| Miguel, uno de los principales príncipes | Dan. 10:13 | ____ |\n| Miguel, el Príncipe de ustedes | Dan. 10:21 | ____ |\n| Miguel, el gran Príncipe | Dan. 12:1 | ____ |\n\nApocalipsis también destaca la centralidad de Cristo en el conflicto final. Los títulos cristológicos abundan en el libro, indicando la obra multifacética de nuestro Salvador. Él es el soberano de los reyes de la tierra (Apoc. 1:5), el Hijo de Dios (Apoc. 2:18), el León y la Raíz (Apoc. 5:5), el Cordero (Apoc. 5:6), el Verbo de Dios (Apoc. 19:13) y el Rey de reyes y Señor de señores (Apoc. 19:16). Por medio de él, y solo de él, somos redimidos (Apoc. 5:9), purificados del pecado (Apoc. 7:14) y vencedores del mal (Apoc. 12:11). En el conflicto final, los poderes que luchan contra él y su pueblo serán destruidos (Apoc. 17:14).\n\nNo es de extrañar que en las Escrituras se nos exhorte una y otra vez a regocijarnos, a confiar y a tener fe. Dios tiene el control a pesar de las apariencias. Puesto que Jesús nos redimió y derrotó al enemigo en la cruz, nos invita a compartir los frutos de lo que ha logrado por nosotros. Él se hizo cargo de las consecuencias de nuestros pecados y se asegura de que quienes aceptan su sacrificio no tengan que hacer frente a ellas.\n\nUna cosa es segura: a pesar de todas las visiones de bestias y guerras, terremotos, plagas y otras calamidades del fin de los tiempos, Jesús nos asegura la victoria final, sin importar lo que nos suceda aquí y ahora, siempre y cuando sigamos aceptándolo.\n\nSi estás pasando por una situación difícil, estudia las promesas de la victoria final en Cristo y utilízalas para dar y recibir consuelo y esperanza en un mundo que a menudo ofrece poco de ambas cosas.",
+          "studyReferences": [
+            {
+              "book": "Lucas",
+              "chapter": 24,
+              "verseStart": 27,
+              "display": "LUC. 24:27"
+            },
+            {
+              "book": "Juan",
+              "chapter": 5,
+              "verseStart": 39,
+              "display": "JUAN 5:39"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 13,
+              "display": "Dan. 7:13"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 11,
+              "display": "Dan. 8:11"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 25,
+              "display": "Dan. 8:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 25,
+              "display": "Dan. 9:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 26,
+              "display": "Dan. 9:26"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 10,
+              "verseStart": 13,
+              "display": "Dan. 10:13"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 10,
+              "verseStart": 21,
+              "display": "Dan. 10:21"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 12,
+              "verseStart": 1,
+              "display": "Dan. 12:1"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 1,
+              "verseStart": 5,
+              "display": "Apoc. 1:5"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 2,
+              "verseStart": 18,
+              "display": "Apoc. 2:18"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 5,
+              "verseStart": 5,
+              "display": "Apoc. 5:5"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 5,
+              "verseStart": 6,
+              "display": "Apoc. 5:6"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 19,
+              "verseStart": 13,
+              "display": "Apoc. 19:13"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 19,
+              "verseStart": 16,
+              "display": "Apoc. 19:16"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 5,
+              "verseStart": 9,
+              "display": "Apoc. 5:9"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 7,
+              "verseStart": 14,
+              "display": "Apoc. 7:14"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 12,
+              "verseStart": 11,
+              "display": "Apoc. 12:11"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 17,
+              "verseStart": 14,
+              "display": "Apoc. 17:14"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:2b13bcec99201c6d4a56b4e9097080bc331b423709a22458a8438f84ca3c3b52",
+            "fingerprints": {
+              "body": "sha256:7c620a06cdb0637dab3e79dca5b2414d69664b37120a75bd978604b722002abe",
+              "title": "sha256:3eca55c062ab9499f084ee02b8a2123d9d2acc57c4ad090cf238cbe619745c1b",
+              "date": "sha256:7bf6d2e4c96f1e2ce80259d834c6a94f855f14ac85a7a9ed4005c2abe71194c7"
+            },
+            "printedDate": "Jueves 31 de diciembre",
+            "language": "es",
+            "location": "Documento · Jueves",
+            "file": "leccion 1.html"
+          }
         },
         {
           "id": "viernes",
           "dayName": "Viernes",
           "date": "2027-01-01",
-          "title": "Viernes",
-          "contentMarkdown": ""
+          "title": "PARA ESTUDIAR Y MEDITAR",
+          "contentMarkdown": "Lee el capítulo titulado «El Apocalipsis» en el libro *Los hechos de los apóstoles*, de Elena de White, pp. 477–488.\n\n> «El sistema historicista de interpretación apocalíptica fue el utilizado por los primeros padres de la iglesia hasta el siglo V d. C. LeRoy E. Froom ha demostrado que se produjo un cambio significativo en la interpretación profética cuando Agustín definió el reino de Dios como la iglesia cristiana y espiritualizó el milenio, convirtiéndolo en un símbolo de la era cristiana (*The Prophetic Faith of Our Fathers*, t. 1, pp. 473–491). Sus opiniones prevalecieron durante la Edad Media, hasta la Reforma protestante. Los reformadores restablecieron el historicismo como método para la interpretación de Daniel y Apocalipsis»\n>  **— *The Seventh-day Adventist Encyclopedia*, 2.ª ed., t. 1, pp. 698-699.**\n\n> «En el Apocalipsis están reveladas las cosas profundas de Dios. […] Sus verdades se dirigen tanto a los que viven en los últimos días de la historia de esta tierra como a los que vivían en los días de Juan. Algunas de las escenas descritas en esa profecía pertenecen al pasado, otras se están cumpliendo ahora; algunas tienen que ver con el fin del gran conflicto entre los poderes de las tinieblas y el Príncipe del cielo, y otras revelan los triunfos y las alegrías de los redimidos en la tierra nueva»\n>  **— Elena de White, *Los hechos de los apóstoles*, pp. 481-482.**\n\n### PREGUNTAS PARA DIALOGAR:\n\n1. ¿Por qué es importante que la iglesia utilice un método de interpretación profética respaldado por las propias Escrituras, en lugar de los métodos populares o «académicos» actuales?\n\n2. Algunas profecías aún no se han cumplido. ¿Hasta qué punto es seguro intentar interpretarlas? ¿Cómo se puede hacer esto? ¿Cómo pueden ayudar los escritos de Elena de White a la hora de intentar interpretar las profecías?\n\n3. Tanto la interpretación preterista como la futurista eliminan de la profecía toda la historia cristiana. Solo el método historicista mantiene la era cristiana en el primer plano de las profecías.",
+          "studyReferences": [],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:2b13bcec99201c6d4a56b4e9097080bc331b423709a22458a8438f84ca3c3b52",
+            "fingerprints": {
+              "body": "sha256:14fb79ae85f11672145479afa118dc1def84383c1c350172d2c42301fbe7af0e",
+              "title": "sha256:57a8fd9d05afba61d8e6ae1f2e923e95d2c9acd65a71d293b1272db5c89cf6e1",
+              "date": "sha256:ff883158e65e5b0a81c0913f90cbee1bc8f2ae3f181fe7f615e81a77ce3033d8"
+            },
+            "printedDate": "Viernes 1.° de enero",
+            "language": "es",
+            "location": "Documento · Viernes",
+            "file": "leccion 1.html"
+          }
         }
       ],
-      "resources": []
+      "resources": [],
+      "summary": "",
+      "imageAlt": "",
+      "imageAsset": {
+        "url": "/images/editorial/2027-q1/leccion-01-5a74618325cd.jpg",
+        "sha256": "sha256:5a74618325cdf953fdf277bfcc14a56db6aae91dee3263693fceb69daaa2aaa9",
+        "sizeBytes": 432621,
+        "kind": "image",
+        "name": "lecc01.jpg",
+        "cmsManaged": true,
+        "storage": "local"
+      },
+      "image": "/images/editorial/2027-q1/leccion-01-5a74618325cd.jpg"
     },
     {
       "id": "leccion-02",
       "number": 2,
-      "title": "Lección 02",
+      "title": "El ABC de las Profecías Apocalípticas (Dan. 2 Y 7)",
       "dateRange": "2 de enero al 8 de enero",
       "startDate": "2027-01-02",
       "endDate": "2027-01-08",
@@ -78,58 +530,472 @@
           "id": "sabado",
           "dayName": "Sábado",
           "date": "2027-01-02",
-          "title": "Sábado",
-          "contentMarkdown": ""
+          "title": "Sábado 2 de enero",
+          "contentMarkdown": "**LEE PARA EL ESTUDIO DE ESTA SEMANA:** Daniel 2 y 7.\n\n**PARA MEMORIZAR:** «Y el reino, el dominio y la majestad de los reinos debajo de todo el cielo serán dados al pueblo de los santos del Altísimo, cuyo reino es reino eterno; y todos los dominios le servirán y obedecerá» (Dan. 7:27).\n\nAlgunas de las profecías más impresionantes para fortalecer la fe en toda la Escritura se encuentran en Daniel 2 y Daniel 7. Allí Daniel describe, en virtud del poder divino, el transcurso de la historia mundial desde su propia época hasta la nuestra y hasta el fin del mundo, cuando Dios establezca su reino definitivo.\n\nSi alguien necesitó alguna vez un fundamento «racional» para creer en la inspiración de la Biblia, Dios lo ha proporcionado en estos dos capítulos. Es interesante que ambos describen los mismos eventos desde diferentes perspectivas. Mientras que Daniel 2 hace hincapié en el auge y la caída de los reinos de la tierra, Daniel 7 se centra en la experiencia del pueblo de Dios antes de que se establezca finalmente ese reino eterno.\n\nIndependientemente de sus diferencias, tanto el capítulo 2 como el 7 describen la historia desde un ángulo espiritual que no se encuentra en los libros de historia convencionales. Ambos capítulos muestran que la historia es, en última instancia, el escenario de la actividad de Dios. Y ambos capítulos terminan con una nota de triunfo: el reino de Dios vencerá a los reinos de la tierra. En la victoria final, el Hijo del hombre es el instrumento indispensable a través del cual su pueblo hereda el reino.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 27,
+              "display": "Dan. 7:27"
+            }
+          ],
+          "keyVerse": {
+            "reference": {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 27,
+              "display": "Dan. 7:27"
+            },
+            "text": "Y el reino, el dominio y la majestad de los reinos debajo de todo el cielo serán dados al pueblo de los santos del Altísimo, cuyo reino es reino eterno; y todos los dominios le servirán y obedecerá"
+          },
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:6d80c8a0517922cc3ce9df6fedcf44c50a45734280e49fdfb9045de79316cc67",
+            "fingerprints": {
+              "body": "sha256:7aae241817f49964a98fcc5a4fae65cf049145da5d5e40b4630f0cb51bc71bc7",
+              "title": "sha256:17592f75e7a3139229f4c136173417e7980d8f627afdf867335e00b237f5283f",
+              "verse": "sha256:d0bf337423212297ca1075206d521d88408f35850d01e62534b9eef2fc76d68d",
+              "date": "sha256:4cb7f522c9ca5fb2d557edd6aafe1249e6f172ba5408c626ff527534e4267520"
+            },
+            "printedDate": "Sábado 2 de enero",
+            "language": "es",
+            "location": "Documento · Sábado 2 de enero",
+            "file": "leccion 2.html"
+          }
         },
         {
           "id": "domingo",
           "dayName": "Domingo",
           "date": "2027-01-03",
-          "title": "Domingo",
-          "contentMarkdown": ""
+          "title": "Domingo 3 de enero",
+          "contentMarkdown": "### DOS VISIONES PARALELAS\n\nAunque se encuentran en capítulos diferentes y utilizan símbolos distintos, las profecías de Daniel 2 y Daniel 7 son paralelas:\n\n| Daniel 2 | Daniel 7 |\n| --- | --- |\n| Oro (Dan. 2:32) | León (Dan. 7:4) |\n| Plata (Dan. 2:32) | Oso (Dan. 7:5) |\n| Bronce (Dan. 2:32) | Leopardo (Dan. 7:6) |\n| Hierro (Dan. 2:33) | Cuarta bestia (Dan. 7:7-8) |\n| Reino de Dios (Dan. 2:34-35) | Reino de Dios (Dan. 7:14) |\n\n¿Qué grandes reinos representan estos símbolos? El Señor consideró tan importante la identificación de esos reinos que incluyó el significado de los tres primeros símbolos en el libro de Daniel y dejó clara la identidad del cuarto. El primero (la cabeza de oro en Dan. 2 y el león en Dan. 7) es Babilonia (Dan. 2:38). El segundo reino (la plata y el oso) es identificado en Daniel 5:28, 30-31 y Daniel 8:20 como el Imperio medo-persa. El tercero (el bronce y el leopardo) está simbolizado por un macho cabrío en Daniel 8:21 y se lo identifica como Grecia en Daniel 8:21 y 11:2. El nombre del cuarto reino (el hierro y la cuarta bestia) no es hecho explícito, pero solo un poder, Roma, coincide con su descripción a la luz de la historia mundial.\n\n¿Qué características del cuarto reino en Daniel 2 y de la cuarta bestia en Daniel 7 hacen de Roma la única identificación lógica posible?\n\n volver a exponer de form \n\nEl fenómeno que se observa en estas profecías se conoce como «recapitulación», ( **Fuera del estudio bíblico, recapitulación también significa resumir oa breve y ordenada lo esencial de un tema, discurso o proceso ya tratado anteriormente.**) una palabra técnica del ámbito de la teología para referirse a la repetición, aunque no de forma idéntica, de ciertas profecías, para reforzar su mensaje básico desde ángulos diferentes. En otras palabras, abarcan el mismo período histórico desde perspectivas diferentes, revelando así nuevos elementos acerca de los eventos descritos. Por ejemplo, Daniel 2 y Daniel 7 trazan la historia desde la época de Babilonia hasta el fin. Sin embargo, aunque el capítulo 7 repite básicamente el contenido del capítulo 2, también lo amplía.\n\nJosé era el único adventista en su familia de ateos y escépticos. Solo después de estudiar Daniel 2 y 7 con ellos, comenzaron a interesarse en sus creencias. ¿Por qué estas dos profecías inclinan a las personas a aceptar la validez de la Palabra de Dios?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Dan. 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Dan. 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 32,
+              "display": "Dan. 2:32"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 4,
+              "display": "Dan. 7:4"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 5,
+              "display": "Dan. 7:5"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 6,
+              "display": "Dan. 7:6"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 33,
+              "display": "Dan. 2:33"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 7,
+              "display": "Dan. 7:7-8",
+              "verseEnd": 8
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 34,
+              "display": "Dan. 2:34-35",
+              "verseEnd": 35
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 14,
+              "display": "Dan. 7:14"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 38,
+              "display": "Dan. 2:38"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 5,
+              "verseStart": 28,
+              "display": "Daniel 5:28"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 5,
+              "verseStart": 30,
+              "display": "Daniel 5:30-31",
+              "verseEnd": 31
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 20,
+              "display": "Daniel 8:20"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 21,
+              "display": "Daniel 8:21"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 11,
+              "verseStart": 2,
+              "display": "Daniel 11:2"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:6d80c8a0517922cc3ce9df6fedcf44c50a45734280e49fdfb9045de79316cc67",
+            "fingerprints": {
+              "body": "sha256:7759006938c2d9db9df51d7408bf62a013e703ce49b5ec8740880f03cbc61b20",
+              "title": "sha256:4cc3626d67406190203e590b8af67e5d7bbc7a2e7f8d4d2d7b377c07b3f5fa55",
+              "date": "sha256:49a797306ce5219d1826d4c05d917f9bc56cc4cfc5b836726e8417778f3482b3"
+            },
+            "printedDate": "Domingo 3 de enero",
+            "language": "es",
+            "location": "Documento · Domingo 3 de enero",
+            "file": "leccion 2.html"
+          }
         },
         {
           "id": "lunes",
           "dayName": "Lunes",
           "date": "2027-01-04",
-          "title": "Lunes",
-          "contentMarkdown": ""
+          "title": "Lunes 4 de enero",
+          "contentMarkdown": "### LA CUARTA BESTIA\n\n«Y el cuarto reino será fuerte como el hierro; y así como el hierro desmenuza y rompe todas las cosas, desmenuzará y quebrantará a todos» (Dan. 2:40).\n\n«Entonces quise saber la verdad acerca de la cuarta bestia que era tan diferente de las otras, espantosa en gran manera, que tenía dientes de hierro, uñas de bronce, que devoraba y desmenuzaba, y pisoteaba las sobras con sus pies» (Dan. 7:19; ver también 7:7).\n\n¿Qué similitud existe entre el lenguaje utilizado en Daniel 7 para describir el cuarto reino y las palabras con que es descrito en Daniel 2?\n\nLa bestia que representa al Imperio romano no se parece a ninguna otra. Daniel la describe como «espantosa, terrible y muy fuerte» (Dan. 7:7), como un poder invicto comprometido con la conquista por medio de la guerra. Los historiadores afirman que «la política romana fue agresiva desde finales del siglo III [a. C.]» y que no mostró interés en resolver las disputas mediante negociaciones, sino más bien exigiendo a otras naciones lo que hacía inevitable la guerra (A. E. Austin, ed. The Cambridge Ancient History [Cambridge University Press, 1989], t. 8, p. 382). La crueldad representada por los «dientes de hierro» (Dan. 7:19) caracterizaba la actitud del Imperio romano para con quienes sucumbían a su poder.\n\n¿Qué le sucedería al poderoso Imperio romano?\n\n**Lee Daniel 2:41 y 7:24.**\n\n«Y lo que viste de los pies y los dedos, en parte de barro cocido de alfarero y en parte de hierro, será un reino dividido; mas habrá en él algo de la fuerza del hierro, así como viste hierro mezclado con barro cocido.» (Daniel 2:41) \n «Y los diez cuernos significan que de aquel reino se levantarán diez reyes; y tras ellos se levantaráotro, el cual será diferente de los primeros, y a tres reyes derribará.» (Daniel 7:24)\n\n Se pueden dar muchas razones para la desintegración del Imperio romano, pero las masivas y continuas invasiones de pueblos «bárbaros» a partir de la segunda mitad del siglo IV d. C. fueron las que finalmente lo derrocaron. A diferencia de los tres imperios que la precedieron, Roma no fue sustituida por otro imperio único, como Medo-Persia sustituyó a Babilonia o Grecia a MedoPersia. En cambio, se dividió en entidades más pequeñas, tal y como mostró la visión de Daniel.\n\n¡Cuán asombroso es que Daniel describiera con tanta precisión la caída de la Roma pagana siglos antes de que ocurriera! Si Dios puede predecir el futuro de los imperios, sin duda también tiene en sus manos nuestro futuro individual. ¿Cómo te reconforta ese conocimiento, especialmente en medio de terribles pruebas?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 40,
+              "display": "Dan. 2:40"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 19,
+              "display": "Dan. 7:19"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 7,
+              "display": "Dan. 7:7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 41,
+              "display": "Daniel 2:41"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 24,
+              "display": "Daniel 7:24"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:6d80c8a0517922cc3ce9df6fedcf44c50a45734280e49fdfb9045de79316cc67",
+            "fingerprints": {
+              "body": "sha256:2c9c682e487324b4d5545bd5c19d1bf545769b8f6c3a1d12c837c4a66623dd0f",
+              "title": "sha256:7d3d8ceda00312a7567bfed36b97cd83558416b9dd07981f7f8373c4ec85bd6a",
+              "date": "sha256:f2cf3ab571293e4bcb71cffad54dba7b315f5ef88f1c833eeeb37bc090c8a861"
+            },
+            "printedDate": "Lunes 4 de enero",
+            "language": "es",
+            "location": "Documento · Lunes 4 de enero",
+            "file": "leccion 2.html"
+          }
         },
         {
           "id": "martes",
           "dayName": "Martes",
           "date": "2027-01-05",
-          "title": "Martes",
-          "contentMarkdown": ""
+          "title": "Martes 5 de enero",
+          "contentMarkdown": "### EL CUERNO PEQUEÑO: PARTE 1\n\nThomas Hobbes, un famoso filósofo británico del siglo XVII, afirmó que, si alguien «considera el origen de este gran dominio eclesiástico, percibirá fácilmente que el papado no es sino el fantasma del fallecido Imperio romano, que se sienta coronado sobre su tumba. Porque así brotó súbitamente el papado de las ruinas de ese poder pagano» (Leviatán [Editora nacional, 1965], p. 729).\n\n**Lee Daniel 7:8, 24 y describe con tus propias palabras el surgimiento del cuerno pequeño. ¿Qué acontecimientos relativos a su surgimiento ayudan a identificarlo con certeza?**\n\n«Mientras yo contemplaba los cuernos, he aquí que otro cuerno pequeño salía entre ellos, y delante de él fueron arrancados tres cuernos de los primeros; y he aquí que este cuerno tenía ojos como de hombre, y una boca que hablaba grandes cosas.» (Daniel 7:8) \n\n«Y los diez cuernos significan que de aquel reino se levantarán diez reyes; y tras ellos se levantará otro, el cual será diferente de los primeros, y a tres reyes derribará.» (Daniel 7:24)\n\nLa identificación del poder representado por el cuerno pequeño es de vital importancia para la interpretación de Daniel 7. La profecía proporciona varios datos que ayudan a reconocerlo con certeza:\n\n1. El cuerno pequeño surge de la cuarta bestia (Dan. 7:24); por lo tanto, forma parte de él.\n\n2. Aparece después de los otros diez cuernos (Dan. 7:8), que representan el colapso y la división del Imperio romano. Por lo tanto, el cuerno pequeño surgió después del colapso de este imperio.\n\n3. Como revela Daniel 7:20, el poder así representado se vuelve más grande que los otros cuernos («literalmente, “su apariencia grande más que sus compañeros”» [Comentario bíblico adventista, t. 4, p. 857; ver también el material correspondiente al versículo 20]); es decir, representaba una entidad más poderosa que los demás reinos de la Roma dividida.\n\n4. Tres de los diez cuernos fueron arrancados (Dan. 7:8). Esto significa que tres potencias serían eliminadas para que pudiera ejercer su poder en plenitud.\n\n¿Qué potencia surgió de las ruinas de la Roma pagana para convertirse en una influencia dominante entre los reinos divididos? La respuesta es evidente: la iglesia romana. El historiador Richard P. C. Hanson comenta que, aunque la iglesia «no estaba preparada formalmente para el colapso espantoso y sin precedentes de la sociedad en la que había madurado, cuando la crisis llegó, encontró en sí misma el poder para hacer frente a la situación, resistir, sobrevivir y, finalmente, avanzar mucho en la penetración y el control de la nueva situación provocada por las invasiones y los asentamientos bárbaros» («The Church and the Collapse of the Western Roman Empire», en Church and State in the Early Church, ed. Everett Ferguson [New York: Garland Publishing, 1993], t. 7, p. 385).\n\n¿Cómo podemos explicar los textos que hemos estudiado hoy de una manera que no parezca intolerante? ¿Cómo podemos demostrar que no estamos hablando de individuos, sino de una institución? ¿Podemos hacer esa distinción con honestidad? Dialoga con tu clase al respecto.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 8,
+              "display": "Dan. 7:8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 24,
+              "display": "Dan. 7:24"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 20,
+              "display": "Daniel 7:20"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:6d80c8a0517922cc3ce9df6fedcf44c50a45734280e49fdfb9045de79316cc67",
+            "fingerprints": {
+              "body": "sha256:28e7486e69d81687cb02b1fbb0f9142aad4b951a60eb127a9a0cbca034f24e82",
+              "title": "sha256:c3a8373b78193594d02bd18116cbc8816fb24dd7a40767ba1479db557154bb12",
+              "date": "sha256:5f97582eefee30bf0b41b8f8904219f41c4fd9d0261217002cbc1afbfa96c3e0"
+            },
+            "printedDate": "Martes 5 de enero",
+            "language": "es",
+            "location": "Documento · Martes 5 de enero",
+            "file": "leccion 2.html"
+          }
         },
         {
           "id": "miercoles",
           "dayName": "Miércoles",
           "date": "2027-01-06",
-          "title": "Miércoles",
-          "contentMarkdown": ""
+          "title": "Miércoles 6 de enero",
+          "contentMarkdown": "### EL CUERNO PEQUEÑO: PARTE 2\n\n«Hablará palabras contra el Altísimo, a los santos del Altísimo quebrantará, y tratará de cambiar los tiempos y la ley. Y serán entregados en su mano por un tiempo, dos tiempos y medio tiempo» (Dan. 7:25).\n\nDaniel dedica mucho tiempo a dar detalles específicos de la actividad del cuerno pequeño, la Roma papal:\n\n1. **Habla grandes palabras contra Dios.** La iglesia hablaba con autoridad a través de su magisterio, definiendo dogmas y creencias, y exigiendo sumisión a ellos. La verdad y el error se combinaron en el proceso. En consecuencia, se aceptaron como verdad enseñanzas contrarias a las Escrituras (por ejemplo, la inmortalidad del alma, el sacramento de la penitencia, el purgatorio, la mediación de los santos, etc.).\n\n2. **Persecución.** Los que no se sometían a los dogmas eran perseguidos e incluso asesinados. Durante la Inquisición, se utilizó la tortura contra los «enemigos» de la iglesia. «En 1252, [el papa] Inocencio IV autorizó la aplicación de torturas a los herejes por parte de las autoridades civiles, y más tarde, la tortura pasó a ocupar un lugar reconocido en el procedimiento de los tribunales inquisitoriales» (New Catholic Encyclopedia [The Catholic University of America, 1967], t. 14, p. 208).\n\n3. **Cambio de la ley.** El cambio más drástico y audaz introducido por la unión de la Iglesia y el Estado fue el de la ley de Dios. El día de descanso bíblico, el séptimo día semanal, el sábado, fue reemplazado por el domingo. Este cambio fue hecho sobre la base de la autoridad magisterial de la iglesia y sigue siendo el día de descanso entre los católicos y la mayoría de las confesiones protestantes. Una fuente católica dice lo siguiente al respecto: «¿Por qué observamos el domingo en lugar del sábado? [...] Porque la iglesia católica [...] transfirió la solemnidad del sábado al domingo» (Peter Geiermann, The Convert’s Catechism of Catholic Doctrine [Herder, 1937], p. 50).\n\n1. «Hablará palabras contra el Altísimo» El comentario vincula esta expresión con la arrogancia y las pretensiones de autoridad de este poder por encima de Dios y de su Palabra (en paralelo con las «grandes cosas» de Daniel 7:8 y la blasfemia de Apocalipsis 13:5–6). En la lectura adventista, esto se asocia con la afirmación de autoridad suprema para definir dogmas, perdonar pecados o colocarse en el lugar de Dios/Cristo en asuntos espirituales. \n2. «A los santos del Altísimo quebrantará»Se refiere a la persecución religiosa ejercida contra los fieles que no se sometían a las imposiciones o doctrinas de este poder. El comentario señala cómo, a lo largo de la historia medieval (incluyendo la unión entre el poder eclesiástico y el civil, y los tribunales inquisitoriales), los disidentes o «herejes» sufrieron persecución, opresión y muerte.\n3. «Y tratará de cambiar los tiempos y la ley» El matiz de «tratará» / «pensará»: El texto bíblico indica que intentará o creerá cambiar la ley de Dios; aunque puede alterar la observancia humana o introducir cambios en la práctica religiosa, no puede anular realmente el carácter moral de la ley divina. «Los tiempos y la ley»: En el enfoque adventista, se destaca especialmente la pretensión de modificar lo relacionado con la ley de Dios —en particular, el cuarto mandamiento referente al día de reposo (el sábado del séptimo día frente al domingo)—, así como la interferencia en tiempos y ordenanzas sagradas o proféticas. \n4. «Un tiempo, dos tiempos y medio tiempo»El comentario explica este período profético utilizando el principio de día por año: Un «tiempo» = 1 año (360 días en el cómputo profético).«Dos tiempos» = 2 años (720 días).«Medio tiempo» = medio año (180 días).En total suman 3 años y medio, equivalentes a 1260 días proféticos (mencionados también como 42 meses o 1260 días en Apocalipsis 11–13), lo que en la cronología adventista se interpreta como 1260 años literales (tradicionalmente ubicados entre el 538 d. C. y 1798 d. C.).\n\nIncluso un estudio superficial de Daniel 2 y Daniel 7 revela que el Señor nos ha dado muchos más detalles acerca del cuerno pequeño y su actividad que sobre cualesquiera de los otros poderes descritos. ¿Qué nos dice esto acerca de la importancia de saber quién es exactamente este poder? ¿Por qué debemos tener presente la verdad acerca del cuerno pequeño y lo que representa, especialmente en una época de grandes tendencias ecuménicas?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Dan. 7:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 8,
+              "display": "Daniel 7:8"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 13,
+              "verseStart": 5,
+              "display": "Apocalipsis 13:5–6",
+              "verseEnd": 6
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 11,
+              "verseStart": 0,
+              "display": "Apocalipsis 11"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:6d80c8a0517922cc3ce9df6fedcf44c50a45734280e49fdfb9045de79316cc67",
+            "fingerprints": {
+              "body": "sha256:16f7b97cbf01c23b5df91e41bb6f29574b61f5a27877c3d04b980133b2aaeb4c",
+              "title": "sha256:68175f35320bc445acc1b2b292887d6524bb820d294abb8e66ca0d83e825d19b",
+              "date": "sha256:fc28ae569a836faabf45369a9056dc8c2ca5a765ad5d869a993c413038e167e2"
+            },
+            "printedDate": "Miércoles 6 de enero",
+            "language": "es",
+            "location": "Documento · Miércoles 6 de enero",
+            "file": "leccion 2.html"
+          }
         },
         {
           "id": "jueves",
           "dayName": "Jueves",
           "date": "2027-01-07",
-          "title": "Jueves",
-          "contentMarkdown": ""
+          "title": "Jueves 7 de enero",
+          "contentMarkdown": "### LA PRIMERA PROFECÍA APOCALÍPTICA ACERCA DEL TIEMPO\n\n«Y serán entregados en su mano por un tiempo, dos tiempos y medio tiempo» (Dan. 7:25).\n\nA diferencia de los otros poderes mencionados en Daniel 7, el poder representado por el cuerno pequeño se distingue porque está acompañado de la primera profecía apocalíptica de Daniel acerca del tiempo. Es el único de los reinos del capítulo que es identificado con una profecía respecto del tiempo. Es claro que Dios quiere que sepamos qué representa este poder en particular.\n\n¿Qué significa el período profético «un tiempo, dos tiempos y medio tiempo» (Dan. 7:25) del cuerno pequeño?\n\nEn el simbolismo apocalíptico, un «día» a menudo representa un «año». Los eruditos de numerosas denominaciones han reconocido este principio desde hace mucho tiempo (los comentaristas judíos aplicaban el principio del día por año a los textos bíblicos siglos antes de que existieran los adventistas). El Antiguo Testamento ofrece numerosos ejemplos del principio del día simbólico equivalente a un año literal. Por ejemplo, 1 Samuel 20:6 dice: «Porque allí hay un sacrificio anual para toda la familia»; la palabra «anual» es en realidad traducción del término hebreo que significa literalmente «días». Este es solo uno de los muchos ejemplos.\n\n> **Lee 1 Reyes 1:1; la palabra hebrea traducida aquí como «años» significa literalmente «días». Observa también lo que dice Génesis 6:3, Números 14:34 y Ezequiel 4:6, y comprueba si puedes encontrar indicios del principio día por año también en esos textos.**\n\n«Cuando el rey David era viejo y avanzado en días, le cubrían de ropas, pero no se calentaba.» (1 Reyes 1:1) \n\n«Conforme al número de los días, de los cuarenta días en que reconocisteis la tierra, llevaréis vuestras iniquidades cuarenta años, un año por cada día; y conoceréis mi castigo.» (Números 14:34)\n\n«Y dijo Jehová: No contenderá mi espíritu con el hombre para siempre, porque ciertamente él es carne; mas serán sus días ciento veinte años.» (Génesis 6:3)\n\nEl «tiempo, dos tiempos y medio tiempo» de Daniel 7:25 es descrito en Apocalipsis 12:6 como 1260 días. Si el «tiempo, dos tiempos y medio tiempo» equivale a 1260 días, y un día equivale a un año, entonces el «tiempo, dos tiempos y medio tiempo», o 1260 días, equivale a 1260 años. Por lo tanto, el reinado del poder del cuerno pequeño (o, al menos, una de sus fases) habría de durar más de doce siglos.\n\nEn el año 538 d. C., tras retirarse de Roma los invasores arrianos, quedó allanado el camino para el auge de la Roma papal. Sorprendentemente, en 1798, exactamente 1260 años después, el general francés Berthier arrestó y exilió al papa Pío VI con la intención de poner fin al sistema católico romano. Antes de 1798, algunos estudiosos de estas profecías bíblicas habían llegado a la conclusión de que algo drástico sucedería a Roma a fines del siglo XVIII, y así fue. Para más información sobre este tema, lee el Comentario bíblico adventista, t. 4, p. 859.\n\n> **¿Cómo ayuda este enorme período (más de un milenio) a identificar al cuerno pequeño? ¿Cuántas potencias mundiales han existido durante tanto tiempo?**",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Daniel 7:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "1 Samuel",
+              "chapter": 20,
+              "verseStart": 6,
+              "display": "1 Samuel 20:6"
+            },
+            {
+              "book": "1 Reyes",
+              "chapter": 1,
+              "verseStart": 1,
+              "display": "1 Reyes 1:1"
+            },
+            {
+              "book": "Génesis",
+              "chapter": 6,
+              "verseStart": 3,
+              "display": "Génesis 6:3"
+            },
+            {
+              "book": "Números",
+              "chapter": 14,
+              "verseStart": 34,
+              "display": "Números 14:34"
+            },
+            {
+              "book": "Ezequiel",
+              "chapter": 4,
+              "verseStart": 6,
+              "display": "Ezequiel 4:6"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 12,
+              "verseStart": 6,
+              "display": "Apocalipsis 12:6"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:6d80c8a0517922cc3ce9df6fedcf44c50a45734280e49fdfb9045de79316cc67",
+            "fingerprints": {
+              "body": "sha256:d25777b0d27f1e235b62e632c9f4b2963460235ede2bc691fefcb4eefc93a624",
+              "title": "sha256:1bbf9b9ac32658366348bc4b4891c2c8aaab4efd48b16a346ace5ae2629fdd48",
+              "date": "sha256:1e9a7d4934f45286455cecbe42c2ef50ae66cecc10667e9f2cd9a022b7262d71"
+            },
+            "printedDate": "Jueves 7 de enero",
+            "language": "es",
+            "location": "Documento · Jueves 7 de enero",
+            "file": "leccion 2.html"
+          }
         },
         {
           "id": "viernes",
           "dayName": "Viernes",
           "date": "2027-01-08",
-          "title": "Viernes",
-          "contentMarkdown": ""
+          "title": "Viernes 8 de enero",
+          "contentMarkdown": "### PARA ESTUDIAR Y MEDITAR:\n\nLee lo que dice el Comentario bíblico adventista acerca de Daniel 2 y 7; también, Elena de White, «Una era de tinieblas espirituales», en El conflicto de los siglos, pp. 53-65. Lee lo siguiente para obtener más información acerca del tema de esta semana.\n\n**Las bestias y el Cordero:** «A Daniel se le dio una visión de bestias feroces que representan los poderes de la tierra. Pero la insignia del reino del Mesías es un cordero. Los reinos terrenales predominan mediante el empleo de la fuerza material, pero Cristo desterrará toda arma carnal, todo instrumento de sujeción. Su reino había de establecerse para elevar y ennoblecer a la humanidad caída» (Comentarios de Elena de White en el Comentario bíblico adventista, t. 4, p. 1193).\n\n**La apostasía cristiana:** «Cuando la iglesia primitiva se corrompió al apartarse de la sencillez del evangelio y aceptó costumbres y ritos paganos, perdió el Espíritu y el poder de Dios; y para dominar las conciencias de la gente buscó el apoyo del poder civil. El resultado fue el papado: una iglesia que dominaba el poder del Estado y se servía de él para promover sus propios fines, especialmente para extirpar la “herejía”» (Elena de White, El conflicto de los siglos, p. 496).\n\n### PREGUNTAS PARA DIALOGAR:\n\n1. ¿Por qué utilizó Dios el principio de recapitulación (ver el estudio del domingo) en lugar de dar al profeta una sola visión que incluyera todos los acontecimientos proféticos?\n\n2. Si participaras en un estudio bíblico acerca de este tema junto con católicos romanos, ¿qué enfoque adoptarías para romper las barreras que, sin duda, surgirían?\n\n3. En los últimos años se han firmado numerosos documentos de acercamiento ecuménico entre católicos romanos y protestantes. Como adventistas del séptimo día y a la luz de las profecías bíblicas, ¿cómo debemos responder de manera responsable a esas declaraciones?\n\n4. Muchas personas se muestran escépticas respecto del cristianismo debido a la historia sangrienta e intolerante de la iglesia. ¿Cómo podría la lección de esta semana ayudar a debilitar ese argumento común contra la validez de la fe cristiana?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:6d80c8a0517922cc3ce9df6fedcf44c50a45734280e49fdfb9045de79316cc67",
+            "fingerprints": {
+              "body": "sha256:a0908a3c27311649b3826777952537c2c44f4d1534b1e53af95928e55e8c5cf7",
+              "title": "sha256:efac0ee043ed66d985b3e8966511063a36338d4e471e81847d61a354f9281f79",
+              "date": "sha256:53ee1f10807cd34654fb91495d8ff7c0e891b1b020de25ff8a5fbf1988bde9b7"
+            },
+            "printedDate": "Viernes 8 de enero",
+            "language": "es",
+            "location": "Documento · Viernes 8 de enero",
+            "file": "leccion 2.html"
+          }
         }
       ],
-      "resources": []
+      "resources": [],
+      "summary": "",
+      "imageAlt": "Lección 02",
+      "imageAsset": {
+        "url": "/images/editorial/2027-q1/leccion-02-32a1f6691576.jpg",
+        "sha256": "sha256:32a1f6691576cb0bec7751b9843955285da0053a0f385724610fea7687665435",
+        "sizeBytes": 640635,
+        "kind": "image",
+        "name": "lecc02.jpg",
+        "cmsManaged": true,
+        "storage": "local"
+      },
+      "image": "/images/editorial/2027-q1/leccion-02-32a1f6691576.jpg"
     },
     {
       "id": "leccion-03",
       "number": 3,
-      "title": "Lección 03",
+      "title": "El Hijo del Hombre y el Juicio Final",
       "dateRange": "9 de enero al 15 de enero",
       "startDate": "2027-01-09",
       "endDate": "2027-01-15",
@@ -138,58 +1004,657 @@
           "id": "sabado",
           "dayName": "Sábado",
           "date": "2027-01-09",
-          "title": "Sábado",
-          "contentMarkdown": ""
+          "title": "Sábado 9 de enero",
+          "contentMarkdown": "**LEE PARA EL ESTUDIO DE ESTA SEMANA:** Génesis 3:8–19; Daniel 7:10; Romanos 14:10; 2 Corintios 5:10; Hebreos 9:27; Apocalipsis 20:12–15.\n\n**TEXTO PARA MEMORIZAR:** «De su presencia manaba un río de fuego, y a su servicio estaba una multitud imposible de ser contada. El Juez se sentó, y los libros fueron abiertos» (Dan. 7:10, RVC).\n\nLa semana pasada estudiamos Daniel 2 y 7, donde se muestra la secuencia de la historia en relación con la iglesia de Dios (Babilonia, Medopersia, Grecia y Roma [pagana y papal]). Sin embargo, no todos los acontecimientos descritos eran de naturaleza terrenal. De hecho, Daniel 7 culmina con una gran escena de juicio en el cielo, que conduce, en última instancia, al establecimiento del reino definitivo de Dios (Dan. 7:26-27).\n\nDaniel 7 menciona en tres ocasiones (vers. 9-11, 21-22, 25-26) que este gran juicio celestial tiene lugar después del «tiempo, tiempos y la mitad de un tiempo» referidos a la fase del dominio del cuerno pequeño. La secuencia se desarrolla de la siguiente manera:\n\n1. El cuerno pequeño (Dan. 7:24-25)\n\n24 Y los diez cuernos significan que de aquel reino se levantarán diez reyes; y tras ellos se levantará otro, el cual será diferente de los primeros, y a tres reyes derribará. 25 Y hablará palabras contra el Altísimo, y a los santos del Altísimo quebrantará, y pensará en cambiar los tiempos y la ley; y serán entregados en su mano hasta tiempo, y tiempos, y medio tiempo.\n\n2. Juicio celestial (Dan. 7:26)\n\n26 Pero se sentará el Juez, y le quitarán su dominio para que sea destruido y arruinado hasta el fin. Dan. 7:26\n\n3. Segunda venida (Dan. 7:27)\n\nDaniel 7:27 Y que el reino, y el dominio y la grandeza de los reinos debajo de todo el cielo, sea dado al pueblo de los santos del Altísimo, cuyo reino es reino eterno, y todos los dominios le servirán y obedecerán.\n\nPor lo tanto, el libro de Daniel se refiere claramente a un juicio previo al advenimiento. La mayoría de los cristianos creen en un juicio; la diferencia tiene que ver con el momento, el propósito y la naturaleza de ese juicio. La lección de esta semana analiza la enseñanza bíblica acerca de este importante tema.\n\nNUEVO TIEMPO CHILE 19",
+          "studyReferences": [
+            {
+              "book": "Génesis",
+              "chapter": 3,
+              "verseStart": 8,
+              "display": "Génesis 3:8–19",
+              "verseEnd": 19
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 10,
+              "display": "Dan. 7:10"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 14,
+              "verseStart": 10,
+              "display": "Romanos 14:10"
+            },
+            {
+              "book": "2 Corintios",
+              "chapter": 5,
+              "verseStart": 10,
+              "display": "2 Corintios 5:10"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 9,
+              "verseStart": 27,
+              "display": "Hebreos 9:27"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 12,
+              "display": "Apocalipsis 20:12–15",
+              "verseEnd": 15
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 26,
+              "display": "Dan. 7:26-27",
+              "verseEnd": 27
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 24,
+              "display": "Dan. 7:24-25",
+              "verseEnd": 25
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 26,
+              "display": "Dan. 7:26"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 27,
+              "display": "Daniel 7:27"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:43e1a7098463951dea6f371e4328984ccfa43331ba0fb4898ce22e2b1d05c180",
+            "fingerprints": {
+              "body": "sha256:26a6578243a41a41b38de4e23954fdae913cb1a4cbfa6695b5e762925da25713",
+              "title": "sha256:57c5a1db393a2d2a0844e09f0452a26e9ed28a29aeb5a9a57f8dcd2a0bb086ff",
+              "date": "sha256:fed19ed12d83f0be13e636d158abeebef49a6f17b1f90109b8fc27d45c7ca74d"
+            },
+            "printedDate": "Sábado 9 de enero",
+            "language": "es",
+            "location": "Documento · Sábado 9 de enero",
+            "file": "leccion 3.html"
+          }
         },
         {
           "id": "domingo",
           "dayName": "Domingo",
           "date": "2027-01-10",
-          "title": "Domingo",
-          "contentMarkdown": ""
+          "title": "Domingo 10 de enero",
+          "contentMarkdown": "### EL DIOS QUE JUZGA\n\n«Además, el Padre a nadie juzga, sino que confió todo el juicio al Hijo. […] Además, le dio autoridad de hacer juicio, porque es el Hijo del hombre» (Juan 5:22, 27).\n\nLa Biblia afirma en numerosos pasajes que habrá un juicio. En los textos anteriores, Jesús dice que él mismo será quien juzgue. ¿Por qué será Jesús, no el Padre, quien juzgue? ¿Qué información provee Juan 5:27 para responder esta importante pregunta?\n\nReina-Valera 1960: y también le dio autoridad de hacer juicio, por cuanto es el Hijo del Hombre. \n Nueva Versión Internacional (NVI): y le ha dado autoridad para juzgar, puesto que es el Hijo del hombre\n\n«Nos juzgará aquel que se revistió de nuestra humanidad y vivió una vida perfecta en este mundo. Él solo puede ser nuestro Juez. […] Cristo se revistió de nuestra humanidad para poder ser nuestro Juez» (Elena de White, *Testimonios para la iglesia*, t. 9, p. 148).\n\n«Porque gustó las mismas heces de la aflicción y tentación humanas, y comprende las debilidades y los pecados de los hombres; porque en favor de nosotros resistió victoriosamente las tentaciones de Satanás y tratará justa y tiernamente con las almas por cuya salvación fue derramada su sangre; por todo esto, el Hijo del hombre ha sido designado para ejecutar el juicio» (Elena de White, *El Deseado de todas las gentes*, p. 181).\n\nLo que la profetisa parece estar diciendo aquí es que el Padre confió el juicio a Cristo para evitar cualquier apariencia de injusticia. En otras palabras, puesto que Jesús pasó por esta tierra como un ser humano y conoció por experiencia nuestros pesares, penas, dolores y sufrimientos, ¡él debería ser nuestro Juez!\n\nLos nativos americanos de los Estados Unidos tienen un dicho: «Nunca juzgues a un hombre si no has caminado en sus zapatos». Jesús, quien «fue tentado en todo según nuestra semejanza» (Heb. 4:15), vino «en semejanza de carne de pecado» (Rom. 8:3), «se hizo carne, y habitó entre nosotros» (Juan 1:14) y fue «nacido de mujer» (Gál. 4:4), será quien nos juzgue, pues ha «caminado en nuestros zapatos».\n\nLa Biblia enseña indudablemente que hay un juicio. Piensa en cuán reconfortante es saber que nuestro juez es Jesús, alguien que ha estado aquí, que sabe lo que es la tentación, que conoce nuestras penas, fatigas y problemas. Observa cómo juzgaba Jesús a las personas cuando estaba en la tierra. ¿De qué manera te reconforta eso para afrontar su juicio al final de la historia de este mundo?\n\n**1. No juzgaba por apariencias externas** Jesús miraba más allá del estatus social, la reputación religiosa o la riqueza: Frente a los marginados: A personas señaladas social o religiosamente —como la mujer sorprendida en adulterio (Juan 8:1–11), la mujer samaritana (Juan 4), recaudadores de impuestos o pecadores— no los absolvió fingiendo que el pecado no existía, pero tampoco los aplastó con desprecio; los invitó a un cambio de vida real («vete, y no peques más»). Frente a la piedad ostentosa: En el Sermón del Monte (Mateo 6), desarmó la apariencia de religiosidad que buscaba el aplauso humano, señalando que Dios ve en lo secreto y valora la intención del corazón. \n**2. Denunciaba con dureza la hipocresía y la opresión** Sus palabras más severas no iban dirigidas a quienes reconocían su fragilidad, sino a quienes usaban la religión para juzgar a otros o cargarles pesos imposibles: Los «ayes» contra escribas y fariseos (Mateo 23): Criticó con firmeza el legalismo que descuida «lo más importante de la ley: la justicia, la misericordia y la fe», así como la apariencia impecable por fuera acompañada de injusticia o dureza por dentro. La defensa de los vulnerables: Censuró a quienes explotaban a las viudas, despreciaban a los pequeños o convertían el culto en un negocio (como al purificar el templo en Mateo 21:12–13). \n**3. Evaluaba los frutos, la humildad y la respuesta a la verdad** Para Jesús, el verdadero discernimiento se veía en la coherencia entre lo que se dice y lo que se hace: «Por sus frutos los conoceréis» (Mateo 7:15–20): Juzgaba las enseñanzas y actitudes por su resultado cotidiano y su fidelidad práctica, más que por discursos religiosos. Apertura frente a cerrazón: Quienes reconocían su necesidad —como el centurión romano o la mujer cananea— recibían elogio por su confianza; en cambio, quienes se creían autosuficientes o cerraban su corazón ante la evidencia (como ciertos líderes que atribuían sus obras a un espíritu maligno) enfrentaban advertencias directas. \n**4. Juicio presente y juicio futuro** En la teología joánica, el ministerio de Jesús ya provoca una especie de «juicio» o discernimiento presente: la manera en que las personas reaccionan a su luz y a su palabra revela lo que hay en su interior (Juan 3:18–21; Juan 9:39), al tiempo que anuncia un juicio definitivo futuro en manos del Hijo del Hombre (Juan 5:27–29).\n\nNUEVO TIEMPO CHILE 20",
+          "studyReferences": [
+            {
+              "book": "Juan",
+              "chapter": 5,
+              "verseStart": 22,
+              "display": "Juan 5:22"
+            },
+            {
+              "book": "Juan",
+              "chapter": 5,
+              "verseStart": 27,
+              "display": "Juan 5:27"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 4,
+              "verseStart": 15,
+              "display": "Heb. 4:15"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 8,
+              "verseStart": 3,
+              "display": "Rom. 8:3"
+            },
+            {
+              "book": "Juan",
+              "chapter": 1,
+              "verseStart": 14,
+              "display": "Juan 1:14"
+            },
+            {
+              "book": "Juan",
+              "chapter": 8,
+              "verseStart": 1,
+              "display": "Juan 8:1–11",
+              "verseEnd": 11
+            },
+            {
+              "book": "Juan",
+              "chapter": 4,
+              "verseStart": 0,
+              "display": "Juan 4"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 6,
+              "verseStart": 0,
+              "display": "Mateo 6"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 23,
+              "verseStart": 0,
+              "display": "Mateo 23"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 21,
+              "verseStart": 12,
+              "display": "Mateo 21:12–13",
+              "verseEnd": 13
+            },
+            {
+              "book": "Mateo",
+              "chapter": 7,
+              "verseStart": 15,
+              "display": "Mateo 7:15–20",
+              "verseEnd": 20
+            },
+            {
+              "book": "Juan",
+              "chapter": 3,
+              "verseStart": 18,
+              "display": "Juan 3:18–21",
+              "verseEnd": 21
+            },
+            {
+              "book": "Juan",
+              "chapter": 9,
+              "verseStart": 39,
+              "display": "Juan 9:39"
+            },
+            {
+              "book": "Juan",
+              "chapter": 5,
+              "verseStart": 27,
+              "display": "Juan 5:27–29",
+              "verseEnd": 29
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:43e1a7098463951dea6f371e4328984ccfa43331ba0fb4898ce22e2b1d05c180",
+            "fingerprints": {
+              "body": "sha256:cdd4371cfe34b1e802161752d54dc049bb5c64afce36b3638b9f848984be5bfc",
+              "title": "sha256:c1077717864fe371973b016801543484d51469ace5bfd88d11d08b3ef7baff3c",
+              "date": "sha256:e08bdebf02c8945063113994827ee2f64e218c176f658918dce0b3e249db6801"
+            },
+            "printedDate": "Domingo 10 de enero",
+            "language": "es",
+            "location": "Documento · Domingo 10 de enero",
+            "file": "leccion 3.html"
+          }
         },
         {
           "id": "lunes",
           "dayName": "Lunes",
           "date": "2027-01-11",
-          "title": "Lunes",
-          "contentMarkdown": ""
+          "title": "Lunes 11 de enero",
+          "contentMarkdown": "### EL PROCESO JUDICIAL\n\n> «Porque todos debemos comparecer ante el tribunal de Cristo, para que cada uno reciba según lo que haya hecho cuando estuvo en el cuerpo, sea bueno o malo» (2 Cor. 5:10).\n>  \n> «Porque Dios traerá toda obra a juicio, con toda cosa oculta, buena o mala» (Ecl. 12:14).\n\nEs difícil imaginar un juicio, al menos uno justo, sin ningún tipo de proceso o investigación. Solo en las naciones que violan los derechos humanos más básicos se condena a las personas sin investigar antes sus actos. Incluso en la antigüedad, los juicios y los veredictos estaban precedidos de una investigación.\n\n> Lee Jueces 6:28-30; Ester 2:21-23 y Hechos 25:4-12, y estudia los ejemplos de investigación previa a un juicio que allí se mencionan.\n\nJueces 6:28–30 28 Y al levantarse por la mañana los de la ciudad, he aquí que el altar de Baal estaba derribado, y cortada la imagen de Asera que estaba junto a él, y el segundo toro ofrecido en holocausto sobre el altar edificado. \n 29 Y se dijeron unos a otros: ¿Quién ha hecho esto? E investigando y buscando, les dijeron: Gedeón hijo de Joás lo ha hecho. \n 30 Entonces los hombres de la ciudad dijeron a Joás: Saca a tu hijo para que muera, por cuanto ha derribado el altar de Baal y ha cortado la imagen de Asera que estaba junto a él. \n\nEster 2:21-23 \n 21 En aquellos días, estando Mardoqueo sentado a la puerta del rey, se enojaron Bigtán y Teres, dos eunucos del rey, de la guardia de la puerta, y procuraban poner mano en el rey Asuero. 22 Cuando Mardoqueo entendió esto, lo denunció a la reina Ester, y Ester lo dijo al rey en nombre de Mardoqueo. 23 Se hizo investigación del asunto, y fue hallado cierto; por tanto, los dos eunucos fueron colgados en una horca. Y fue escrito el caso en el libro de las crónicas del rey.\n\n Hechos 25:5: Invita a las autoridades judías a descender con él para presentar acusaciones si Pablo ha cometido algún delito. \nHechos 25:6: Tras permanecer no más de ocho o diez días en Jerusalén, Festo regresa a Cesarea, se sienta en el tribunal al día siguiente y ordena traer a Pablo.\n Hechos 25:7: Los judíos que habían bajado de Jerusalén rodean a Pablo y presentan cargos graves y numerosos sin lograr probarlos.\nHechos 25:8: Pablo se defiende afirmando que no ha cometido falta alguna contra la ley judía, ni contra el templo, ni contra el César.\nHechos 25:9: Deseando complacer a los judíos, Festo pregunta a Pablo si quiere subir a Jerusalén para ser juzgado allí ante él por esos asuntos.\n Hechos 25:10: Pablo responde que está ante el tribunal del César, donde debe ser juzgado, y reitera que no ha hecho ningún agravio a los judíos, como Festo sabe bien.\nHechos 25:11: Añade que, si ha cometido alguna injusticia o algo digno de muerte, no rehúsa morir, pero si nada de lo que lo acusan es cierto, nadie puede entregarlo a ellos; entonces apela al César\n.Hechos 25:12: Después de consultar con su consejo, Festo responde que ha apelado al César y que al César irá.\n\n En los procedimientos judiciales de Israel, la investigación de las pruebas era de fundamental importancia. «Las actividades de investigación [...] tenían el objetivo preciso de arrojar luz sobre un hecho concreto (delito) de tal manera que, sabiendo qué delito se había cometido y quién era su autor, fuera posible proceder a la acusación y condena del culpable de acuerdo con la verdad y la justicia» (Pietro Bovati, *Re-Establishing Justice* [JSOT Press, 1994], p. 241). \n\n¿Qué procedimiento legal siguió Dios en el primer juicio registrado en la Biblia?\n\n> Lee Génesis 3:8-19.\n\nGénesis 3:8–19 (Reina-Valera 1960)\n 8 Y oyeron la voz de Jehová Dios que se paseaba en el huerto, al aire del día; y el hombre y su mujer se escondieron de la presencia de Jehová Dios entre los árboles del huerto.\n 9 Mas Jehová Dios llamó al hombre, y le dijo: ¿Dónde estás tú? \n10 Y él respondió: Oí tu voz en el huerto, y tuve miedo, porque estaba desnudo; y me escondí. \n11 Y Dios le dijo: ¿Quién te enseñó que estabas desnudo? ¿Has comido del árbol del que yo te mandé no comieses? \n12 Y el hombre respondió: La mujer que me diste por compañera me dio del árbol, y yo comí.\n 13 Entonces Jehová Dios dijo a la mujer: ¿Qué es lo que has hecho? Y dijo la mujer: La serpiente me engañó, y comí. \n14 Y Jehová Dios dijo a la serpiente: Por cuanto esto hiciste, maldita serás entre todas las bestias y entre todos los animales del campo; sobre tu pecho andarás, y polvo comerás todos los días de tu vida. \n15 Y pondré enemistad entre ti y la mujer, y entre tu simiente y la simiente suya; esta te herirá en la cabeza, y tú la herirás en el calcañar. \n16 A la mujer dijo: Multiplicaré en gran manera los dolores en tus preñeces; con dolor darás a luz los hijos; y tu deseo será para tu marido, y él se enseñoreará de ti. \n17 Y al hombre dijo: Por cuanto obedeciste a la voz de tu mujer, y comiste del árbol de que te mandé diciendo: No comerás de él; maldita será la tierra por tu causa; con dolor comerás de ella todos los días de tu vida. \n18 Espinos y cardos te producirá, y comerás plantas del campo.\n 19 Con el sudor de tu rostro comerás el pan hasta que vuelvas a la tierra, porque de ella fuiste tomado; pues polvo eres, y al polvo volverás.\n\n En Génesis 3:8-19, Dios actúa como un juez y fiscal que, antes de pronunciar la sentencia, lleva a cabo una investigación. Preguntó a Adán y Eva: «¿Dónde estás?», «¿quién te enseñó que estabas desnudo?» «¿has comido del árbol?». Recopiló información que determinaría el veredicto. Puesto que Dios sabía qué había sucedido, «el propósito de la escena del juicio fue hacer que resultara claro para el hombre y la mujer lo que habían hecho» (Claus Westermann, *Genesis 1-11: A Commentary* [Augsburg, 1984], p. 254).\n\nDaniel 7:10; Romanos 14:10; 2 Corintios 5:10 y Apocalipsis 20:12-13 indican un proceso de investigación como parte del juicio final. ¿Qué nos dice esto acerca de cómo debemos vivir? Además, dado que nadie está en condiciones de comparecer por su propia justicia ante el tribunal celestial, ¿qué dicen estos textos acerca de nuestra necesidad de un Salvador?\n\nNUEVO TIEMPO CHILE 21",
+          "studyReferences": [
+            {
+              "book": "2 Corintios",
+              "chapter": 5,
+              "verseStart": 10,
+              "display": "2 Corintios 5:10"
+            },
+            {
+              "book": "Eclesiastés",
+              "chapter": 12,
+              "verseStart": 14,
+              "display": "Ecl. 12:14"
+            },
+            {
+              "book": "Jueces",
+              "chapter": 6,
+              "verseStart": 28,
+              "display": "Jueces 6:28–30",
+              "verseEnd": 30
+            },
+            {
+              "book": "Ester",
+              "chapter": 2,
+              "verseStart": 21,
+              "display": "Ester 2:21-23",
+              "verseEnd": 23
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 4,
+              "display": "Hechos 25:4-12",
+              "verseEnd": 12
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 5,
+              "display": "Hechos 25:5"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 6,
+              "display": "Hechos 25:6"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 7,
+              "display": "Hechos 25:7"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 8,
+              "display": "Hechos 25:8"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 9,
+              "display": "Hechos 25:9"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 10,
+              "display": "Hechos 25:10"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 11,
+              "display": "Hechos 25:11"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 25,
+              "verseStart": 12,
+              "display": "Hechos 25:12"
+            },
+            {
+              "book": "Génesis",
+              "chapter": 3,
+              "verseStart": 8,
+              "display": "Génesis 3:8–19",
+              "verseEnd": 19
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 10,
+              "display": "Daniel 7:10"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 14,
+              "verseStart": 10,
+              "display": "Romanos 14:10"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 12,
+              "display": "Apocalipsis 20:12-13",
+              "verseEnd": 13
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:43e1a7098463951dea6f371e4328984ccfa43331ba0fb4898ce22e2b1d05c180",
+            "fingerprints": {
+              "body": "sha256:2cdcb87a0e100a70d900d7abeabf708c23e622b320c75a2599dbe11486b4accf",
+              "title": "sha256:00613f399187c5321c99bcaa5b98926211e005ea1a294fd067310b3c0bdf83cd",
+              "date": "sha256:60d5c9bf75d020a3e9d20d6d827fcdccee34ba40c0a55091f892ab4aed4649c6"
+            },
+            "printedDate": "Lunes 11 de enero",
+            "language": "es",
+            "location": "Documento · Lunes 11 de enero",
+            "file": "leccion 3.html"
+          }
         },
         {
           "id": "martes",
           "dayName": "Martes",
           "date": "2027-01-12",
-          "title": "Martes",
-          "contentMarkdown": ""
+          "title": "Martes 12 de enero",
+          "contentMarkdown": "### EL JUICIO HA LLEGADO\n\n«Y así como está ordenado que los hombres mueran una vez, y después enfrenten el juicio» (Heb. 9:27).\n\nEstudia Romanos 2:5-8. ¿Qué enseña este texto acerca del juicio? El Nuevo Testamento establece varios hechos importantes acerca del momento del juicio final:\n\n1. El juicio generalmente no ocurre mientras estamos vivos; el carácter queda determinado en ocasión de la muerte (la excepción es la última generación).\n\n2. El juicio está directamente asociado con «el día de la ira», la segunda venida (Rom. 2:5; 2 Tim. 4:1), cuando cada persona será recompensada de acuerdo con sus acciones.\n\n3. El resultado del «justo juicio» de Dios será revelado o manifestado cuando Cristo regrese (Rom. 2:5).\n\nEn este caso, el «juicio» se refiere a la decisión legal a la que llega el tribunal celestial desconocido por los seres humanos. El veredicto celestial es pronunciado en ocasión del regreso de Cristo: muerte para algunos y vida eterna para otros (Rom. 2:6-8).\n\n¿En qué parte de la historia de la salvación situó Daniel el juicio final? Lee Dan. 7:9-10, 25-26. Daniel enseña que el juicio final es un proceso judicial que consta de lo siguiente:\n\n1. Comienza en la sala del tribunal celestial ante Dios, los ángeles y el Hijo del hombre (Dan. 7:9-10, 13).\n\n2. Los registros son investigados antes de que se tome una decisión (Dan. 7:10, 22).\n\n3. La revelación del veredicto dará lugar a la vindicación de los santos y a la condenación del enemigo (Dan. 7:22, 26).\n\n4. Comienza en algún momento después de los 1260 años de persecución instigada por el cuerno pequeño (Dan. 7:25-26).\n\n¿De qué manera te reconforta la idea del juicio? ¿Te inspira temor? Si Dios es justo y amoroso, debemos confiar en que el juicio será tan justo y amoroso como él mismo. Por lo tanto, solo pueden temer el juicio quienes no están viviendo correctamente o no conocen al Dios que es amor. ¿Qué puedes hacer para comprender mejor el tema del juicio si te inspira temor o conoces a alguien que le teme? Al mismo tiempo, ¿cómo nos motiva a vivir en armonía con la voluntad de Dios el hecho de saber que hay un juicio?\n\nNUEVO TIEMPO CHILE 22",
+          "studyReferences": [
+            {
+              "book": "Hebreos",
+              "chapter": 9,
+              "verseStart": 27,
+              "display": "Heb. 9:27"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 2,
+              "verseStart": 5,
+              "display": "Romanos 2:5-8",
+              "verseEnd": 8
+            },
+            {
+              "book": "Romanos",
+              "chapter": 2,
+              "verseStart": 5,
+              "display": "Rom. 2:5"
+            },
+            {
+              "book": "2 Timoteo",
+              "chapter": 4,
+              "verseStart": 1,
+              "display": "2 Tim. 4:1"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 2,
+              "verseStart": 6,
+              "display": "Rom. 2:6-8",
+              "verseEnd": 8
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 9,
+              "display": "Dan. 7:9-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Dan. 7:25-26",
+              "verseEnd": 26
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 13,
+              "display": "Daniel 7:13"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 10,
+              "display": "Dan. 7:10"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 22,
+              "display": "Dan. 7:22"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 26,
+              "display": "Daniel 7:26"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:43e1a7098463951dea6f371e4328984ccfa43331ba0fb4898ce22e2b1d05c180",
+            "fingerprints": {
+              "body": "sha256:efc2cce1d20bc4c8dbb66e40c21590c1ecfbf48cc701a78aa4d4b29d68645a8c",
+              "title": "sha256:34d8cfc715a70ba34b31e5040a24428e3d6c3671f0232bf51d1c4ec13084a7ae",
+              "date": "sha256:a8d6b8205b7ed3facc181a9e2d907483f49ef8614371c492fdfd704f9456e359"
+            },
+            "printedDate": "Martes 12 de enero",
+            "language": "es",
+            "location": "Documento · Martes 12 de enero",
+            "file": "leccion 3.html"
+          }
         },
         {
           "id": "miercoles",
           "dayName": "Miércoles",
           "date": "2027-01-13",
-          "title": "Miércoles",
-          "contentMarkdown": ""
+          "title": "Miércoles 13 de enero",
+          "contentMarkdown": "### EL JUICIO DE LOS IMPÍOS\n\n«Y vi también a los muertos, grandes y pequeños, de pie ante el trono. Los libros fueron abiertos, y otro libro fue abierto, el libro de la vida. Y los muertos fueron juzgados, según sus obras, por las cosas que estaban escritas en los libros. El mar dio a los muertos que estaban en él, y la muerte y el sepulcro dieron a los muertos que estaban en ellos; y cada uno fue juzgado según sus obras. Y la muerte y el sepulcro fueron lanzados al lago de fuego. Esta es la muerte segunda. El que no fue hallado escrito en el libro de la vida fue lanzado en el lago de fuego» (Apoc. 20:12–15).\n\nPor muy desagradable que resulte el tema, la Biblia se refiere al castigo final de los perdidos, quienes decidieron no aceptar el poder salvador de la muerte expiatoria de Cristo. Este es un tema inquietante e importante, pues tiene que ver con la cuestión fundamental del gran conflicto: el carácter de Dios. ¿Cómo describe Apocalipsis 20:11-15 el juicio de los malvados?\n\nApocalipsis 20:11–15 (Reina-Valera 1960)\n 11 Y vi un gran trono blanco y al que estaba sentado en él, de delante del cual huyeron la tierra y el cielo, y ningún lugar se encontró para ellos. \n12 Y vi a los muertos, grandes y pequeños, de pie ante Dios; y los libros fueron abiertos, y otro libro fue abierto, el cual es el libro de la vida; y fueron juzgados los muertos por las cosas que estaban escritas en los libros, según sus obras. \n13 Y el mar entregó los muertos que había en él; y la muerte y el Hades entregaron los muertos que había en ellos; y fueron juzgados cada uno según sus obras.\n 14 Y la muerte y el Hades fueron lanzados al lago de fuego. Esta es la muerte segunda. \n15 Y el que no se halló inscrito en el libro de la vida fue lanzado al lago de fuego.\n\nEl juicio de los malvados incluye un componente investigativo previo a la ejecución de la sentencia final. Esa investigación ocurre durante el milenio con la participación de los salvos (Apoc. 20:4) e incluye el juicio de Satanás y sus ángeles (1 Cor. 6:2-3; 2 Ped. 2:4). Al final del milenio se ejecuta la sentencia, que consiste en la destrucción de los malvados (Apoc. 20:12-15).\n\nEstudia el siguiente resumen del proceso del juicio final:\n\n| Inicio del juicio | Segunda venida de Cristo | Milenio | Fin del juicio |\n| --- | --- | --- | --- |\n| Juicio investigador de los santos | Recompensas para los santos | Juicio investigador de los impíos | Juicio ejecutivo de los impíos |\n| En el cielo antes de la segunda venida | En la tierra en ocasión de la segunda venida | En el cielo durante el milenio | En la tierra después del milenio |\n\nCompara la enseñanza bíblica acerca de la segunda muerte como destrucción eterna con la noción popular del infierno como tortura eterna y consciente. ¿Qué imágenes diferentes de Dios presentan?\n\nNUEVO TIEMPO CHILE 23",
+          "studyReferences": [
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 12,
+              "display": "Apoc. 20:12-15",
+              "verseEnd": 15
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 11,
+              "display": "Apocalipsis 20:11–15",
+              "verseEnd": 15
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 4,
+              "display": "Apoc. 20:4"
+            },
+            {
+              "book": "1 Corintios",
+              "chapter": 6,
+              "verseStart": 2,
+              "display": "1 Cor. 6:2-3",
+              "verseEnd": 3
+            },
+            {
+              "book": "2 Pedro",
+              "chapter": 2,
+              "verseStart": 4,
+              "display": "2 Ped. 2:4"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:43e1a7098463951dea6f371e4328984ccfa43331ba0fb4898ce22e2b1d05c180",
+            "fingerprints": {
+              "body": "sha256:5a1195b0f8b63ea73dbef2b2c41f5182259f2fb614f57830aeeec47eaf56f0d4",
+              "title": "sha256:217910df3b141380f81dafbb94110aaec9a22ac604229e34f73a2c0c1c707c70",
+              "date": "sha256:6ec1190ec12dda18e4a4c7259cee7c62c90f8faebeaccf1d14b2970595f7e4e2"
+            },
+            "printedDate": "Miércoles 13 de enero",
+            "language": "es",
+            "location": "Documento · Miércoles 13 de enero",
+            "file": "leccion 3.html"
+          }
         },
         {
           "id": "jueves",
           "dayName": "Jueves",
           "date": "2027-01-14",
-          "title": "Jueves",
-          "contentMarkdown": ""
+          "title": "Jueves 14 de enero",
+          "contentMarkdown": "### EL PROPÓSITO DEL JUICIO\n\n«El día en que, conforme a mi evangelio, Dios juzgue mediante Jesucristo los secretos de los hombres» (Rom. 2:16; ver también Hech. 24:25).\n\n Hechos 24:25 (Reina-Valera 1960)\n 25 Pero al disertar Pablo acerca de la justicia, del dominio propio y del juicio venidero, Félix se espantó, y dijo: Ahora vete; pero cuando tenga oportunidad te llamaré.\n\n¿Son compatibles el juicio y el evangelio? ¿Cómo entendemos el papel del juicio si somos salvos por la fe, sin las obras de la ley? (Ver Rom. 3:28).\n\nEn las Escrituras, el evangelio y el juicio final son inseparables. De hecho, el evangelio alcanza su consumación en ocasión del juicio. Entre los objetivos del juicio se encuentran los siguientes:\n\n1. **Revelar la verdad acerca del pueblo de Dios.** El juicio presupone una incertidumbre que se resolverá mediante una investigación, una evaluación de las pruebas y un veredicto final en virtud del cual los fieles de Dios serán reivindicados a nivel cósmico (Dan. 7:22).\n\n2. **Revelar la justicia y el amor de Dios.** El juicio no informa a Dios acerca de quién aceptó o rechazó el perdón divino, sino que revela la justicia y el amor de Dios ante el universo. El juicio es un evento público que pone de manifiesto la integridad de Dios como Juez de la tierra (Sal. 51:4; Rom. 3:4).\n\n3. **Restaurar la armonía en el universo.** Un elemento de discordia fragmentó el universo como resultado del conflicto entre el bien y el mal. El juicio final restaurará la armonía al recompensar a quienes aceptaron el perdón divino y al poner fin a la presencia del mal en el cosmos, purificándolo del pecado. Se consumará entonces la obra de salvación de Dios por medio de Cristo (Apoc. 11:15-18).\n\n4. **Hacer que los seres humanos y los poderes malignos asuman la responsabilidad de sus actos.** Ante las pruebas reunidas por el tribunal divino, toda criatura tendrá que reconocer la justicia del veredicto de Dios. Quienes hayan aceptado a Cristo como su Salvador reconocerán que, aunque merecían la muerte eterna, solo por la gracia de Cristo se les ha concedido la vida eterna. A su vez, cuando los malvados sean confrontados con la manifestación del amor divino demostrado por la muerte salvadora del Cordero, reconocerán que merecen morir eternamente y admitirán la justicia del veredicto divino pronunciado contra ellos (Fil. 2:9-11).\n\n5. **Motivar el crecimiento espiritual personal.** El juicio final nos llama a perseverar en la vida cristiana y a confiar plenamente en Cristo. El juicio no vuelve incierta nuestra salvación, sino que reafirma la certeza de que esta depende exclusivamente de Cristo (Rom. 8:1).\n\nAlguien describió el juicio como el momento en que Dios acepta nuestra decisión final de recibir o rechazar el regalo de su gracia. ¿Qué opinas de esa perspectiva?\n\nNUEVO TIEMPO CHILE 24",
+          "studyReferences": [
+            {
+              "book": "Romanos",
+              "chapter": 2,
+              "verseStart": 16,
+              "display": "Rom. 2:16"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 24,
+              "verseStart": 25,
+              "display": "Hechos 24:25"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 3,
+              "verseStart": 28,
+              "display": "Rom. 3:28"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 22,
+              "display": "Dan. 7:22"
+            },
+            {
+              "book": "Salmos",
+              "chapter": 51,
+              "verseStart": 4,
+              "display": "Sal. 51:4"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 3,
+              "verseStart": 4,
+              "display": "Rom. 3:4"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 11,
+              "verseStart": 15,
+              "display": "Apoc. 11:15-18",
+              "verseEnd": 18
+            },
+            {
+              "book": "Filipenses",
+              "chapter": 2,
+              "verseStart": 9,
+              "display": "Fil. 2:9-11",
+              "verseEnd": 11
+            },
+            {
+              "book": "Romanos",
+              "chapter": 8,
+              "verseStart": 1,
+              "display": "Rom. 8:1"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:43e1a7098463951dea6f371e4328984ccfa43331ba0fb4898ce22e2b1d05c180",
+            "fingerprints": {
+              "body": "sha256:df340e473a9f6c114814756f7148db44149dd6a52fdeadb8b2201f0e7d16a3c8",
+              "title": "sha256:4b7c3bcc4e501ea99b46f8ed75c0da9b5adbaeb81e8749dd548b018c2d331948",
+              "date": "sha256:59c70acbd69ceecba0cba175bcb054ac893c878ea33d08a21380dfba66c06060"
+            },
+            "printedDate": "Jueves 14 de enero",
+            "language": "es",
+            "location": "Documento · Jueves 14 de enero",
+            "file": "leccion 3.html"
+          }
         },
         {
           "id": "viernes",
           "dayName": "Viernes",
           "date": "2027-01-15",
-          "title": "Viernes",
-          "contentMarkdown": ""
+          "title": "Viernes 15 de enero",
+          "contentMarkdown": "### PARA ESTUDIAR Y MEDITAR:\n\nLee el capítulo titulado «El juicio investigador» en el libro *El conflicto de los siglos*, de Elena de White, pp. 533–545. Nota los siguientes puntos como conclusión del estudio de esta semana:\n\n**La llegada del Hijo del hombre ante el Anciano de días (Dan. 7:13).** «Acompañado por ángeles celestiales, nuestro gran Sumo Sacerdote entra en el lugar santísimo, y allí, en la presencia de Dios, da inicio a los últimos actos de su ministerio en beneficio del hombre: cumplir la obra del juicio investigador» (Elena de White, *El conflicto de los siglos*, p. 534).\n\n«Esto nos lleva a la conclusión de que Dan. 7:9-14 describe el Día de la Expiación escatológico [...] cuando el verdadero Sumo Sacerdote se presentará ante el Anciano de Días rodeado de nubes de incienso» (Crispin H. T. Fletcher-Louis, «The High Priest as Mediator in the Hebrew Bible: Dan. 7:13 as a Test Case», en *Society of Bible Literature 1997 Seminar Papers* [Scholars Press, 1997], p. 186).\n\n**Los registros celestiales.** «El libro de la vida contiene los nombres de todos los que alguna vez entraron en el servicio de Dios. […] Delante de Dios está escrito “un libro de memoria”, en el cual quedan consignadas las buenas obras de “los que temen a Jehová, y de los que piensan en su nombre” (Mal. 3:16, VM). […] También hay un registro de los pecados de los hombres» (Elena de White, *El conflicto de los siglos*, pp. 534-535).\n\nLa naturaleza de los libros celestiales nos es desconocida, pero comunican claramente la idea de que las decisiones tomadas en favor o en contra de una persona se basan en pruebas objetivas y fácticas. La justicia de Dios será reconocida por todos precisamente en virtud de la naturaleza objetiva del juicio (Apoc. 15:4).\n\n### PREGUNTAS PARA DIALOGAR:\n\n1. Si el juicio investigador tiene lugar en el cielo, ¿por qué se dice que compareceremos ante el tribunal de Dios? Ver Lucas 12:8-9; y Elena de White, *El conflicto de los siglos*, pp. 535-536.\n\n2. La norma que Dios utiliza para evaluar la vida de cada individuo es su ley (Sant. 2:12) y la respuesta de la persona a Jesús (2 Tes. 2:12). ¿Cómo se relacionan ambas cosas?\n\n3. ¿Debería la recompensa celestial ser parte de nuestra motivación para seguir a Jesús? ¿Por qué sí o por qué no?\n\n4. En la Biblia y en los escritos de Elena de White, el tema del juicio final tiene el propósito de animarnos a perseverar en la fe o a reformar nuestra vida. ¿Cómo podrías presentar ese tema a otras personas de forma positiva?\n\nNUEVO TIEMPO CHILE",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 13,
+              "display": "Dan. 7:13"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 9,
+              "display": "Dan. 7:9-14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Malaquías",
+              "chapter": 3,
+              "verseStart": 16,
+              "display": "Mal. 3:16"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 15,
+              "verseStart": 4,
+              "display": "Apoc. 15:4"
+            },
+            {
+              "book": "Lucas",
+              "chapter": 12,
+              "verseStart": 8,
+              "display": "Lucas 12:8-9",
+              "verseEnd": 9
+            },
+            {
+              "book": "Santiago",
+              "chapter": 2,
+              "verseStart": 12,
+              "display": "Sant. 2:12"
+            },
+            {
+              "book": "2 Tesalonicenses",
+              "chapter": 2,
+              "verseStart": 12,
+              "display": "2 Tes. 2:12"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:43e1a7098463951dea6f371e4328984ccfa43331ba0fb4898ce22e2b1d05c180",
+            "fingerprints": {
+              "body": "sha256:7df2f37c08f9f94a6769b2c9756511aba5cfe7daa72dc5e5f1a2a6ba99cd8d6e",
+              "title": "sha256:e4a8ecb91f100181ee283a85a9b4d1691e6db3911b640ada7beb8425cd02375c",
+              "date": "sha256:9ccf3d4270eb1e60fb0d6459f4b6ded7dc4af2ffac4898d23a5d1a48fa84d30c"
+            },
+            "printedDate": "Viernes 15 de enero",
+            "language": "es",
+            "location": "Documento · Viernes 15 de enero",
+            "file": "leccion 3.html"
+          }
         }
       ],
-      "resources": []
+      "resources": [],
+      "summary": "",
+      "imageAlt": "Lección 03",
+      "imageAsset": {
+        "url": "/images/editorial/2027-q1/leccion-03-e1fcd9a4095b.jpg",
+        "sha256": "sha256:e1fcd9a4095b0441f2475e3ba9e74b2a384c41319c12824f2329bf44d4d6283e",
+        "sizeBytes": 382445,
+        "kind": "image",
+        "name": "lecc03.jpg",
+        "cmsManaged": true,
+        "storage": "local"
+      },
+      "image": "/images/editorial/2027-q1/leccion-03-e1fcd9a4095b.jpg"
     },
     {
       "id": "leccion-04",
       "number": 4,
-      "title": "Lección 04",
+      "title": "El Príncipe Del Ejército Celestial (Dan. 8)",
       "dateRange": "16 de enero al 22 de enero",
       "startDate": "2027-01-16",
       "endDate": "2027-01-22",
@@ -198,58 +1663,606 @@
           "id": "sabado",
           "dayName": "Sábado",
           "date": "2027-01-16",
-          "title": "Sábado",
-          "contentMarkdown": ""
+          "title": "Sábado 16 de enero",
+          "contentMarkdown": "**LEE PARA EL ESTUDIO DE ESTA SEMANA:** Daniel 8.\n\n**PARA MEMORIZAR:** «Entonces se acercó a mí, y con su venida me asusté y caí sobre mi rostro. Pero él me dijo: “Hijo [descendiente] de Adán, entiende que la visión es para el tiempo del fin”» (Dan. 8:17).\n\nAunque el capítulo 8 de Daniel es muy similar al 7, desarrolla un tema que no se encuentra en este último: el ataque contra Cristo, no como ser humano en la tierra, sino como Sumo Sacerdote en el santuario celestial.\n\nDaniel 8 rebosa de imágenes y lenguaje relacionados con el santuario. Por ejemplo, las bestias simbólicas en Daniel 7 son impuras (león, oso, leopardo), mientras que las de Daniel 8 son puras o limpias (carnero, macho cabrío), y se utilizaban en el servicio del santuario hebreo (incluso en el Día de la Expiación). Al emplear estos animales (que contrastan con los utilizados en el capítulo anterior) como símbolos de reinos, el Señor parece estar dirigiendo al lector hacia el santuario y dando pistas sobre cómo podemos interpretar la visión.\n\nDaniel 8 también enfatiza el elemento del conflicto, pero en dos niveles: el histórico (horizontal) y el espiritual (vertical). El macho cabrío ataca al carnero y sale victorioso; el cuerno pequeño ataca al sur (el este u oriente y Judea) y sale victorioso. Pero entonces, el cuerno pequeño hace algo que ningún otro reino ha hecho: se enfrenta al Príncipe del ejército en el santuario celestial. Esta es la dimensión vertical de su campaña: ¡ataca al Cielo mismo! ¿Cómo puede ser eso? Lo descubrirás al estudiar la lección de esta semana.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 17,
+              "display": "Dan. 8:17"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            }
+          ],
+          "keyVerse": {
+            "reference": {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 17,
+              "display": "Dan. 8:17"
+            },
+            "text": "Entonces se acercó a mí, y con su venida me asusté y caí sobre mi rostro. Pero él me dijo: “Hijo [descendiente] de Adán, entiende que la visión es para el tiempo del fin"
+          },
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:173da7e5e6621c2121606beaa951cbdd7b80823b4f6f92b2c49deec3e0dabc8b",
+            "fingerprints": {
+              "body": "sha256:5ef8cfd44bec3ddf62cec1a26b2d3e161ca1592c51e233a78e9b39d7609aa656",
+              "title": "sha256:a0734594500aff17fce2f05ef73cd4621232cd6dc3ab7dfd6df9832846c19703",
+              "verse": "sha256:fe5b8f56e3d91ee2f04c0106552d73aaa2878b80e257259553f3a16a4835b706",
+              "date": "sha256:b1618db6416ad5a953d42e8b3ea1bfc5d75f72c83d48e5e1565b86bf4f20a117"
+            },
+            "printedDate": "Sábado 16 de enero",
+            "language": "es",
+            "location": "Documento · Sábado 16 de enero",
+            "file": "leccion 4.html"
+          },
+          "subtitle": "",
+          "imageAlt": "Imagen de lectura: Sábado 16 de enero"
         },
         {
           "id": "domingo",
           "dayName": "Domingo",
           "date": "2027-01-17",
-          "title": "Domingo",
-          "contentMarkdown": ""
+          "title": "Domingo 17 de enero",
+          "contentMarkdown": "### UN REPASO DE LA HISTORIA MUNDIAL (DAN. 8:1–14)\n\nLa visión de Daniel 8:1-14 se divide en cuatro eventos principales:\n\n- Carnero\n\n- Macho cabrío\n\n- Cuerno pequeño\n\n- Santuario purificado\n\nLee la visión en Daniel 8:1-14 tantas veces como sea necesario para percibir claramente esta secuencia.\n\nA diferencia de Daniel 2 y Daniel 7, que comienzan con el Imperio babilónico, Daniel 8 comienza con Medopersia. Aunque no se da ninguna explicación para ello, es muy probable que la omisión tenga que ver con la época en que Daniel tuvo la visión, el año 547 a. C.; para entonces, Babilonia estaba decayendo en poder e importancia, mientras que el Imperio medopersa estaba creciendo en ambos aspectos. Babilonia fue excluida probablemente porque ya estaba desapareciendo y porque el Señor quería enfatizar lo que ocurriría después del apogeo de Babilonia.\n\nLa visión de Daniel 8 comienza con el Imperio medopersa. En la profecía de Daniel 9:24-27, las 70 semanas también comienzan en el Imperio medopersa (ver Dan. 9:1-2). Algunos creen que una de las razones por las que Daniel 8 excluyó a Babilonia y comenzó con Medopersia fue para ayudar a establecer el vínculo entre las profecías de Daniel 8 y Daniel 9. Analiza ese argumento.\n\nDespués del Imperio medopersa surgió otra potencia. Daniel 8 representa a ese nuevo poder como un macho cabrío, símbolo de Grecia (Dan. 8:21). El cuerno grande entre los ojos es Alejandro Magno. El Imperio medopersa «se hizo grande» (Dan. 8:4), pero Grecia «se engrandecía» al punto de derribar y pisotear al carnero (Dan. 8:7-8). Alejandro murió en el año 323 a. C., a la edad de 32 años (Dan. 8:8), dejando el imperio sin un sucesor capaz. Después de unos años de luchas internas, el imperio se dividió entre sus generales. Esto sucedió exactamente como Daniel profetizó en Daniel 8:8, donde se predice la muerte de Alejandro y el reparto de su imperio entre sus generales: «Ese gran cuerno fue quebrado», y «en su lugar salieron cuatro cuernos prominentes».\n\n¡Cuán asombroso! Daniel vivió en el siglo VI a. C. y no solo predijo el auge de Grecia en el siglo IV a. C., sino que también registró el nombre de ese futuro imperio. ¿Cómo puede una profecía como esta fortalecer nuestra fe en la Biblia y darnos valor en medio de las pruebas puesto que nuestro amoroso Dios no solo conoce el futuro, sino que también lo tiene en sus manos?\n\nNUEVO TIEMPO CHILE 27",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 1,
+              "display": "Daniel 8:1-14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 24,
+              "display": "Daniel 9:24-27",
+              "verseEnd": 27
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 1,
+              "display": "Dan. 9:1-2",
+              "verseEnd": 2
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 0,
+              "display": "Daniel 9"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 21,
+              "display": "Dan. 8:21"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 4,
+              "display": "Dan. 8:4"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 7,
+              "display": "Dan. 8:7-8",
+              "verseEnd": 8
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 8,
+              "display": "Daniel 8:8"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:173da7e5e6621c2121606beaa951cbdd7b80823b4f6f92b2c49deec3e0dabc8b",
+            "fingerprints": {
+              "body": "sha256:f4cc1f1150aa449eb8769287a248e16b76ea3175a81939996512a6d4b779a0e0",
+              "title": "sha256:1d2afdcbd948b57a5bbe1d6a97b4301497acd282140c73c706cfbe1b0c157f35",
+              "date": "sha256:cd9f084741193807dcaee1f4aa858706cd2cfbe429b2d4de191fb0a07528eaae"
+            },
+            "printedDate": "Domingo 17 de enero",
+            "language": "es",
+            "location": "Documento · Domingo 17 de enero",
+            "file": "leccion 4.html"
+          }
         },
         {
           "id": "lunes",
           "dayName": "Lunes",
           "date": "2027-01-18",
-          "title": "Lunes",
-          "contentMarkdown": ""
+          "title": "Lunes 18 de enero",
+          "contentMarkdown": "### EL CUERNO PEQUEÑO: PARTE 1 (DAN. 8:9-10, 23–25)\n\nDaniel 8 describe protagonistas y hechos históricos importantes: el carnero, el macho cabrío, el cuerno pequeño y la purificación del santuario. El carnero representa a Medopersia, y el macho cabrío a Grecia, tras lo cual surgiría el cuerno pequeño. ¿Quién es este poder y qué hace?\n\nLa identificación correcta del cuerno pequeño es de vital importancia. En primer lugar, representa un imperio que «creció mucho» (Dan. 8:9), en contraste con Grecia, que «se engrandeció mucho» (Dan. 8:8), y Medopersia, que «se engrandecía» (Dan. 8:4).\n\nEn segundo lugar, el cuerno pequeño se origina en uno de los cuatro puntos cardinales, no en una de las divisiones del Imperio griego, lo que sugiere que se trata de otro imperio.\n\nEn tercer lugar, el paralelismo entre Daniel 2, 7 y 8 muestra claramente que el cuerno representa un nuevo poder correspondiente al cuarto de las visiones anteriores, es decir, Roma, que conquistó Egipto al sur, Siria al este y se extendió «hacia la tierra hermosa» de Judea (ver también el *Comentario bíblico adventista*, t. 4, p. 868). Al principio, el cuerno era fundamentalmente un poder militar y político que conquistaba otras naciones. En esta fase, representaba a la Roma pagana, o imperial.\n\nLee nuevamente Daniel 8:9-12 con atención. ¿En qué momento la actividad del cuerno pequeño pasa de ser horizontal (militar, política) a vertical (espiritual)? ¿Cuál parece ser el objetivo de este ataque vertical? Analiza cuidadosamente los textos para percibir ese cambio.\n\nEl cuerno pequeño hizo algo que ninguna otra potencia pretendió antes: se elevó hasta los cielos, lo que significa un desafío a la autoridad de Dios, un acto que refleja el mismo espíritu de rebelión que poseyó a Lucifer al comienzo del gran conflicto (Isa. 14:13-14).\n\nEl ataque del cuerno pequeño contra el santuario es descrito en términos militares (comparar los vers. 10 y 12 del cap. 8). El santuario terrenal era protegido contra la profanación por un ejército («una hueste») de levitas (Núm. 18:1-10; 1 Crón. 9:27-33). El enemigo tendría que luchar primero contra la guardia levítica y derrotarla antes de tener acceso al santuario mismo y al sacerdote que ministraba. Esta misma imagen es utilizada en Daniel 8. El cuerno pequeño ataca a la hueste celestial y derriba «parte del ejército» (Dan. 8:10); luego entra en el santuario, donde «contra el Príncipe de los ejércitos se engrandeció» (Dan. 8:11). El cuerno pequeño atacaría el cielo mismo y el ministerio de alguien allí.\n\n¿Cómo podría un poder terrenal atacar el cielo? ¿Intentó ese poder destruir literalmente el santuario celestial o los textos se refieren a un ataque espiritual? Si es así, ¿a qué ataque se refiere la profecía?\n\nNUEVO TIEMPO CHILE 28",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 9,
+              "display": "DAN. 8:9-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 23,
+              "display": "Daniel 8:23–25",
+              "verseEnd": 25
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 9,
+              "display": "Dan. 8:9"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 8,
+              "display": "Dan. 8:8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 4,
+              "display": "Dan. 8:4"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 9,
+              "display": "Daniel 8:9-12",
+              "verseEnd": 12
+            },
+            {
+              "book": "Isaías",
+              "chapter": 14,
+              "verseStart": 13,
+              "display": "Isa. 14:13-14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Números",
+              "chapter": 18,
+              "verseStart": 1,
+              "display": "Núm. 18:1-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "1 Crónicas",
+              "chapter": 9,
+              "verseStart": 27,
+              "display": "1 Crón. 9:27-33",
+              "verseEnd": 33
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 10,
+              "display": "Dan. 8:10"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 11,
+              "display": "Dan. 8:11"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:173da7e5e6621c2121606beaa951cbdd7b80823b4f6f92b2c49deec3e0dabc8b",
+            "fingerprints": {
+              "body": "sha256:ee57604f1ee7c3fdb06b98900acfd30362735803fee5b0ffd2f9e1b0a7dec255",
+              "title": "sha256:23206d911c8931e1477bf65a20fa98ffc627f2437b8335d3195ebe9175e70ca2",
+              "date": "sha256:40c61854ec02b1994f91ee274f0bfa84d31840138ecdc1818fc1ed3311e598f7"
+            },
+            "printedDate": "Lunes 18 de enero",
+            "language": "es",
+            "location": "Documento · Lunes 18 de enero",
+            "file": "leccion 4.html"
+          }
         },
         {
           "id": "martes",
           "dayName": "Martes",
           "date": "2027-01-19",
-          "title": "Martes",
-          "contentMarkdown": ""
+          "title": "Martes 19 de enero",
+          "contentMarkdown": "### EL CUERNO PEQUEÑO: PARTE 2 (DAN. 8:10–12)\n\nHasta ahora, este capítulo ha revelado la siguiente secuencia de acontecimientos: Medopersia, Grecia, Roma (el énfasis principal está en la Roma papal). Los pasajes que describen la expansión política (la dimensión horizontal) se refieren a la Roma imperial (Dan. 8:9), mientras que el crecimiento religioso (dimensión vertical) designa la segunda etapa, la fase papal (Dan. 8:10-12), descrita en detalle por Daniel en numerosos versículos.\n\nIdentifica al Príncipe de los ejércitos, o Príncipe de los príncipes, atacado por el cuerno pequeño. Ver Daniel 8:11, 25; Josué 5:13-14.\n\nEl título «príncipe de los ejércitos», o «capitán del ejército del Señor», se encuentra en otro lugar de la Biblia (Jos. 5:14), y designa a un ser celestial identificado como el Señor mismo (Jos. 6:2), el Cristo preencarnado. En Daniel, este Príncipe es también el Hijo del hombre, el Mesías, el Rey y Sacerdote (Dan. 7:13; 9:25; 12:1). Daniel 7 lo describe principalmente como rey, pero en Daniel 8:11 está oficiando en el santuario celestial. Daniel 8 muestra al cuerno pequeño atacando a Cristo mismo, no como ser humano (como lo hizo Roma en su fase pagana), sino ahora como Sumo Sacerdote en el santuario celestial.\n\n¿Qué le quitó el cuerno pequeño al Príncipe? Ver Dan. 8:12.\n\nEl cuerno pequeño intentó controlar el ministerio *tamid* (en hebreo: «diario» o «continuo») de Cristo en el santuario celestial. La mayoría de las versiones bíblicas traducen *tamid* como «sacrificio continuo», pero el término «sacrificio» no se encuentra en el original. En los servicios del santuario, la palabra *tamid* estaba asociada con las diferentes actividades que realizaba el sacerdote durante su ministerio diario; es decir, el sacrificio diario/continuo (Éxo. 29:42), la colocación del pan de la Presencia (Éxo. 25:30), la ofrenda de incienso (Éxo. 30:8) y el fuego sobre el altar (Lev. 6:13). El ministerio diario del sacerdote en el lugar santo del santuario terrenal era un tipo o prefiguración de la intercesión diaria de Cristo en el santuario celestial. Ese es el aspecto de la obra sacerdotal de Cristo que el cuerno pequeño ataca y al que se opone.\n\nMuchos cristianos han tendido a centrarse únicamente en el ministerio terrenal de Cristo, en detrimento de su ministerio celestial. ¿Qué dice el ataque del cuerno pequeño contra el ministerio celestial de Cristo acerca de su importancia? ¿Qué hace que el ministerio de Cristo sea objeto de ese ataque?\n\nNUEVO TIEMPO CHILE 29",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 10,
+              "display": "Dan. 8:10-12",
+              "verseEnd": 12
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 9,
+              "display": "Dan. 8:9"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 11,
+              "display": "Daniel 8:11"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 25,
+              "display": "Daniel 8:25"
+            },
+            {
+              "book": "Josué",
+              "chapter": 5,
+              "verseStart": 13,
+              "display": "Josué 5:13-14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Josué",
+              "chapter": 5,
+              "verseStart": 14,
+              "display": "Jos. 5:14"
+            },
+            {
+              "book": "Josué",
+              "chapter": 6,
+              "verseStart": 2,
+              "display": "Jos. 6:2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 13,
+              "display": "Dan. 7:13"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 25,
+              "display": "Daniel 9:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 12,
+              "verseStart": 1,
+              "display": "Daniel 12:1"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 12,
+              "display": "Dan. 8:12"
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 29,
+              "verseStart": 42,
+              "display": "Éxo. 29:42"
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 25,
+              "verseStart": 30,
+              "display": "Éxo. 25:30"
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 30,
+              "verseStart": 8,
+              "display": "Éxo. 30:8"
+            },
+            {
+              "book": "Levítico",
+              "chapter": 6,
+              "verseStart": 13,
+              "display": "Lev. 6:13"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:173da7e5e6621c2121606beaa951cbdd7b80823b4f6f92b2c49deec3e0dabc8b",
+            "fingerprints": {
+              "body": "sha256:bbfa595498e660e97ce9f0acfadc3f15cf5a4464819367de1254a81c64a67ec4",
+              "title": "sha256:ab10531528ead2420d54ef3bd861f924cff8b72d7bc1b2eb159cc15f5de6c4ff",
+              "date": "sha256:b12ea6bbb20a2638bde89375509258d574e758a281daccc89e948b4dbb58fcee"
+            },
+            "printedDate": "Martes 19 de enero",
+            "language": "es",
+            "location": "Documento · Martes 19 de enero",
+            "file": "leccion 4.html"
+          }
         },
         {
           "id": "miercoles",
           "dayName": "Miércoles",
           "date": "2027-01-20",
-          "title": "Miércoles",
-          "contentMarkdown": ""
+          "title": "Miércoles 20 de enero",
+          "contentMarkdown": "### EL FALSO MINISTERIO SACERDOTAL (DAN. 8:11–13)\n\n¿Qué hizo el cuerno pequeño contra el ministerio diario, el santuario y la verdad? Ver Dan. 8:11-12.\n\nAunque la Roma pagana mató a Jesús (Dan. 11:22), la Roma papal lo atacó desde otro ángulo, interfiriendo con su ministerio sumosacerdotal en el cielo. Sin embargo, ¿cómo pudo el cuerno pequeño, esencialmente un poder político-religioso terrenal, atacar a Cristo y su ministerio en el cielo? ¿En qué consistió ese ataque?\n\n1. **«El lugar de su santuario fue echado por tierra»** (Dan. 8:11) o «fue derribado» (RVA-2015). El texto se refiere aquí metafóricamente al fundamento, esencia o propósito del santuario. El verbo traducido como «fue echado por tierra» expresa la idea de desechar, rechazar y abandonar (ver 2 Rey. 7:15). Al apropiarse indebidamente de la obra sacerdotal de Cristo, el cuerno rechaza el fundamento del santuario celestial como lugar de mediación y perdón.\n\n2. **Un ejército es puesto sobre el continuo.** Daniel 8:12 podría ser traducido de la siguiente manera: «Un ejército fue puesto sobre el continuo en transgresión/rebelión». La expresión traducida como «le fueron entregados» a menudo significa «poner a alguien por encima» (ver Dan. 11:21). Por lo tanto, el texto dice que el cuerno se apropió indebidamente del ministerio diario de Cristo y luego «puso por encima», o nombró, a su propio ejército para controlarlo o ministrarlo. Se instituyó un sistema religioso falso en lugar del bíblico, un acto de terrible rebelión contra Dios y la verdad.\n\n3. **Echó por tierra la verdad.** La verdad acerca de la obra de Cristo en el santuario celestial (que incluye el plan de salvación) fue descartada por este poder político-religioso, el mismo que intentaría cambiar la ley de Dios según Daniel 7:25.\n\n¿Qué pregunta planteó un ser celestial en Daniel 8:13?\n\nLa pregunta se refiere al acontecimiento que pondría fin a la serie de eventos enumerados en el capítulo. Una traducción literal dice: «¿Hasta cuándo la visión, lo continuo y la rebelión que causa desolación...?». La visión es la que está registrada en Daniel 8:1-14, que incluye a Medopersia y Grecia, el continuo, la obra del Príncipe de los ejércitos (Dan. 8:11) y la rebelión o el ataque del cuerno pequeño (Dan. 8:12). La pregunta se refiere a la duración de toda la visión.\n\nDaniel 8 trata temas cruciales. Repasa lo que hemos analizado en la lección de esta semana para poder explicarlo a otra persona.\n\nNUEVO TIEMPO CHILE 30",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 11,
+              "display": "DAN. 8:11–13",
+              "verseEnd": 13
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 11,
+              "display": "Dan. 8:11-12",
+              "verseEnd": 12
+            },
+            {
+              "book": "Daniel",
+              "chapter": 11,
+              "verseStart": 22,
+              "display": "Dan. 11:22"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 11,
+              "display": "Dan. 8:11"
+            },
+            {
+              "book": "2 Reyes",
+              "chapter": 7,
+              "verseStart": 15,
+              "display": "2 Rey. 7:15"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 12,
+              "display": "Dan. 8:12"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 11,
+              "verseStart": 21,
+              "display": "Dan. 11:21"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Daniel 7:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 13,
+              "display": "Daniel 8:13"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 1,
+              "display": "Daniel 8:1-14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:173da7e5e6621c2121606beaa951cbdd7b80823b4f6f92b2c49deec3e0dabc8b",
+            "fingerprints": {
+              "body": "sha256:1443ad4d98d7fda4f05a7a0b8a766a2168920b3acd7f851401e382d17300720b",
+              "title": "sha256:7085b3e3b3a4550cd29c70f59404d69c89eedff0b3e89d25c2a9f96f04aa3974",
+              "date": "sha256:df64cb9474e1c3d40da0f7b727039b7e4a5c9b8aa3b182a7e0a0ed73973ce800"
+            },
+            "printedDate": "Miércoles 20 de enero",
+            "language": "es",
+            "location": "Documento · Miércoles 20 de enero",
+            "file": "leccion 4.html"
+          }
         },
         {
           "id": "jueves",
           "dayName": "Jueves",
           "date": "2027-01-21",
-          "title": "Jueves",
-          "contentMarkdown": ""
+          "title": "Jueves 21 de enero",
+          "contentMarkdown": "### «HASTA 2300 TARDES Y MAÑANAS» (DAN. 8:14)\n\n¿Qué significa la expresión «tarde y mañana»? Ver Génesis 1:8, 13; Éxodo 27:20-21 y Levítico 24:2-3.\n\nLa frase «2300 tardes y mañanas» (Dan. 8:14) define el período del cumplimiento de la visión acerca del carnero, el macho cabrío y el cuerno pequeño, incluyendo el ministerio diario de Cristo y el ataque del cuerno pequeño contra este. Al final de ese período profético se presenta la purificación, vindicación o restauración del santuario. Aunque el capítulo no indica una fecha específica para el inicio del período, esto se revela en Daniel 9.\n\nSi el período de 2300 días cubre el lapso que incluye al carnero, al macho cabrío y al cuerno pequeño, ¿por qué los 2300 días no pueden interpretarse literalmente como días de 24 horas?\n\nMientras que Daniel 8:10 introdujo el ministerio diario de Jesús en el santuario celestial, Daniel 8:14 revela el servicio anual, llamado Día de la Expiación (Lev. 16). En Daniel 8 se muestran ambas fases —la diaria y la anual— del ministerio sumosacerdotal de Cristo.\n\nEl santuario terrenal era purificado de los pecados de los israelitas, pero solo de los que habían sido transferidos diariamente a él durante el año en curso. En el verdadero cumplimiento de este servicio terrenal prefigurativo, Daniel 8:14 anuncia que, después de 2300 años, Cristo iniciaría una obra que pondría fin al problema del pecado no solo por un año, sino eternamente.\n\n¿Cuál es el destino final del cuerno pequeño? Ver Dan. 8:25.\n\nDurante el Día de la Expiación, Dios se manifestaba como aquel que vence al mal. En el servicio terrenal, ese era el día en que los pecados del pueblo transferidos al santuario durante el año eran finalmente purificados. Pero también era el día del juicio. En el capítulo 8, Daniel espera con ansias el momento en que esos acontecimientos, simbolizados por el servicio prefigurativo terrenal, se completen a escala cósmica, y el mal sea finalmente eliminado del universo.\n\n¿Qué debería significar para nosotros el hecho de que vivimos en la época en que el santuario celestial está siendo purificado? ¿Debería ese conocimiento influir favorablemente en nuestra vida? Si es así, ¿de qué manera?\n\nNUEVO TIEMPO CHILE 31",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 14,
+              "display": "Daniel 8:14"
+            },
+            {
+              "book": "Génesis",
+              "chapter": 1,
+              "verseStart": 8,
+              "display": "Génesis 1:8"
+            },
+            {
+              "book": "Génesis",
+              "chapter": 1,
+              "verseStart": 13,
+              "display": "Génesis 1:13"
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 27,
+              "verseStart": 20,
+              "display": "Éxodo 27:20-21",
+              "verseEnd": 21
+            },
+            {
+              "book": "Levítico",
+              "chapter": 24,
+              "verseStart": 2,
+              "display": "Levítico 24:2-3",
+              "verseEnd": 3
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 0,
+              "display": "Daniel 9"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 10,
+              "display": "Daniel 8:10"
+            },
+            {
+              "book": "Levítico",
+              "chapter": 16,
+              "verseStart": 0,
+              "display": "Lev. 16"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 25,
+              "display": "Dan. 8:25"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:173da7e5e6621c2121606beaa951cbdd7b80823b4f6f92b2c49deec3e0dabc8b",
+            "fingerprints": {
+              "body": "sha256:67306da62590b4cf7828b15f1e0b102a6ef5643f2ad8c77a62598a823bd85b9d",
+              "title": "sha256:c5066c84f9f1f1566653cfe519e4cf4958036f2994ee611aba8b4f3ddd318a1b",
+              "date": "sha256:9720ff395ba130b36160b9a1fa29d7e2f45f26e5fccb02d5d29dd9b75af93c16"
+            },
+            "printedDate": "Jueves 21 de enero",
+            "language": "es",
+            "location": "Documento · Jueves 21 de enero",
+            "file": "leccion 4.html"
+          }
         },
         {
           "id": "viernes",
           "dayName": "Viernes",
           "date": "2027-01-22",
-          "title": "Viernes",
-          "contentMarkdown": ""
+          "title": "Viernes 22 de enero",
+          "contentMarkdown": "### PARA ESTUDIAR Y MEDITAR:\n\nLa Roma cristiana interfirió con la obra de Cristo en el santuario celestial de diferentes maneras. Por ejemplo:\n\n1. **La eucaristía como sacrificio de Cristo.** Por medio de ella, «el mismo Cristo que se ofreció una vez de manera sangrienta en el altar de la cruz está presente y se ofrece de manera incruenta» (*Catechism of the Catholic Church* [Doubleday, 1997], p. 381).\n\n2. **El perdón de los pecados no se obtiene exclusivamente en virtud de la obra de Cristo.** «Él [Cristo] confió el ejercicio del poder de la absolución al ministerio apostólico» (*Catechism of the Catholic Church*, p. 402). «Es a través del sacramento de la penitencia como los bautizados pueden reconciliarse con Dios y con la Iglesia» (*Catechism of the Catholic Church*, p. 278).\n\n3. **Confesión de los pecados a los sacerdotes.** «La confesión a un sacerdote es una parte esencial del sacramento de la penitencia» (*Catechism of the Catholic Church*, p. 405).\n\n4. **Se oscurece el papel mediador exclusivo de Cristo.** María «es invocada en la Iglesia con los títulos de Abogada, Auxiliadora, Benefactora y Mediadora» (*Catechism of the Catholic Church*, p. 275).\n\n5. **El purgatorio ensombrece la obra de Cristo.** Después de la muerte, los cristianos imperfectamente purificados «se someten a una purificación [en el purgatorio], a fin de alcanzar la santidad necesaria para entrar en la alegría del cielo» (*Catechism of the Catholic Church*, p. 28).\n\n«Se requirió una lucha desesperada por parte de quienes deseaban ser fieles y permanecer firmes contra los engaños y las abominaciones que se disimulaban bajo las vestiduras sacerdotales y se introducían en la iglesia. La Biblia no fue aceptada como regla de fe» (Elena de White, *El conflicto de los siglos*, p. 49).\n\n### PREGUNTAS PARA DIALOGAR:\n\n1. Estudia las declaraciones anteriores acerca de la actividad de Roma. Asegúrate de comprender cómo estas acciones pretenden usurpar la obra de Cristo como nuestro Sumo Sacerdote.\n\n2. El escritor satírico británico Jonathan Swift escribió una vez que tenemos solo la religión suficiente para hacernos odiar, pero no la suficiente para hacer que nos amemos los unos a los otros. ¿Cómo podemos enseñar estas importantes verdades bíblicas acerca de Roma de manera amorosa?\n\nNUEVO TIEMPO CHILE",
+          "studyReferences": [],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:173da7e5e6621c2121606beaa951cbdd7b80823b4f6f92b2c49deec3e0dabc8b",
+            "fingerprints": {
+              "body": "sha256:60e5091b8c27d6178c1cfff99e26e96581fb88453f726d3ccbc8ceb6486f0a6a",
+              "title": "sha256:26c6c52a96e160040a9b96e2e07c62427944a37e17b21dea6bbccad2be7800b9",
+              "date": "sha256:bb08ba278d592b8e885aa934da22d116a502d774ec1a475e94a14e47b65bb274"
+            },
+            "printedDate": "Viernes 22 de enero",
+            "language": "es",
+            "location": "Documento · Viernes 22 de enero",
+            "file": "leccion 4.html"
+          }
         }
       ],
-      "resources": []
+      "resources": [],
+      "summary": "",
+      "imageAlt": "Lección 04",
+      "imageAsset": {
+        "url": "/images/editorial/2027-q1/leccion-04-a8d1f5d23bfc.jpg",
+        "sha256": "sha256:a8d1f5d23bfcd3c81840ff3acaf2f742beaa46aa255f657048ccf6806743f145",
+        "sizeBytes": 143084,
+        "kind": "image",
+        "name": "lecc04.jpg",
+        "cmsManaged": true,
+        "storage": "local"
+      },
+      "image": "/images/editorial/2027-q1/leccion-04-a8d1f5d23bfc.jpg"
     },
     {
       "id": "leccion-05",
       "number": 5,
-      "title": "Lección 05",
+      "title": "La Venida Del Mesías (Dan. 9)",
       "dateRange": "23 de enero al 29 de enero",
       "startDate": "2027-01-23",
       "endDate": "2027-01-29",
@@ -258,53 +2271,545 @@
           "id": "sabado",
           "dayName": "Sábado",
           "date": "2027-01-23",
-          "title": "Sábado",
-          "contentMarkdown": ""
+          "title": "Sábado 23 de enero",
+          "contentMarkdown": "**LEE PARA EL ESTUDIO DE ESTA SEMANA:** Daniel 9; Hebreos 10:8–10; Esdras 7.\n\n**PARA MEMORIZAR:** «Pero él fue herido por nuestras rebeliones, molido por nuestros pecados. El castigo que nos trae paz lo cargó él, y por su llaga fuimos sanados» (Isa. 53:5).\n\nUno de los ejemplos más hermosos y poderosos de oración intercesora se encuentra en Daniel 9, donde el anciano profeta suplica apasionadamente a Dios por la restauración de Israel tras décadas de cautiverio. Versículo tras versículo, Daniel confiesa sus faltas y «el pecado de mi pueblo Israel» (Dan. 9:20). Su oración ejemplifica nuestra necesidad de la gracia y la misericordia de Dios, porque revela la brecha entre un Dios santo y la humanidad pecadora, una brecha que solo puede cerrarse por medio del Mesías, el Dios que se hizo hombre y, por lo tanto, el único que pudo tender un puente entre la humanidad y Dios; aquel cuyo ministerio celebramos hoy, dos mil años después.\n\nQuizá por eso este capítulo termina con una de las profecías mesiánicas más convincentes y poderosas del Antiguo Testamento, una que predice la llegada de Jesús para poner fin a esa brecha. La profecía de Daniel anunció, con siglos de anticipación, lo que Pedro exclamó: «Dios ungió [a Jesús] con el Espíritu Santo y con poder, y […] pasó haciendo el bien y sanando a todos los oprimidos por el diablo, porque Dios estaba con él» (Hech. 10:38).\n\nEn estos pocos versículos de Daniel 9, vemos a Jesús, el Mesías, «el Ungido», cuya obra redentora en nuestro favor es aquí descrita más de quinientos años antes de que se manifestara en la carne.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 0,
+              "display": "Daniel 9"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 10,
+              "verseStart": 8,
+              "display": "Hebreos 10:8–10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Esdras",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Esdras 7"
+            },
+            {
+              "book": "Isaías",
+              "chapter": 53,
+              "verseStart": 5,
+              "display": "Isa. 53:5"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 20,
+              "display": "Dan. 9:20"
+            },
+            {
+              "book": "Hechos",
+              "chapter": 10,
+              "verseStart": 38,
+              "display": "Hech. 10:38"
+            }
+          ],
+          "keyVerse": {
+            "reference": {
+              "book": "Isaías",
+              "chapter": 53,
+              "verseStart": 5,
+              "display": "Isa. 53:5"
+            },
+            "text": "Pero él fue herido por nuestras rebeliones, molido por nuestros pecados. El castigo que nos trae paz lo cargó él, y por su llaga fuimos sanados"
+          },
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:751b66fdabac939d796dfad9bc34966cd4d2f3bb6f8ecba640d6b94fdb1aaa62",
+            "fingerprints": {
+              "body": "sha256:b1d9f27160d4e09a211d119ab8e51ed32965b803f37b4ed52878fc2b1e5454dd",
+              "title": "sha256:1dd16a37aab69ac5971d4818c5e6ecd234f66f59d638353828c59701078a4efc",
+              "verse": "sha256:cf9af76e79674500a8b483a5200835c344f0072254939f4074298e69555968c1",
+              "date": "sha256:d36bae2d110cda5a8e7f64b60dd944146e1ebe9249408bc6d337c710d757a00e"
+            },
+            "printedDate": "Sábado 23 de enero",
+            "language": "es",
+            "location": "Documento · Sábado 23 de enero",
+            "file": "lección 5.html"
+          }
         },
         {
           "id": "domingo",
           "dayName": "Domingo",
           "date": "2027-01-24",
-          "title": "Domingo",
-          "contentMarkdown": ""
+          "title": "Domingo 24 de enero",
+          "contentMarkdown": "### LA ORACIÓN DE DANIEL (DAN. 9:1–19)\n\n¿Qué motivó a Daniel a orar, qué tipo de oración ofreció y cuál fue el contexto inmediato de su plegaria? Ver Dan. 9:1-3.\n\n> Dan. 9:1-3 \n>  En el año primero de Darío (**cronológicamente al año 539/538 a. C.**) hijo de Asuero, de la nación de los medos, que vino a ser rey sobre el reino de los caldeos,\n>  2 en el año primero de su reinado, yo Daniel miré atentamente en los libros el número de los años de que habló Jehová al profeta Jeremías, que habían de cumplirse las desolaciones de Jerusalén en setenta años.\n>  3 Y volví mi rostro a Dios el Señor, buscándole en oración y ruego, en ayuno, cilicio y ceniza.\n\nEn el ejercicio de su función intercesora, los profetas se identificaban a menudo con el pueblo en favor del cual solicitaban el perdón divino, como lo hace aquí Daniel. En términos generales, el profeta alaba a Dios, confiesa las faltas cometidas (Dan. 9:4–11), reconoce que la disciplina divina es justa (Dan. 9:11–14) y solicita a Dios que perdone a su pueblo (Dan. 9:15–19).\n\n**¿Qué pecados específicos confesó Daniel en nombre del pueblo?**Ver Dan. 9:5-6, 11.\n\n> Daniel 9:5-6,11\n>  5 Hemos pecado; hemos hecho iniquidad; hemos actuado impíamente; hemos sido rebeldes y nos hemos apartado de tus mandamientos y de tus decretos. \n>  6 No hemos obedecido a tus siervos los profetas que en tu nombre han hablado a nuestros reyes, a nuestros gobernantes, a nuestros padres y a todo el pueblo de la tierra. \n> 11 Todo Israel ha transgredido tu ley, apartándose para no escuchar tu voz. Por ello han sido derramados sobre nosotros la maldición y el juramento que están escritos en la ley de Moisés, siervo de Dios, porque hemos pecado contra él.\n\nLa petición de perdón está acompañada del reconocimiento de la grandeza de Dios. Él es grande, digno de reverencia, justo, misericordioso, perdonador (Dan. 9:4-7, 9) y fiel al pacto que hizo con su pueblo. Por estas razones, Daniel se sintió libre de acercarse al trono de la gracia y solicitar el perdón divino. La bondad de Dios, manifestada plenamente en Cristo, lleva a los pecadores a la confesión y al arrepentimiento. La oración de Daniel demuestra que su esperanza no residía en sí mismo ni en nada que él o su pueblo pudieran hacer, sino exclusivamente en el amor y la gracia de Dios para con los pecadores.\n\nAl final de esta oración y en respuesta a ella, el ángel Gabriel se presentó ante Daniel con una explicación, aunque el profeta no la había solicitado. Las lecciones de los próximos días se refieren al contenido de esa explicación.\n\n> Lee la oración de Daniel (tal vez como parte de tu culto personal). ¿Por qué los principios que expresó en su petición a Dios son tan relevantes para nosotros hoy como individuos y como iglesia?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 1,
+              "display": "DAN. 9:1–19",
+              "verseEnd": 19
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 1,
+              "display": "Dan. 9:1-3",
+              "verseEnd": 3
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 4,
+              "display": "Dan. 9:4–11",
+              "verseEnd": 11
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 11,
+              "display": "Dan. 9:11–14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 15,
+              "display": "Dan. 9:15–19",
+              "verseEnd": 19
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 5,
+              "display": "Daniel 9:5-6",
+              "verseEnd": 6
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 11,
+              "display": "Daniel 9:11"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 4,
+              "display": "Dan. 9:4-7",
+              "verseEnd": 7
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 9,
+              "display": "Daniel 9:9"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:751b66fdabac939d796dfad9bc34966cd4d2f3bb6f8ecba640d6b94fdb1aaa62",
+            "fingerprints": {
+              "body": "sha256:2be2c9ecf1363ced48eee591b1b7d836cf155daf61f313a66e0dd362f72fd2d6",
+              "title": "sha256:e38be83e9db74727ea5899c72c850fd4dbd657d3165fd8ce9ab3ec5d0f714500",
+              "date": "sha256:dbd488b7ac6b8d5fec65ed281cbd9ccc651601df7a26ada2b2ed222239d2a471"
+            },
+            "printedDate": "Domingo 24 de enero",
+            "language": "es",
+            "location": "Documento · Domingo 24 de enero",
+            "file": "lección 5.html"
+          }
         },
         {
           "id": "lunes",
           "dayName": "Lunes",
           "date": "2027-01-25",
-          "title": "Lunes",
-          "contentMarkdown": ""
+          "title": "Lunes 25 de enero",
+          "contentMarkdown": "### DANIEL 8 Y 9: LOS VÍNCULOS ENTRE AMBOS (DAN. 8:26-27; 9:23–27)\n\nGabriel se presentó ante Daniel y le dijo: «He venido para darte sabiduría y entendimiento» (Dan. 9:22). ¿Sabiduría y entendimiento acerca de qué? Nada en su oración sugería que Daniel necesitara entendimiento, al menos no acerca de su preocupación inmediata relativa al cautiverio. ¿De qué estaba hablando Gabriel? Ver Dan. 8:26-27.\n\n> 26 La visión de la tarde y de la mañana, que ha sido declarada, es verídica. Guarda tú la visión, porque es para muchos días. \n> 27 Yo, Daniel, perdí las fuerzas y estuve enfermo algunos días. Cuando me recuperé, atendí los negocios del rey. Yo estaba asombrado por la visión y no había quien la entendiera.\n\nLa última vez que Daniel necesitó entendimiento fue en relación con la visión de Daniel 8:14. En Daniel 8:26-27, Daniel dice que no entendió la visión de las 2300 «tardes y mañanas» del versículo 14. Ahora, en Daniel 9:24-27, Gabriel viene específicamente para concederle esa comprensión.\n\nEl idioma hebreo del texto original hace evidente el vínculo existente entre ambos capítulos. Daniel utiliza dos términos hebreos en el capítulo 8 para referirse a la «visión». El primero se encuentra en el versículo 1: «Me apareció una visión [*jazon*] a mí, Daniel» (Dan. 8:1); el otro aparece en el versículo 26: «La visión [*mar’eh*] de las tardes y mañanas que te fue dada es verdadera» (Dan. 8:26). *Jazon* se refiere a toda la visión, mientras que *mar’eh* solo a los 2300 días.\n\nEn Daniel 8, Gabriel no explicó a Daniel la *mar’eh* de los 2300 días, por lo que este no entendió (Dan. 8:27). Ahora, en Daniel 9:23, Gabriel regresa para explicar a Daniel la «visión» (*mar’eh*) que no fue explicada en Daniel 8 (el resto de la visión ya le había sido explicado). Gabriel dice a Daniel en el versículo 23: «Y entiende la visión [*mar'eh*]» (Dan. 9:23). ¿A qué *mar'eh* se refiere? Obviamente, a la de las «tardes y mañanas» (Dan. 8:14). De esa manera, Gabriel recuerda a Daniel los 2300 días.\n\n«La visión [*mar’eh*] de las tardes y mañanas que te fue dada es verdadera. […] Y yo, Daniel […] quedé espantado acerca de la visión [*mar’eh*] y no la entendía. […] Tan pronto como empezaste a orar fue dada la respuesta, y yo he venido a enseñártela, porque tú eres muy amado. Entiende, pues, la palabra, y entiende la visión [*mar’eh*]» (Dan. 8:26-27; 9:23).\n\nDedica el tiempo necesario para notar la relación existente entre Daniel 8 y Daniel 9. Estos son textos cruciales en relación con lo que creemos. En consecuencia, es importante conocerlos y comprenderlos para poder explicarlos a otros.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 0,
+              "display": "Daniel 9"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 26,
+              "display": "Daniel 8:26-27",
+              "verseEnd": 27
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 23,
+              "display": "Daniel 9:23–27",
+              "verseEnd": 27
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 22,
+              "display": "Dan. 9:22"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 14,
+              "display": "Dan. 8:14"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 24,
+              "display": "Daniel 9:24-27",
+              "verseEnd": 27
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 1,
+              "display": "Dan. 8:1"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 26,
+              "display": "Dan. 8:26"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 27,
+              "display": "Dan. 8:27"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 23,
+              "display": "Dan. 9:23"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:751b66fdabac939d796dfad9bc34966cd4d2f3bb6f8ecba640d6b94fdb1aaa62",
+            "fingerprints": {
+              "body": "sha256:595e335561b319909315ac9026c866c3f98ab52c1a1abf9745406ff0420266c7",
+              "title": "sha256:0479907e6c9c8c07c8e09709ebbb0dc8c512c456fea553d83c2ee2fe25c8643b",
+              "date": "sha256:817997286f1673e0f9e4c6e03bd3f0a9853182aac0b1f654e3156cea97caabba"
+            },
+            "printedDate": "Lunes 25 de enero",
+            "language": "es",
+            "location": "Documento · Lunes 25 de enero",
+            "file": "lección 5.html"
+          }
         },
         {
           "id": "martes",
           "dayName": "Martes",
           "date": "2027-01-26",
-          "title": "Martes",
-          "contentMarkdown": ""
+          "title": "Martes 26 de enero",
+          "contentMarkdown": "### LAS SETENTA SEMANAS\n\n«Setenta semanas están determinadas sobre tu pueblo y tu santa ciudad, para acabar la prevaricación, poner fin al pecado, expiar la iniquidad, traer la justicia de los siglos, sellar la visión y la profecía, y ungir al Santo de los santos» (Dan. 9:24).\n\nEn respuesta a la oración de Daniel por la restauración de su pueblo, el ángel Gabriel aparece y, después de recordarle a Daniel la profecía de las 2300 tardes y mañanas, relacionada con el tiempo, inmediatamente le comunica otra profecía temporal, la de las 70 semanas «determinadas» o «decretadas» (Dan. 9:24) sobre su pueblo.\n\nEl verbo *jatak*, traducido como «determinadas» o «decretadas», no aparece en ningún otro lugar de la Biblia hebrea. Por lo tanto, los especialistas no pueden comparar su uso con el que podría tener en otros textos, que es un procedimiento comúnmente utilizado para determinar el significado de las palabras que se encuentran en un pasaje bíblico. Sin embargo, el mismo verbo ha sido utilizado en otras fuentes hebreas, a la luz de lo cual resulta claro que, aunque «determinar» o «decretar» es una traducción viable, el verbo expresaba originalmente la idea más concreta de separación mediante un corte o delimitación. De hecho, en la mayoría de los casos en los que es utilizado, *jatak* significa claramente «cortar».\n\nDado que el verbo puede significar tanto «determinar» o «decretar» como «cortar», el contexto es decisivo a la hora de elegir la mejor traducción. Incluso antes de mencionar las 70 semanas, Gabriel remite a Daniel a las 2300 tardes y mañanas; luego, en el contexto de los 2300 días, dice que las 70 semanas son *jatak*. «Cortar» armoniza mejor que «decretar» en ese contexto. Las 70 semanas, la profecía más breve, están «cortadas» de la más larga, los 2300 días de Daniel 8:14.\n\nDe hecho, el ángel evita usar el verbo «decretar» en ese caso específico, aunque conoce la palabra y la usa unos versículos más adelante (Dan. 9:26). Por lo tanto, sea cual fuere el significado de las 70 semanas, esta profecía temporal está «separada» de la más larga, la de los 2300 días del capítulo anterior.\n\nLee atentamente la profecía de las 70 semanas y descubre dónde se refiere a la predicación del evangelio. Dado que esta profecía referida a la obra expiatoria de Cristo no solo está vinculada à Daniel 8:14, sino que constituye su fundamento mismo, ¿por qué debe entenderse Daniel 8:14 también a la luz de la obra expiatoria de Cristo?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 24,
+              "display": "Dan. 9:24"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 14,
+              "display": "Daniel 8:14"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 26,
+              "display": "Dan. 9:26"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:751b66fdabac939d796dfad9bc34966cd4d2f3bb6f8ecba640d6b94fdb1aaa62",
+            "fingerprints": {
+              "body": "sha256:d66338ea83fdd5999dc7f831132bc1735769e14a6944c9990a75ff6389a6949f",
+              "title": "sha256:ac092c576b9eb57f5b6d79b4c1f812cd7a455bc8e5ff5d19c057399356a8857b",
+              "date": "sha256:e7c958707c4b48f15e185b5f19bb65a90c89524219b2439fbbde6b9211db1ed0"
+            },
+            "printedDate": "Martes 26 de enero",
+            "language": "es",
+            "location": "Documento · Martes 26 de enero",
+            "file": "lección 5.html"
+          }
         },
         {
           "id": "miercoles",
           "dayName": "Miércoles",
           "date": "2027-01-27",
-          "title": "Miércoles",
-          "contentMarkdown": ""
+          "title": "Miércoles 27 de enero",
+          "contentMarkdown": "### LA LLEGADA DEL MESÍAS (DAN. 9:25–27)\n\nLa profecía de las 70 semanas de Daniel 9 es más difícil de comprender que otros pasajes de las Escrituras. No obstante, considera los siguientes puntos al analizar el pasaje:\n\n1. **Lo primero que se anuncia es la venida del Mesías después de 69 semanas** (Dan. 9:25). Por lo tanto, él iniciaría su ministerio al final de las 69 semanas (Mar. 1:9-11).\n\n2. **Aunque no se indica claramente qué sucedería durante las 7 semanas** mencionadas junto con las otras 62, el contexto sugiere la reconstrucción de la ciudad de Jerusalén (Dan. 9:25).\n\n3. **Según Daniel 9:26, «después de las sesenta y dos semanas»** (más las 7 anteriores), se quitaría la vida al «Mesías» y nadie lo ayudaría (Dan. 9:26, énfasis añadido). Esto habría de ocurrir durante la última de las 70 semanas, una referencia obvia a la muerte sacrificial o expiatoria de Cristo en la cruz.\n\n4. **Durante la última semana, el Mesías también «confirmará el pacto a muchos»** (Dan. 9:27). Una mejor traducción podría ser «él hará un pacto firme». Este es el nuevo pacto, firmemente establecido mediante la sangre de Cristo (Luc. 22:20), e incluye a judíos y gentiles como sus beneficiarios en virtud de la fe en Cristo.\n\n5. **A mitad de la septuagésima o última semana, el sistema de sacrificios** del Antiguo Testamento llegaría a su fin (Dan. 9:27). La palabra hebrea traducida como «mitad» [*jatsi*] significa «en medio de». La muerte expiatoria de Cristo puso fin al sistema israelita de sacrificios (Mar. 15:37-38; Heb. 10:8-10).\n\n6. **La destrucción de Jerusalén por parte de los ejércitos romanos** es predicha en esta profecía, aunque no se afirma claramente que habría de suceder durante las 70 semanas.\n\n7. **Se decreta la destrucción futura**, pero no se dice cuándo habría de ocurrir (Dan. 9:26). El destino de la ciudad fue decretado por Jesús durante su ministerio (Mat. 24:1-2) y se cumplió unos 40 años después.\n\n8. **Dado que las 70 semanas abarcan el período histórico** que se extiende desde la época de Persia hasta la venida del Mesías, el período profético representa 490 años literales, no días (70 semanas, compuestas por 7 días cada una, equivalen a 490 días proféticos; es decir, 490 años literales).\n\nEs interesante que la oración de Daniel por la restauración precediera a esta asombrosa profecía. ¿Cómo entiendes la restauración y el perdón que el Mesías te ofrece? Medita en la muerte de Cristo como si fueras la única persona por la que dio su vida y anota los beneficios que has recibido gracias a ella, y los que puedes recibir en el futuro.",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 25,
+              "display": "DAN. 9:25–27",
+              "verseEnd": 27
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 0,
+              "display": "Daniel 9"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 25,
+              "display": "Dan. 9:25"
+            },
+            {
+              "book": "Marcos",
+              "chapter": 1,
+              "verseStart": 9,
+              "display": "Mar. 1:9-11",
+              "verseEnd": 11
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 26,
+              "display": "Dan. 9:26"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 27,
+              "display": "Dan. 9:27"
+            },
+            {
+              "book": "Lucas",
+              "chapter": 22,
+              "verseStart": 20,
+              "display": "Luc. 22:20"
+            },
+            {
+              "book": "Marcos",
+              "chapter": 15,
+              "verseStart": 37,
+              "display": "Mar. 15:37-38",
+              "verseEnd": 38
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 10,
+              "verseStart": 8,
+              "display": "Heb. 10:8-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 1,
+              "display": "Mat. 24:1-2",
+              "verseEnd": 2
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:751b66fdabac939d796dfad9bc34966cd4d2f3bb6f8ecba640d6b94fdb1aaa62",
+            "fingerprints": {
+              "body": "sha256:a386bfed619622908c2078a4a276127e8f84f7c6b7a047990899f389dd11ba8f",
+              "title": "sha256:b931608cc1a45afa063327a1ba1cbf8965630d87121ee3e43a01dac82e3e4245",
+              "date": "sha256:90177ba0496aadb89ae0008dd1bdba4d316ae9b2c01431c7de68bc1a2adf63f2"
+            },
+            "printedDate": "Miércoles 27 de enero",
+            "language": "es",
+            "location": "Documento · Miércoles 27 de enero",
+            "file": "lección 5.html"
+          }
         },
         {
           "id": "jueves",
           "dayName": "Jueves",
           "date": "2027-01-28",
-          "title": "Jueves",
-          "contentMarkdown": ""
+          "title": "Jueves 28 de enero",
+          "contentMarkdown": "### CRONOLOGÍA DE LAS 70 SEMANAS (ESD. 7; DAN. 9:25)\n\n¿Qué acontecimiento dio inicio a la profecía de las 70 semanas? Ver Daniel 9:25.\n\n> DAN. 9:25\n>  25 Conoce, pues, y entiende que desde la salida de la palabra para restaurar y edificar Jerusalén hasta el Mesías Príncipe, habrá siete semanas, y sesenta y dos semanas; y volverá a ser edificada con plaza y muro, pero en tiempos angustiosos.\n\nGabriel brinda información que permite identificar el decreto al que se refiere en la profecía y que autorizó la restauración de Jerusalén. El verbo traducido como «restaurar» se refiere al retorno de los judíos a la ciudad para administrarla según sus propias leyes, mientras que la reconstrucción de la ciudad es indicada mediante el verbo traducido como «reedificar» (Dan. 9:25).\n\nEsdras menciona un decreto persa promulgado por Ciro en el año 537 a. C. para reconstruir el templo (Esd. 1:1-4) y que fue ratificado por Darío en el año 520 a. C. (Esd. 6:1-12). Sin embargo, ese decreto específico no es el mencionado en Daniel 9:25, pues, según las palabras de Gabriel, el decreto se refería a la reconstrucción de la ciudad, no solo del templo. En el año 457 a. C., Artajerjes emitió otro decreto que autorizaba la restauración y reconstrucción de Jerusalén (Esd. 4:7-23; 7:12-26). Este decreto permitía a los judíos gobernar Judá según su propia ley (Esd. 7:25-26) y es el único que cumple con las estipulaciones proféticas. Más tarde (444 a. C.), fue reactivado por el rey a petición de Nehemías (Neh. 2).\n\nEsd. 7:25-26 \n 25 Y tú, Esdras, conforme a la sabiduría que tienes de parte de tu Dios, designa magistrados y jueces que administren justicia a todo el pueblo que está en la región de Más Allá del Río, a todos los que conocen las leyes de tu Dios. Y a los que no las conocen, se las enseñarán. \n26 Cualquiera que no cumpla la ley de tu Dios y la ley del rey sea diligentemente sentenciado a muerte, o a destierro, o a confiscación de propiedades, o a prisión.\n\nEstudia el siguiente diagrama (utilizando los comentarios que siguen y las lecciones anteriores) hasta que seas capaz de explicarlo a otros:\n\n| Cronología de las 70 semanas / 2300 años | Referencias Clave |\n| --- | --- |\n| **457 a. C.** | Decreto de Artajerjes (Inicio de los 490 años y 2300 años) |\n| **408 a. C.** | Fin de las primeras 7 semanas (Reconstrucción de Jerusalén) |\n| **27 d. C.** | Bautismo de Jesús / Ungido como Mesías (Fin de las 69 semanas) |\n| **31 d. C.** | Crucifixión de Cristo (A mitad de la última semana) |\n| **34 d. C.** | Martirio de Esteban / Fin de las 70 semanas (Apertura al mundo gentil) |\n| **1844 d. C.** | Fin de los 2300 años (Comienzo de la purificación del santuario celestial) |\n\n- En el año 457 a. C., Artajerjes promulgó el decreto; 49 años después (7 semanas proféticas), la ciudad fue reconstruida (408 a. C.); Cristo fue ungido en el año 27 d. C. (la semana 69) y murió en el año 31 d. C. (a mediados de la semana 70). Esteban murió como mártir en el año 34 d. C. (la fecha con la que concluye la profecía de las 70 semanas) y, a partir de ese momento, el evangelio también llegó al mundo gentil.\n\n- Puesto que las 70 semanas (490 años) son parte de los 2300 años, el año 457 a. C. se convierte en el punto de partida de los 2300 años, que terminaron en 1844, el año en que debía comenzar la purificación del santuario celestial (Dan. 8:14).\n\n- Según Daniel 7:25-26, la fase del juicio final previa al advenimiento debía comenzar en algún momento después de 1798; ahora tenemos el año exacto: 1844.",
+          "studyReferences": [
+            {
+              "book": "Esdras",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "ESD. 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 25,
+              "display": "Dan. 9:25"
+            },
+            {
+              "book": "Esdras",
+              "chapter": 1,
+              "verseStart": 1,
+              "display": "Esd. 1:1-4",
+              "verseEnd": 4
+            },
+            {
+              "book": "Esdras",
+              "chapter": 6,
+              "verseStart": 1,
+              "display": "Esd. 6:1-12",
+              "verseEnd": 12
+            },
+            {
+              "book": "Esdras",
+              "chapter": 4,
+              "verseStart": 7,
+              "display": "Esd. 4:7-23",
+              "verseEnd": 23
+            },
+            {
+              "book": "Esdras",
+              "chapter": 7,
+              "verseStart": 12,
+              "display": "Esdras 7:12-26",
+              "verseEnd": 26
+            },
+            {
+              "book": "Esdras",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Esd. 7:25-26",
+              "verseEnd": 26
+            },
+            {
+              "book": "Nehemías",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Neh. 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 14,
+              "display": "Dan. 8:14"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Daniel 7:25-26",
+              "verseEnd": 26
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:751b66fdabac939d796dfad9bc34966cd4d2f3bb6f8ecba640d6b94fdb1aaa62",
+            "fingerprints": {
+              "body": "sha256:dc0763c07db0d0d9e1aba6d9ea4a92c4b6d9139726aaaa6b6425b72cb883cd26",
+              "title": "sha256:5308ec67eb957bd7be4a46bb2d1c8a4f3bd76b8b01cf5895fd77d802756019e9",
+              "date": "sha256:4973c64b87f7609a2154efdcebb57ee27ebc0fc4b7e241863df6d7a5f6eafa6a"
+            },
+            "printedDate": "Jueves 28 de enero",
+            "language": "es",
+            "location": "Documento · Jueves 28 de enero",
+            "file": "lección 5.html"
+          }
         },
         {
           "id": "viernes",
           "dayName": "Viernes",
           "date": "2027-01-29",
-          "title": "Viernes",
-          "contentMarkdown": ""
+          "title": "Viernes 29 de enero",
+          "contentMarkdown": "### PARA ESTUDIAR Y MEDITAR:\n\nLee el capítulo titulado «La venida del Libertador» en el libro *Profetas y reyes*, de Elena de White, pp. 502–518. También el *Comentario bíblico adventista*, t. 3, pp. 97–111; t. 4, pp. 873–881.\n\nLa siguiente información amplía los conceptos tratados en el estudio de esta semana.\n\n**El séptimo año de Artajerjes.** Antes del descubrimiento de ciertos documentos de la antigüedad, existía alguna incertidumbre acerca de la fecha del séptimo año de Artajerjes. Pero ahora contamos con textos astronómicos babilónicos y papiros encontrados en la isla de Elefantina, Egipto, que confirman que el primer año completo de Artajerjes en el trono fue 464 a. C. Su séptimo año sería entonces 457 a. C. Esta fecha es aceptada no solo por los adventistas, sino que muchos historiadores sitúan el séptimo año de Artajerjes en el 458 a. C., pues utilizan el calendario persa (de primavera a primavera) para calcular el año. Pero las pruebas bíblicas e históricas indican que los judíos utilizaban un calendario de otoño a otoño, lo que fija el séptimo año en 457 a. C. (Neh. 1:1; 2:1). Esta fecha cuenta con el sólido apoyo de evidencias confiables. De hecho, se la considera una de las fechas mejor fundamentadas de la antigüedad.\n\n### PREGUNTAS PARA DIALOGAR:\n\n> 1. Lucas 3 comienza mencionando «el año quince del gobierno de Tiberio César» (Luc. 3:1), que puede datarse con precisión en el año 27 d. C. El mismo capítulo consigna también el bautismo de Jesús por parte de Juan el Bautista: «Y el Espíritu Santo descendió sobre él en forma de paloma. Y una voz del cielo dijo: “Tú eres mi Hijo amado; en ti me complazco”» (Luc. 3:22). ¿Cómo ayudan estos hechos a afirmar que Jesús es «el Mesías», quien comenzó su ministerio en el año 27 d. C., tal y como fue predicho en Daniel 9?\n>  \n> 2. Hace años, cierto crítico escribió un artículo en el que atacaba la fecha del año 457 a. C. ¿Cuál fue la fecha a la que llegó tras su larga disquisición? ¡El año 458 a. C.! Esta diferencia de seis meses se debe, como se mencionó anteriormente, al uso de un calendario erróneo para calcular la profecía. ¿Qué nos dice esto acerca de cuán confiable es el año 457 a. C. como séptimo del reinado de Artajerjes en vista de que un crítico severo arribó a una fecha que solo difiere de esa en seis meses?\n>  \n> 3. Daniel 9:24 dice que «el Santo de los santos» sería ungido dentro de ese período de 70 semanas. ¿Qué significa esto?\n>  \n> 4. Ninguna de las fechas de los otros decretos antes mencionados (520 a. C., 537 a. C. y 444 a. C.) puede ser la que da inicio a la profecía de las 70 semanas, pues esta señala innegablemente a Jesús como el Mesías.",
+          "studyReferences": [
+            {
+              "book": "Nehemías",
+              "chapter": 1,
+              "verseStart": 1,
+              "display": "Neh. 1:1"
+            },
+            {
+              "book": "Nehemías",
+              "chapter": 2,
+              "verseStart": 1,
+              "display": "Nehemías 2:1"
+            },
+            {
+              "book": "Lucas",
+              "chapter": 3,
+              "verseStart": 0,
+              "display": "Lucas 3"
+            },
+            {
+              "book": "Lucas",
+              "chapter": 3,
+              "verseStart": 1,
+              "display": "Luc. 3:1"
+            },
+            {
+              "book": "Lucas",
+              "chapter": 3,
+              "verseStart": 22,
+              "display": "Luc. 3:22"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 0,
+              "display": "Daniel 9"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 24,
+              "display": "Daniel 9:24"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:751b66fdabac939d796dfad9bc34966cd4d2f3bb6f8ecba640d6b94fdb1aaa62",
+            "fingerprints": {
+              "body": "sha256:965e83d41dfa8d359910713a55543741c7da564bc1b23d9b0f967d908d96e951",
+              "title": "sha256:9ea607e824345d42bf3f03bbaf133453208f9d3a1f64055e9d3fc7fd81b0761f",
+              "date": "sha256:46e60ecf63d51f70316f5834a57d23f73ed4c3a1e6593a2c9f69f4293d3ed65f"
+            },
+            "printedDate": "Viernes 29 de enero",
+            "language": "es",
+            "location": "Documento · Viernes 29 de enero",
+            "file": "lección 5.html"
+          }
         }
       ],
-      "resources": []
+      "resources": [],
+      "summary": "",
+      "imageAlt": "Lección 05",
+      "imageAsset": {
+        "url": "/images/editorial/2027-q1/leccion-05-6ad9397967ca.jpg",
+        "sha256": "sha256:6ad9397967ca897ae8ff38524762e459a1d57e4e15b60260554a295a1ca812d9",
+        "sizeBytes": 659128,
+        "kind": "image",
+        "name": "lecc05.jpg",
+        "cmsManaged": true,
+        "storage": "local"
+      },
+      "image": "/images/editorial/2027-q1/leccion-05-6ad9397967ca.jpg"
     },
     {
       "id": "leccion-06",
@@ -829,5 +3334,132 @@
     "name": "intro.png",
     "cmsManaged": true,
     "storage": "local"
+  },
+  "introduction": {
+    "subtitle": "EL ANIVERSARIO DEL MESÍAS: 27–2027 D. C.",
+    "author": "Ángel Manuel Rodríguez",
+    "authorBio": "Ángel Manuel Rodríguez es doctor en Teología Sistemática y está jubilado tras una extensa trayectoria como pastor, profesor y teólogo.",
+    "contentSource": {
+      "kind": "html",
+      "reviewStatus": "reviewed",
+      "sha256": "sha256:50a4ae801e1314f3720b289258c91d755b36fb4135ea833070032fec24ce729c",
+      "fingerprints": {
+        "body": "sha256:3bb8bd876cb48a60aec2734ac069a6544590a05230a309af16b38ae544b09639",
+        "title": "sha256:4ab4bb9afa99178d0d9b74be66b3ff438d32aecb1fea72ddbd899d84edc28296",
+        "author": "sha256:e3c343f67523457884d77293a56972f9c8597c0f5667776f0d330e033deb41f2",
+        "authorBio": "sha256:56d3ca83727c7e17a9b044e2caa48cc74876fc2c48d5346e810a2e75758a29f7"
+      },
+      "language": "es",
+      "location": "Documento · Introducción del trimestre",
+      "file": "intro.html"
+    },
+    "studyReferences": [
+      {
+        "book": "Mateo",
+        "chapter": 3,
+        "verseStart": 13,
+        "display": "Mat. 3:13-17",
+        "verseEnd": 17
+      },
+      {
+        "book": "Marcos",
+        "chapter": 1,
+        "verseStart": 9,
+        "display": "Mar. 1:9-11",
+        "verseEnd": 11
+      },
+      {
+        "book": "Lucas",
+        "chapter": 3,
+        "verseStart": 21,
+        "display": "Luc. 3:21-22",
+        "verseEnd": 22
+      },
+      {
+        "book": "Romanos",
+        "chapter": 5,
+        "verseStart": 10,
+        "display": "Rom. 5:10"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 9,
+        "verseStart": 24,
+        "display": "Daniel 9:24-27",
+        "verseEnd": 27
+      },
+      {
+        "book": "Mateo",
+        "chapter": 3,
+        "verseStart": 16,
+        "display": "Mat. 3:16"
+      },
+      {
+        "book": "Lucas",
+        "chapter": 9,
+        "verseStart": 35,
+        "display": "Luc. 9:35"
+      },
+      {
+        "book": "1 Pedro",
+        "chapter": 2,
+        "verseStart": 24,
+        "display": "1 Ped. 2:24"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 2,
+        "verseStart": 0,
+        "display": "Daniel 2"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 7,
+        "verseStart": 0,
+        "display": "Daniel 7"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 7,
+        "verseStart": 13,
+        "display": "Dan. 7:13"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 7,
+        "verseStart": 22,
+        "display": "Daniel 7:22"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 8,
+        "verseStart": 0,
+        "display": "Daniel 8"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 8,
+        "verseStart": 11,
+        "display": "Dan. 8:11"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 9,
+        "verseStart": 0,
+        "display": "Daniel 9"
+      },
+      {
+        "book": "Daniel",
+        "chapter": 9,
+        "verseStart": 26,
+        "display": "Dan. 9:26"
+      },
+      {
+        "book": "Apocalipsis",
+        "chapter": 12,
+        "verseStart": 0,
+        "display": "Apocalipsis 12"
+      }
+    ]
   }
 }
