@@ -2814,7 +2814,7 @@
     {
       "id": "leccion-06",
       "number": 6,
-      "title": "Lección 06",
+      "title": "El Día Escatológico de la Expiación",
       "dateRange": "30 de enero al 5 de febrero",
       "startDate": "2027-01-30",
       "endDate": "2027-02-05",
@@ -2823,53 +2823,652 @@
           "id": "sabado",
           "dayName": "Sábado",
           "date": "2027-01-30",
-          "title": "Sábado",
-          "contentMarkdown": ""
+          "title": "Sábado 30 de enero",
+          "contentMarkdown": "**LEE PARA EL ESTUDIO DE ESTA SEMANA:** Éxodo 25:8; Daniel 7:9-10; 9:24; Romanos 8:34; Hebreos 7:25; Daniel 8:14; Levítico 16.\n\n> **PARA MEMORIZAR:** «Fue, pues, necesario que la copia de las realidades celestiales fuese purificada con esos sacrificios; pero las realidades celestiales mismas requieren mejores sacrificios que estos» (Heb. 9:23).\n\nTodas las visiones de Daniel culminan con el triunfo de Dios sobre las fuerzas del mal por medio de Cristo. Daniel 2 muestra cómo el reino de Dios se establece para siempre con la segunda venida de Jesús. Daniel 7 revela que este reino será precedido por un juicio en el que el Hijo del hombre se acerca al Padre (Dan. 7:13). Daniel 8 enfatiza la obra sacerdotal del Hijo del hombre en el santuario celestial; y en Daniel 9, el énfasis está en su muerte sacrificial. En todos sus roles, Jesús, el Hijo del hombre, permanece en el centro de nuestra salvación.\n\nLa Biblia enfatiza dos aspectos centrales del ministerio de Cristo en nuestro favor: su sacrificio sustitutivo por nuestros pecados como el Mesías, y su ministerio como nuestro Sumo Sacerdote en el santuario celestial. En ambos casos, los escritores bíblicos utilizaron el simbolismo del santuario terrenal para explorar la naturaleza de su obra sacrificial y sacerdotal, porque todo el plan de salvación estaba representado tipológicamente en los servicios del santuario terrenal.\n\n> **El tema del ministerio celestial de Cristo merece la atención de todos los cristianos porque se refiere a lo que él ha hecho y está haciendo como nuestro sacrificio expiatorio, o sustitutivo, y nuestro Sumo Sacerdote.**",
+          "studyReferences": [
+            {
+              "book": "Éxodo",
+              "chapter": 25,
+              "verseStart": 8,
+              "display": "Éxodo 25:8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 9,
+              "display": "Daniel 7:9-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 24,
+              "display": "Daniel 9:24"
+            },
+            {
+              "book": "Romanos",
+              "chapter": 8,
+              "verseStart": 34,
+              "display": "Romanos 8:34"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Hebreos 7:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 14,
+              "display": "Daniel 8:14"
+            },
+            {
+              "book": "Levítico",
+              "chapter": 16,
+              "verseStart": 0,
+              "display": "Levítico 16"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 9,
+              "verseStart": 23,
+              "display": "Heb. 9:23"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 2,
+              "verseStart": 0,
+              "display": "Daniel 2"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 13,
+              "display": "Dan. 7:13"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 0,
+              "display": "Daniel 9"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:49da30f541df5add9817a6162cca24d58f5e6eb9090832de6015c8e681fcca1a",
+            "fingerprints": {
+              "body": "sha256:4bb2beb20780edc49e6f18b972de1c91e238aed643068619b999713cdcf9c9e2",
+              "title": "sha256:4c778789707973a474b0be3fae1e707e4d4512189e3d92c9209d515469d49712",
+              "date": "sha256:0d066c5cbf89e2aaa14b6847bd68aeffcdcd63149c32e685569533b6f93f9cbd"
+            },
+            "printedDate": "Sábado 30 de enero",
+            "language": "es",
+            "location": "Documento · Sábado 30 de enero",
+            "file": "leccion 6.html"
+          }
         },
         {
           "id": "domingo",
           "dayName": "Domingo",
           "date": "2027-01-31",
-          "title": "Domingo",
-          "contentMarkdown": ""
+          "title": "Domingo 31 de enero",
+          "contentMarkdown": "### EL SANTUARIO TERRENAL Y EL CELESTIAL\n\n«Estos sacerdotes sirven en un santuario que es copia y sombra del que está en el cielo. Por eso Dios dijo a Moisés cuando iba a construir el santuario: “Haz todo conforme al modelo que te fue mostrado en el monte”» (Heb. 8:5).\n\n¿Qué modelo mostró Dios a Moisés cuando le ordenó que construyera un santuario terrenal? Ver Éxodo 25:8-9; Salmos 11:4; Hebreos 8:2; Apocalipsis 15:5.\n\nEn cierta medida, el santuario terrenal tenía para los israelitas la misma función que el santuario celestial tiene para el resto del universo. **En primer lugar,** ambos santuarios son la morada de Dios en medio de su pueblo. Dios dijo a Moisés: «Y me harán un santuario, para que yo habite entre ellos» (Éxo. 25:8). Por su parte, el santuario celestial es el lugar del universo donde Dios ha establecido su presencia en medio de la creación, donde se encuentra su trono (Sal. 11:4; Dan. 7:9-10; Apoc. 4:2-7).\n\nAdemás, ambos santuarios son lugares de encuentro entre Dios y sus siervos. En el terrenal, él se reunía con los israelitas y ellos lo adoraban (Éxo. 29:42-45; Sal. 43:3-4). En el celestial, Dios se reúne con los seres celestiales que acuden a servirlo y alabarlo (Job 1:6; Sal. 103:19-22). Dios se localizó allí a fin de resultar accesible para los seres celestiales y proyectar su presencia desde ese punto a todo el universo.\n\nEn tercer lugar, Dios gobierna como Rey desde ambos santuarios: «¡El Señor reina! [...] ¡Está entronizado entre querubines!» (Sal. 99:1). «El Señor estableció en el cielo su trono, su reino domina sobre todos» (Sal. 103:19).\n\nHebreos indica que, después de su ascensión, Jesús «abrió» un camino para que tuviéramos acceso a Dios (Heb. 10:20). Este pasaje enseña que Cristo inició su obra sacerdotal en el santuario celestial tras su ascensión. Daniel 9:24 sitúa esta inauguración o unción (Éxo. 40:9-11) dentro del marco temporal de las 70 semanas.\n\n¿Por qué debería reconfortarte el hecho de que Jesús está ministrando en tu favor en el cielo? ¿En qué consiste ese ministerio y qué significa para ti personalmente?",
+          "studyReferences": [
+            {
+              "book": "Hebreos",
+              "chapter": 8,
+              "verseStart": 5,
+              "display": "Heb. 8:5"
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 25,
+              "verseStart": 8,
+              "display": "Éxodo 25:8-9",
+              "verseEnd": 9
+            },
+            {
+              "book": "Salmos",
+              "chapter": 11,
+              "verseStart": 4,
+              "display": "Sal. 11:4"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 8,
+              "verseStart": 2,
+              "display": "Hebreos 8:2"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 15,
+              "verseStart": 5,
+              "display": "Apocalipsis 15:5"
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 25,
+              "verseStart": 8,
+              "display": "Éxo. 25:8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 9,
+              "display": "Dan. 7:9-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 4,
+              "verseStart": 2,
+              "display": "Apoc. 4:2-7",
+              "verseEnd": 7
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 29,
+              "verseStart": 42,
+              "display": "Éxo. 29:42-45",
+              "verseEnd": 45
+            },
+            {
+              "book": "Salmos",
+              "chapter": 43,
+              "verseStart": 3,
+              "display": "Sal. 43:3-4",
+              "verseEnd": 4
+            },
+            {
+              "book": "Job",
+              "chapter": 1,
+              "verseStart": 6,
+              "display": "Job 1:6"
+            },
+            {
+              "book": "Salmos",
+              "chapter": 103,
+              "verseStart": 19,
+              "display": "Sal. 103:19-22",
+              "verseEnd": 22
+            },
+            {
+              "book": "Salmos",
+              "chapter": 99,
+              "verseStart": 1,
+              "display": "Sal. 99:1"
+            },
+            {
+              "book": "Salmos",
+              "chapter": 103,
+              "verseStart": 19,
+              "display": "Sal. 103:19"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 10,
+              "verseStart": 20,
+              "display": "Heb. 10:20"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 24,
+              "display": "Daniel 9:24"
+            },
+            {
+              "book": "Éxodo",
+              "chapter": 40,
+              "verseStart": 9,
+              "display": "Éxo. 40:9-11",
+              "verseEnd": 11
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:49da30f541df5add9817a6162cca24d58f5e6eb9090832de6015c8e681fcca1a",
+            "fingerprints": {
+              "body": "sha256:a53c57c227740d6aa44466d4d4e1ed8374384e6b02cf60e6d41e1e6ba47d03bd",
+              "title": "sha256:40149bd1e370450567e82a3257f45968a52d46ab7e8b452c4937ac3b5d2b9b2f",
+              "date": "sha256:ba22c37e59ec1a32808903ce996fb39fa7b30c544b1f07a63db16ae9ef0ed139"
+            },
+            "printedDate": "Domingo 31 de enero",
+            "language": "es",
+            "location": "Documento · Domingo 31 de enero",
+            "file": "leccion 6.html"
+          }
         },
         {
           "id": "lunes",
           "dayName": "Lunes",
           "date": "2027-02-01",
-          "title": "Lunes",
-          "contentMarkdown": ""
+          "title": "Lunes 1.° de febrero",
+          "contentMarkdown": "### LOS SERVICIOS DIARIOS (DAN. 8:11-12; ROM. 8:34; HEB. 5:1; 7:25)\n\n> **¿Cuál era la tarea más importante del sumo sacerdote en el santuario terrenal? Ver Hebreos 5:1.** \n> Hebreo 5:1\n>  1 Pues todo sumo sacerdote que es tomado de entre los hombres es constituido para servicio a favor de los hombres delante de Dios, para que ofrezca ofrendas y sacrificios por los pecados.\n>  1 Pues todo sumo sacerdote que es tomado de entre los hombres es constituido para servicio a favor de los hombres delante de Dios, para que ofrezca ofrendas y sacrificios por los pecados.\n\nLos sacerdotes representaban al pueblo ante Dios y a Dios ante el pueblo. Los servicios diarios consistían principalmente en ofrecer sacrificios en representación de los israelitas. «El pecador arrepentido traía su ofrenda a la puerta del tabernáculo y, colocando la mano sobre la cabeza de la víctima, confesaba sus pecados; así, en un sentido figurado, los trasladaba de su propia persona a la víctima inocente. […] El sacerdote llevaba la sangre al lugar santo y la rociaba ante el velo, detrás del cual estaba el arca que contenía la ley que el pecador había violado. Con esta ceremonia, y en un sentido simbólico, el pecado era trasladado al Santuario por medio de la sangre» (Elena de White, *Patriarcas y profetas*, pp. 367-368).\n\nEn virtud del proceso de expiación, Dios perdonaba a los pecadores arrepentidos colocando sobre sí mismo la responsabilidad por los pecados de ellos.\n\n¿Quién es nuestro Sumo Sacerdote y qué ofrece? Lee Hebreos 7:27 y 8:1-2.\n\nCristo es el Cordero de Dios que quita el pecado del mundo (Juan 1:29). Él vino a dar su vida para rescatar a muchos (Mar. 10:45). El que no tenía pecado se hizo pecado por nosotros (2 Cor. 5:21) y «nos redimió de la maldición de la ley al hacerse maldición por nosotros» (Gál. 3:13).\n\n¿Qué está haciendo Cristo en el santuario desde su ascensión? Lee Hebreos 7:25 y Romanos 8:34.\n\nMediante el sacrificio expiatorio de Jesús, Dios asumió la responsabilidad de nuestros pecados. En el santuario celestial, Cristo aplica los beneficios de su sacrificio en favor de quienes acuden a él por medio de la fe en busca de perdón. En el santuario celestial, Cristo realiza lo que el servicio del santuario terrenal representaba simbólicamente: como nuestro Sumo Sacerdote, él intercede continuamente por nosotros para obtener el perdón (Efe. 4:32), nos limpia de pecado (1 Juan 1:9) y nos concede acceso a Dios (Efe. 2:18).\n\nBenjamín ama al Señor y quiere hacer lo correcto, pero vuelve a caer en un pecado que aborrece. ¿Qué está haciendo Cristo en el cielo que podría dar a Benjamín la esperanza de que Dios no lo rechaza a pesar de sus fracasos?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 11,
+              "display": "DAN. 8:11-12",
+              "verseEnd": 12
+            },
+            {
+              "book": "Romanos",
+              "chapter": 8,
+              "verseStart": 34,
+              "display": "Romanos 8:34"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 5,
+              "verseStart": 1,
+              "display": "Hebreos 5:1"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Hebreos 7:25"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 7,
+              "verseStart": 27,
+              "display": "Hebreos 7:27"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 8,
+              "verseStart": 1,
+              "display": "Hebreos 8:1-2",
+              "verseEnd": 2
+            },
+            {
+              "book": "Juan",
+              "chapter": 1,
+              "verseStart": 29,
+              "display": "Juan 1:29"
+            },
+            {
+              "book": "Marcos",
+              "chapter": 10,
+              "verseStart": 45,
+              "display": "Mar. 10:45"
+            },
+            {
+              "book": "2 Corintios",
+              "chapter": 5,
+              "verseStart": 21,
+              "display": "2 Cor. 5:21"
+            },
+            {
+              "book": "Efesios",
+              "chapter": 4,
+              "verseStart": 32,
+              "display": "Efe. 4:32"
+            },
+            {
+              "book": "1 Juan",
+              "chapter": 1,
+              "verseStart": 9,
+              "display": "1 Juan 1:9"
+            },
+            {
+              "book": "Efesios",
+              "chapter": 2,
+              "verseStart": 18,
+              "display": "Efe. 2:18"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:49da30f541df5add9817a6162cca24d58f5e6eb9090832de6015c8e681fcca1a",
+            "fingerprints": {
+              "body": "sha256:1b51d2e35840efe69ce4d0be207728c570a3291040d1e513614afe0c62d83d0b",
+              "title": "sha256:0f6f74a60a4e79a81a64c47e4f1f013291298fc173385147ab8c6415d3952d1c",
+              "date": "sha256:5793e6dd10d179100146e3258ade543f379090765dc3cd5e908b2fff591e338b"
+            },
+            "printedDate": "Lunes 1.° de febrero",
+            "language": "es",
+            "location": "Documento · Lunes 1.° de febrero",
+            "file": "leccion 6.html"
+          }
         },
         {
           "id": "martes",
           "dayName": "Martes",
           "date": "2027-02-02",
-          "title": "Martes",
-          "contentMarkdown": ""
+          "title": "Martes 2 de febrero",
+          "contentMarkdown": "### EL DÍA DE EXPIACIÓN: PARTE 1\n\n«Porque en este día se hará expiación por ustedes, para purificarlos. Y quedarán limpios de todos sus pecados ante el Señor» (Lev. 16:30; ver también Heb. 9:23).\n\nDurante los servicios diarios, el pecado se transfería simbólicamente al santuario a través del sistema de sacrificios. En el día de expiación, el santuario mismo era purificado del pecado y la impureza acumulados durante el año. Según Levítico, en esa ocasión no solo se purificaba el santuario, sino también el pueblo.\n\nUn santuario purificado y un pueblo purificado. No es de extrañar, pues, que la nación hebrea estuviera en paz con el cielo al final de ese día. (Ver Elena de White, *El Deseado de todas las gentes*, pp. 411-413).\n\nSegún las Escrituras, la purificación del santuario terrenal representaba una realidad superior, una purificación mayor. ¿Cuál es esa realidad? (Ver Heb. 9:23).\n\nLa afirmación bíblica de que las realidades celestiales necesitan ser purificadas (Heb. 9:23) resulta sorprendente para muchos cristianos. ¿Cómo es posible que algo celestial necesite ser purificado? ¿Qué podría haberlo contaminado?\n\nEl tema resulta comprensible cuando se reconoce que todo el santuario terrenal y sus servicios eran sombras o figuras del servicio celestial (Heb. 8:1-5). Así como lo terrenal fue contaminado por el pecado, también lo fue lo celestial. Por esta razón, la Biblia se refiere en Hebreos 9:23 a la necesidad de purificar incluso el santuario celestial. ¿De qué necesita ser purificado? De los pecados registrados en él, así como el santuario terrenal debía ser purificado anualmente de los pecados simbólicamente transferidos a él durante el año.\n\nHebreos 9:23 se refiere, en realidad, al día de la expiación. El versículo no afirma, sin embargo, que esta purificación tuvo lugar inmediatamente después de la ascensión de Cristo; lo que señala, en cambio, es que, en algún momento de la historia de la salvación, las realidades celestiales mismas necesitaban ser purificadas.\n\nSegún el Apocalipsis, Cristo realizó una obra de mediación en el lugar santo del santuario celestial (Apoc. 8:3-4). Sin embargo, Apocalipsis enseña que él también está realizando una obra particular en el lugar santísimo. El comienzo de esta obra se presenta en Apocalipsis 11:19, donde el lugar santísimo es visible, y concluye en Apocalipsis 15:8, donde ya no hay acceso a él.\n\n¿Qué significa decir que ahora estamos viviendo en el gran día de la expiación? ¿Debemos sentir temor o regocijarnos? He aquí una clave para responder esas preguntas: ¿Qué es la expiación y cómo se lleva a cabo?",
+          "studyReferences": [
+            {
+              "book": "Levítico",
+              "chapter": 16,
+              "verseStart": 30,
+              "display": "Lev. 16:30"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 9,
+              "verseStart": 23,
+              "display": "Hebreos 9:23"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 8,
+              "verseStart": 1,
+              "display": "Heb. 8:1-5",
+              "verseEnd": 5
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 8,
+              "verseStart": 3,
+              "display": "Apoc. 8:3-4",
+              "verseEnd": 4
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 11,
+              "verseStart": 19,
+              "display": "Apocalipsis 11:19"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 15,
+              "verseStart": 8,
+              "display": "Apocalipsis 15:8"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:49da30f541df5add9817a6162cca24d58f5e6eb9090832de6015c8e681fcca1a",
+            "fingerprints": {
+              "body": "sha256:54ef35639004d06661e28c7d6effff8e92021b670b7508bf8945b9b5e0c04213",
+              "title": "sha256:2c4a92e2f0abbbecd16b5f28983399f4cbb811f22fbfb4289c58b6976d364508",
+              "date": "sha256:74802626486df1c18a1701feeec06778939c0b9955b6beb99384824a87cfbc54"
+            },
+            "printedDate": "Martes 2 de febrero",
+            "language": "es",
+            "location": "Documento · Martes 2 de febrero",
+            "file": "leccion 6.html"
+          }
         },
         {
           "id": "miercoles",
           "dayName": "Miércoles",
           "date": "2027-02-03",
-          "title": "Miércoles",
-          "contentMarkdown": ""
+          "title": "Miércoles 3 de febrero",
+          "contentMarkdown": "### EL DÍA DE EXPIACIÓN: PARTE 2\n\n«Y él respondió: Hasta dos mil trescientos días de tardes y mañanas. Entonces el santuario será purificado» (Dan. 8:14).\n\n«Fue, pues, necesario que la copia de las realidades celestiales fuese purificada con esos sacrificios; pero las realidades celestiales mismas requieren mejores sacrificios que estos» (Heb. 9:23).\n\n¿Qué relación existe entre estos dos versículos?\n\nSegún Daniel, al final de los 2300 años (1844), debía comenzar la purificación del santuario celestial. El término hebreo *nitsdaq* («purificado»), que suele ser traducido como «ser restaurado», «ser purificado» o «ser reivindicado», proviene de una raíz que se refiere a la restauración de los derechos de una persona que ha sido acusada falsamente. En este contexto particular, Salmos 7:8 y Salmos 9:4 utilizan esa misma palabra, traducida en estos textos como «justicia» e «integridad» o «derecho».\n\nEl término también es sinónimo de salvación (Isa. 1:27). En el contexto del santuario, el verbo transmite la idea de purificación y equivale a «pureza» (por ejemplo, ver Job 4:17). La restauración o vindicación de los pecadores ocurre en virtud de la purificación (Isa. 53:11). El verbo, entonces, combina ideas legales, salvíficas y de purificación, lo que sin duda, explica por qué se utilizó en Daniel 8:14. El Señor quería transmitir la amplitud y el gran alcance de lo que estaba describiendo en el capítulo.\n\n| Daniel 7 | Daniel 8 |\n| --- | --- |\n| Babilonia | Medopersia |\n| Medopersia | Grecia |\n| Grecia | Roma (pagana/papal) |\n| Roma (pagana/papal) | Purificación del santuario |\n| Juicio en el cielo | Reino de Dios |\n| Reino de Dios | — |\n\nEstudia las equivalencias existentes entre Daniel 7 y Daniel 8 en la tabla anterior. Observa el paralelismo entre la escena del juicio en Daniel 7 y la purificación del santuario en Daniel 8. Se trata del mismo acontecimiento. Lee atentamente lo que ocurre en el juicio (en particular Dan. 7:22). Según estos textos, ¿por qué el juicio, la purificación del santuario, es una buena noticia para el pueblo de Dios?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 14,
+              "display": "Daniel 8:14"
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 9,
+              "verseStart": 23,
+              "display": "Heb. 9:23"
+            },
+            {
+              "book": "Salmos",
+              "chapter": 7,
+              "verseStart": 8,
+              "display": "Salmos 7:8"
+            },
+            {
+              "book": "Salmos",
+              "chapter": 9,
+              "verseStart": 4,
+              "display": "Salmos 9:4"
+            },
+            {
+              "book": "Isaías",
+              "chapter": 1,
+              "verseStart": 27,
+              "display": "Isa. 1:27"
+            },
+            {
+              "book": "Job",
+              "chapter": 4,
+              "verseStart": 17,
+              "display": "Job 4:17"
+            },
+            {
+              "book": "Isaías",
+              "chapter": 53,
+              "verseStart": 11,
+              "display": "Isa. 53:11"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Daniel 7"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 0,
+              "display": "Daniel 8"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 22,
+              "display": "Dan. 7:22"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:49da30f541df5add9817a6162cca24d58f5e6eb9090832de6015c8e681fcca1a",
+            "fingerprints": {
+              "body": "sha256:e7df0d0d0de7d545adedf3090070dfb73e369255cee1856e09fe0747f47bc4f2",
+              "title": "sha256:0ba6e12d673f985f5d52c2b906f3df287ee6cd12ed8260ee8e67439977b0c917",
+              "date": "sha256:e44e648621f9ff0cb567aa1de9ee78936e82363d2ce0e862ad2785050ed533d4"
+            },
+            "printedDate": "Miércoles 3 de febrero",
+            "language": "es",
+            "location": "Documento · Miércoles 3 de febrero",
+            "file": "leccion 6.html"
+          }
         },
         {
           "id": "jueves",
           "dayName": "Jueves",
           "date": "2027-02-04",
-          "title": "Jueves",
-          "contentMarkdown": ""
+          "title": "Jueves 4 de febrero",
+          "contentMarkdown": "### SIGNIFICADO DEL DÍA ESCATOLÓGICO DE LA EXPIACIÓN\n\n¿Cuál era el propósito del macho cabrío para el Señor y del macho cabrío para Azazel en el servicio del día de la expiación? Lee Levítico 16:7-10, 15-22.\n\nAzazel era un ser personal, como lo indica el paralelismo entre «para el Señor» y «para Azazel» (Lev. 16:8). El nombre probablemente significa «un dios fuerte» y se refiere aquí a un ser demoníaco. El pecado era eliminado del santuario mediante la sangre del macho cabrío que pertenecía al Señor. Una vez terminada la expiación, el macho cabrío vivo llevaba el pecado a Azazel, al desierto, donde este residía simbólicamente. A través de este rito de eliminación, el pecado y la impureza eran devueltos a su originador e instigador, Azazel, haciéndolo responsable de ellos. Aunque el Señor había asumido la responsabilidad de los pecados de su pueblo en virtud del sistema de sacrificios, él no era el originador del pecado, que en última instancia debía ser eliminado de su presencia.\n\n¿Qué relación existe entre el envío del macho cabrío a Azazel y la experiencia de Satanás durante el milenio? Además, ¿cuál es la relación entre la purificación total ocurrida en el día de la expiación y la nueva tierra? Lee Apocalipsis 20:1-3, 9-10, 12-15; 21:1-5.\n\nEl día de la expiación enfatiza varios aspectos de la obra salvífica de Dios por medio de Cristo:\n\n1. **Señala el último aspecto de la obra de Cristo en el santuario celestial.** Las profecías apocalípticas nos informan sobre el momento preciso en que comenzará la obra de juicio y purificación para animarnos y a fin de que nos preparemos para el conflicto final.\n\n2. **Revela la eliminación definitiva del pecado.** La obra de Cristo en el santuario celestial anuncia que pronto regresará (Heb. 9:28), que el verdadero Azazel será identificado (dejado en un planeta desolado durante mil años [Apoc. 20:1-3]), que el pecado será erradicado y que nuestro mundo será recreado (Apoc. 21:1-5).\n\n3. **La conexión entre el juicio y la purificación** durante el día de la expiación da testimonio de que Dios es el árbitro moral del universo. Todos son responsables ante él. Quienes permanecen fieles a Cristo serán reivindicados en el juicio, y el registro de sus pecados será borrado para siempre del universo. Mediante el juicio, un evento público, Dios hará manifiesta su justicia al limpiar el cosmos del pecado y de los pecadores impenitentes.",
+          "studyReferences": [
+            {
+              "book": "Levítico",
+              "chapter": 16,
+              "verseStart": 7,
+              "display": "Levítico 16:7-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Levítico",
+              "chapter": 16,
+              "verseStart": 15,
+              "display": "Levítico 16:15-22",
+              "verseEnd": 22
+            },
+            {
+              "book": "Levítico",
+              "chapter": 16,
+              "verseStart": 8,
+              "display": "Lev. 16:8"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 1,
+              "display": "Apoc. 20:1-3",
+              "verseEnd": 3
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 9,
+              "display": "Apocalipsis 20:9-10",
+              "verseEnd": 10
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 20,
+              "verseStart": 12,
+              "display": "Apocalipsis 20:12-15",
+              "verseEnd": 15
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 21,
+              "verseStart": 1,
+              "display": "Apoc. 21:1-5",
+              "verseEnd": 5
+            },
+            {
+              "book": "Hebreos",
+              "chapter": 9,
+              "verseStart": 28,
+              "display": "Heb. 9:28"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:49da30f541df5add9817a6162cca24d58f5e6eb9090832de6015c8e681fcca1a",
+            "fingerprints": {
+              "body": "sha256:19786413863fc27ab2c163dfe647d29c39299770f61b6248c06ac607580b97a4",
+              "title": "sha256:371521c7f8150b71e8d585b666320d838046f52a104276e7c86ba5fee1cf68d0",
+              "date": "sha256:acc44c6e3e1c742e8753dec60282606d662eb0f646ad0d33f3f78e37dd811c25"
+            },
+            "printedDate": "Jueves 4 de febrero",
+            "language": "es",
+            "location": "Documento · Jueves 4 de febrero",
+            "file": "leccion 6.html"
+          }
         },
         {
           "id": "viernes",
           "dayName": "Viernes",
           "date": "2027-02-05",
-          "title": "Viernes",
-          "contentMarkdown": ""
+          "title": "Viernes 5 de febrero",
+          "contentMarkdown": "### PARA ESTUDIAR Y MEDITAR:\n\nLee el capítulo titulado «El templo de Dios» en el libro *El conflicto de los siglos*, de Elena de White, pp. 461–475, y la sección titulada «El ministerio de Cristo en el santuario celestial», en la obra titulada *Creencias de los adventistas del séptimo día* (Florida: ACES, 2007), capítulo 24, pp. 348–371.\n\n1. **Naturaleza del santuario celestial.** Ningún edificio en la tierra podría reflejar la gloria y la inmensidad del santuario celestial de Dios (ver Elena de White, *El conflicto de los siglos*, pp. 466-467). Dado que el santuario terrenal fue construido según el modelo del celestial, debe existir una correspondencia entre las funciones de ambos, al menos en lo que respecta a la estructura básica, que constaba de dos ámbitos en el caso del santuario terrenal, lo que sugiere que el celestial tiene al menos dos secciones. Decir menos o más que eso sería especular. El santuario celestial parece ser el lugar donde el Infinito toca lo finito para hacerse accesible a sus criaturas.\n\n2. **La purificación del santuario y el cuerno pequeño.** El ataque del cuerno pequeño contra el santuario resultó en profanación (Dan. 11:31). En el Antiguo Testamento, la profanación rebelde del santuario se reparaba suprimiendo al pecador, no mediante la sangre expiatoria. Por ejemplo, los babilonios destruyeron y profanaron el templo (Eze. 7:22; 25:3). ¿Cómo fue reparada esa profanación? El Señor los destruyó (Jer. 51:11) y el templo fue reconstruido. Los israelitas que profanaron el templo fueron condenados a muerte (Eze. 23:39, 46-49). La expiación tuvo lugar, por así decirlo, mediante la muerte del culpable (por ejemplo, ver Núm. 35:33). El cuerno pequeño es tratado como un poder profanador que finalmente es destruido (Dan. 8:25).\n\n### PREGUNTAS PARA DIALOGAR:\n\nLee la siguiente declaración y analiza las preguntas que aparecen al final:\n\n«El asunto del Santuario fue la llave que reveló el misterio del chasco de 1844. Exhibió todo un sistema de verdades, relacionado y armonioso, que mostraba que la mano de Dios había dirigido el gran movimiento adventista» (Elena de White, *El conflicto de los siglos*, p. 476).\n\n1. ¿Cómo arrojó luz el mensaje del santuario sobre Daniel 8:14?\n\n2. ¿Cómo condujo el tema del santuario a otras verdades, tales como las del sábado, la ley y la justificación?\n\n3. El mensaje del santuario es realmente una representación pictórica del plan de salvación. Explica cómo es enseñado el evangelio en el servicio del santuario.\n\n4. En el tipo o prefiguración terrenal del día de la expiación, los hijos de Israel debían ser purificados de todos sus pecados ante el Señor (Lev. 16:30). ¿Qué significa eso y cómo se aplica ese concepto a quienes viven en el día escatológico de la expiación?",
+          "studyReferences": [
+            {
+              "book": "Daniel",
+              "chapter": 11,
+              "verseStart": 31,
+              "display": "Dan. 11:31"
+            },
+            {
+              "book": "Ezequiel",
+              "chapter": 7,
+              "verseStart": 22,
+              "display": "Eze. 7:22"
+            },
+            {
+              "book": "Ezequiel",
+              "chapter": 25,
+              "verseStart": 3,
+              "display": "Ezequiel 25:3"
+            },
+            {
+              "book": "Jeremías",
+              "chapter": 51,
+              "verseStart": 11,
+              "display": "Jer. 51:11"
+            },
+            {
+              "book": "Ezequiel",
+              "chapter": 23,
+              "verseStart": 39,
+              "display": "Eze. 23:39"
+            },
+            {
+              "book": "Ezequiel",
+              "chapter": 23,
+              "verseStart": 46,
+              "display": "Ezequiel 23:46-49",
+              "verseEnd": 49
+            },
+            {
+              "book": "Números",
+              "chapter": 35,
+              "verseStart": 33,
+              "display": "Núm. 35:33"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 25,
+              "display": "Dan. 8:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 8,
+              "verseStart": 14,
+              "display": "Daniel 8:14"
+            },
+            {
+              "book": "Levítico",
+              "chapter": 16,
+              "verseStart": 30,
+              "display": "Lev. 16:30"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:49da30f541df5add9817a6162cca24d58f5e6eb9090832de6015c8e681fcca1a",
+            "fingerprints": {
+              "body": "sha256:b4179683fd3021f983b01688f97c41b422f2f0ab94320a3615bb7e3b604101c1",
+              "title": "sha256:2a611629ca60ab2cf149ab34710062f93cc5fb517ef337b06b6f6900e2223514",
+              "date": "sha256:74f270d9e9eb004487e3e92a980bff9425310713077e3bc7cd5369521634eda4"
+            },
+            "printedDate": "Viernes 5 de febrero",
+            "language": "es",
+            "location": "Documento · Viernes 5 de febrero",
+            "file": "leccion 6.html"
+          }
         }
       ],
-      "resources": []
+      "resources": [],
+      "summary": "",
+      "imageAlt": "Lección 06",
+      "imageAsset": {
+        "url": "/images/editorial/2027-q1/leccion-06-de1de0422ff7.jpg",
+        "sha256": "sha256:de1de0422ff7f21a33f4df1e79b17a250420780c6338d9a05aa8372d33a44ea6",
+        "sizeBytes": 616570,
+        "kind": "image",
+        "name": "lecc06.jpg",
+        "cmsManaged": true,
+        "storage": "local"
+      },
+      "image": "/images/editorial/2027-q1/leccion-06-de1de0422ff7.jpg"
     },
     {
       "id": "leccion-07",
