@@ -3473,7 +3473,7 @@
     {
       "id": "leccion-07",
       "number": 7,
-      "title": "Lección 07",
+      "title": "El Sermón Apocalíptico de Jesús (Mat. 24)",
       "dateRange": "6 de febrero al 12 de febrero",
       "startDate": "2027-02-06",
       "endDate": "2027-02-12",
@@ -3482,53 +3482,489 @@
           "id": "sabado",
           "dayName": "Sábado",
           "date": "2027-02-06",
-          "title": "Sábado",
-          "contentMarkdown": ""
+          "title": "Sábado 6 de febrero",
+          "contentMarkdown": "**LEE PARA EL ESTUDIO DE ESTA SEMANA:** Mateo 24.\n\n**PARA MEMORIZAR:** «Y entonces aparecerá en el cielo la señal del Hijo del hombre, y todas las naciones de la tierra se lamentarán; y verán al Hijo del hombre que viene sobre las nubes del cielo, con gran poder y gran majestad» (Mat. 24:30).\n\nEn su discurso registrado en Mateo 24, Jesús describió los acontecimientos que precederán a su segunda venida. Este es un tema que ha interesado a sus seguidores desde la época de los discípulos, quienes fueron los primeros en formular la pregunta que dio inicio a este discurso.\n\nJesús comienza su descripción apocalíptica del futuro con los acontecimientos que habrían de suceder durante la vida de los discípulos. A partir de allí, el Maestro se adentra en el futuro y termina con su regreso en gloria. Es interesante que comience con la Roma pagana, el cuarto reino de Daniel 7. Quizá lo haya hecho porque ese era el reino que gobernaba el mundo cuando pronunció su discurso. Luego viene un período de tribulación y terror (Mat. 24:21) durante la Edad Media (los 1260 años descritos proféticamente en Dan. 7), seguido de las señales que indicarían que la tribulación había terminado (Mat. 24:29). Finalmente, su discurso concluye con los engaños de los últimos días (Mat. 24:24-27) y el glorioso regreso de nuestro Señor (Mat. 24:30-31).\n\nJesús comienza su discurso con la situación política de su propia época, y recorre la historia hasta culminar en su segunda venida, lo cual concuerda con el enfoque historicista (ver la lección 1).",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 0,
+              "display": "Mateo 24"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 30,
+              "display": "Mat. 24:30"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 0,
+              "display": "Dan. 7"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 21,
+              "display": "Mat. 24:21"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 29,
+              "display": "Mat. 24:29"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 24,
+              "display": "Mat. 24:24-27",
+              "verseEnd": 27
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 30,
+              "display": "Mat. 24:30-31",
+              "verseEnd": 31
+            }
+          ],
+          "keyVerse": {
+            "reference": {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 30,
+              "display": "Mat. 24:30"
+            },
+            "text": "Y entonces aparecerá en el cielo la señal del Hijo del hombre, y todas las naciones de la tierra se lamentarán; y verán al Hijo del hombre que viene sobre las nubes del cielo, con gran poder y gran majestad"
+          },
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:a053f156cd13edc0446d3b8daa8cc12018ae3e5412197044ee8464143149bd45",
+            "fingerprints": {
+              "body": "sha256:ad1d56206263af8aba0b54fe4de5b6a0beebe4d1a3c5767af091f67e0d8e6619",
+              "title": "sha256:935d99878d31ff9345c14ac6ee378241d019f65639555f04793f37bf131bc55a",
+              "verse": "sha256:afecf8f81903a877f132863fc163cc137aa74f100c7c497e38e08858a926d884",
+              "date": "sha256:6389dcf4d02a50c680b8a354450815a6fb319fcdae56f151008835cc6c7ed55f"
+            },
+            "printedDate": "Sábado 6 de febrero",
+            "language": "es",
+            "location": "Documento · Sábado 6 de febrero",
+            "file": "leccion 7.html"
+          },
+          "subtitle": "",
+          "imageAlt": "Imagen de lectura: Sábado 6 de febrero"
         },
         {
           "id": "domingo",
           "dayName": "Domingo",
           "date": "2027-02-07",
-          "title": "Domingo",
-          "contentMarkdown": ""
+          "title": "Domingo 7 de febrero",
+          "contentMarkdown": "### JESÚS Y EL FUTURO DE SU PUEBLO (MAT. 24:1–3)\n\nRecrea el contexto del discurso de Jesús acerca del fin de los tiempos a la luz de Mateo 24:1-3. Analiza cuestiones como el templo, el momento del ministerio de Cristo en el que pronunció sus palabras, a quién se dirigía y dónde se encontraba. ¿Cómo armonizan estos factores con lo que Jesús dice acerca de las señales que precederían a su regreso?\n\nAunque el tema inmediato de este discurso es la caída de Jerusalén, ese tópico está vinculado a otro mucho más amplio: las señales de la venida de Cristo y el fin de los tiempos. La caída de Jerusalén funciona allí como un símbolo del mundo anterior a la segunda venida. Nota también que las preguntas de los discípulos en Mateo 24:3 demuestran que tenían cierto conocimiento acerca del regreso de Cristo.\n\nBasándonos en las preguntas que los discípulos hicieron, ¿cuáles eran sus principales preocupaciones? Ver Mateo 24:3.\n\nLos discípulos hicieron tres preguntas que Jesús parece utilizar para desarrollar su mensaje apocalíptico.\n\nLa primera («¿Cuándo serán estas cosas [la destrucción del templo]?» [Mat. 24:3]) es respondida por Jesús en Mateo 24:15-20. La segunda («¿Qué señal habrá de tu venida?») es tratada en Mateo 24:21-31. Y la tercera («¿Y [qué señal habrá]... del fin del mundo?») es abordada en Mateo 24:4-14. En otras palabras, Jesús comenzó su discurso respondiendo primero la última pregunta (el fin del mundo); luego pasó a la primera pregunta (la caída de Jerusalén); y, por último, abordó la pregunta central, la más importante, acerca del regreso de Cristo en gloria. Al parecer, el interés principal de Jesús no se centró en la caída de la ciudad, sino en el fin de los tiempos y su segunda venida. El resto del sermón trata sobre la preparación adecuada para ese acontecimiento.\n\nElena de White escribió lo siguiente: «Si [Jesús] hubiese revelado a sus discípulos los acontecimientos futuros tal como él los contemplaba, no habrían podido soportar la visión. Por misericordia hacia ellos fusionó la descripción de las dos grandes crisis, dejando a los discípulos estudiar por sí mismos el significado» (*El Deseado de todas las gentes*, p. 582). ¿Qué podemos aprender de ese principio a fin de relacionarnos adecuadamente con los demás?\n\nNUEVO TIEMPO CHILE 48",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 1,
+              "display": "Mateo 24:1-3",
+              "verseEnd": 3
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 3,
+              "display": "Mat. 24:3"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 15,
+              "display": "Mateo 24:15-20",
+              "verseEnd": 20
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 21,
+              "display": "Mateo 24:21-31",
+              "verseEnd": 31
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 4,
+              "display": "Mateo 24:4-14",
+              "verseEnd": 14
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:a053f156cd13edc0446d3b8daa8cc12018ae3e5412197044ee8464143149bd45",
+            "fingerprints": {
+              "body": "sha256:a198f339732165be4c82b38f7284ce66958d0b3700f2a6ddfef953fd137d93c6",
+              "title": "sha256:29c5609319e709b06bd323deb1685c5c50f2b3205a218ece7c10e8127d78b83f",
+              "date": "sha256:899724165530cc106fea134854515f3392135934b458d48909fb0afe030b7621"
+            },
+            "printedDate": "Domingo 7 de febrero",
+            "language": "es",
+            "location": "Documento · Domingo 7 de febrero",
+            "file": "leccion 7.html"
+          }
         },
         {
           "id": "lunes",
           "dayName": "Lunes",
           "date": "2027-02-08",
-          "title": "Lunes",
-          "contentMarkdown": ""
+          "title": "Lunes 8 de febrero",
+          "contentMarkdown": "### LAS SEÑALES DEL FIN DEL TIEMPO (MAT. 24:4–14)\n\n«Porque vendrán muchos en mi nombre diciendo: “Yo soy el Cristo”, y a muchos engañarán» (Mat. 24:5).\n\n¡Cuán asombrosamente se han cumplido estas palabras! Al igual que hoy, a lo largo de la historia hubo personas que afirmaron ser el Mesías, tal y como Jesús advirtió en el Monte de los Olivos hace casi dos mil años.\n\n¿Cómo podrías usar la predicción de Jesús acerca de los falsos cristos, que se ha cumplido hasta ahora tan precisa e innegablemente, para ayudar a alguien a aceptar a Cristo como el Mesías y a reconocer la validez de la Biblia en su totalidad? ¿En qué se diferencia esta profecía, tan específica, de sus predicciones acerca de hambrunas, guerras y terremotos?\n\n¿Qué otros acontecimientos religiosos, sociales y naturales predijo Jesús que ocurrirían antes de su venida? Ver Mateo 24:4-8.\n\nEs necesario tener en cuenta dos cosas respecto de estos acontecimientos predichos. En primer lugar, no son exactamente señales del fin, sino eventos que ocurrirán mientras el pueblo de Dios espera el fin (Mat. 24:6, 8). En segundo lugar, estos acontecimientos implican amenazas espirituales y psicológicas potenciales para los siervos del Señor. Por ejemplo, Jesús mencionó a los falsos mesías para alertar a sus seguidores acerca de ese engaño específico y peligroso. Por otra parte, los desastres naturales podrían hacer que muchos creyentes dudaran de Dios y de su amor. Sin embargo, la advertencia previa de Cristo respecto de estos acontecimientos contrarresta esas dudas, pues hemos sido advertidos de esos eventos por Dios mismo.\n\n¿Qué señal específica conduciría al fin según Jesús? Ver Mateo 24:14.\n\nAunque Jesús describió las diversas pruebas y tribulaciones a las que se enfrentarían sus seguidores (persecución, prejuicios, apostasía, traición y ausencia de amor), ninguna de ellas es «la señal» del fin (en Mat. 24:3, sus discípulos le preguntaron acerca de la señal del fin, como si se tratara de una sola). Esa señal es muy probablemente la predicación del evangelio al mundo, ya que Jesús dijo: «Y entonces vendrá el fin» (Mat. 24:14).\n\nMuchas personas utilizan precisamente los eventos predichos por Jesús —guerras, hambrunas, desastres, enfermedades— como razones para no creer en Dios. ¿Cómo es ese argumento debilitado o invalidado por la advertencia de Jesús?\n\nNUEVO TIEMPO CHILE 49",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 4,
+              "display": "MAT. 24:4–14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 5,
+              "display": "Mat. 24:5"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 4,
+              "display": "Mateo 24:4-8",
+              "verseEnd": 8
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 6,
+              "display": "Mat. 24:6"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 8,
+              "display": "Mateo 24:8"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 14,
+              "display": "Mat. 24:14"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 3,
+              "display": "Mat. 24:3"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:a053f156cd13edc0446d3b8daa8cc12018ae3e5412197044ee8464143149bd45",
+            "fingerprints": {
+              "body": "sha256:aa685e43daf6b56a7c07cbd37cc986d053f3d21f31e0f08c958b192f276753d1",
+              "title": "sha256:438356a02632e35ce416331b9b2869a566220c1de755ff37ff32ea2138834dca",
+              "date": "sha256:5e782d9410c8daae7a148e6e29ce71068744875202f7f6b01c467ab6ce5eed9b"
+            },
+            "printedDate": "Lunes 8 de febrero",
+            "language": "es",
+            "location": "Documento · Lunes 8 de febrero",
+            "file": "leccion 7.html"
+          }
         },
         {
           "id": "martes",
           "dayName": "Martes",
           "date": "2027-02-09",
-          "title": "Martes",
-          "contentMarkdown": ""
+          "title": "Martes 9 de febrero",
+          "contentMarkdown": "### LA CAÍDA DE JERUSALÉN (MAT. 24:1–20)\n\nLee Mateo 24:15-16. ¿Qué respondió Jesús a la pregunta «¿Cuándo serán estas cosas [la destrucción del templo]?» (Mat. 24:3).\n\nJesús se refirió a Daniel 9:27, donde se predijo la destrucción de Jerusalén. El Señor señala con autoridad profética el cumplimiento de esta predicción por medio de los ejércitos romanos, que destruirían el templo y lo dejarían desolado. La palabra «abominación» se refiere en la Biblia a las prácticas idolátricas y a quienes se dedican a esas prácticas. Los ejércitos idólatras romanos son la abominación que causa desolación, la desolación del templo y de la ciudad (Luc. 21:20).\n\n¿Qué instrucciones específicas dio Jesús a sus seguidores que residieran en Judea en el momento de la caída de Jerusalén? Ver Mateo 24:16-18.\n\nEl consejo dado por Jesús destaca dos aspectos. Primero, la necesidad de buscar un lugar de refugio para evitar la muerte o el sufrimiento innecesario como resultado del ataque militar contra Jerusalén. Segundo, la necesidad de actuar de inmediato. No habría tiempo para recoger las pertenencias; cualquier demora podría resultar fatal.\n\nAfortunadamente, los seguidores de Jesús prestaron atención y ningún creyente pereció durante la destrucción de la ciudad (Elena de White, *El Deseado de todas las gentes*, pp. 583-584), un gran ejemplo de fe que se traduce en obras, en obediencia. Aunque estos seguidores de Cristo se salvaron solo por la fe en él y no por las obras, manifestaron su fe al obedecer las palabras de Cristo de abandonar la ciudad cuando los ejércitos se acercaban. En resumen, obedecieron, y esa obediencia los libró de un increíble sufrimiento. Basta con leer acerca del asedio de Jerusalén y la barbarie resultante (horrible, incluso para los estándares actuales) para empezar a apreciar cómo la simple obediencia libró a estas personas del sufrimiento.\n\n¿Te ha librado la obediencia a Dios de algún gran sufrimiento? A diferencia de ello, ¿has sufrido alguna vez como consecuencia de tu obediencia al Señor?\n\nNUEVO TIEMPO CHILE 50",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 1,
+              "display": "MAT. 24:1–20",
+              "verseEnd": 20
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 15,
+              "display": "Mateo 24:15-16",
+              "verseEnd": 16
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 3,
+              "display": "Mat. 24:3"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 9,
+              "verseStart": 27,
+              "display": "Daniel 9:27"
+            },
+            {
+              "book": "Lucas",
+              "chapter": 21,
+              "verseStart": 20,
+              "display": "Luc. 21:20"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 16,
+              "display": "Mateo 24:16-18",
+              "verseEnd": 18
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:a053f156cd13edc0446d3b8daa8cc12018ae3e5412197044ee8464143149bd45",
+            "fingerprints": {
+              "body": "sha256:c62ac5f4e072479226b506b6361bab6aa1c035c9d341be56a497807abde9f8da",
+              "title": "sha256:4f4be19781a0aa10c693e9162f97672ba7b600cfab74b99badfc81adc9d64219",
+              "date": "sha256:48e9b51652d518e9c12ff84a7c0242aeeed1de2df4103d005a087c8925507b6e"
+            },
+            "printedDate": "Martes 9 de febrero",
+            "language": "es",
+            "location": "Documento · Martes 9 de febrero",
+            "file": "leccion 7.html"
+          }
         },
         {
           "id": "miercoles",
           "dayName": "Miércoles",
           "date": "2027-02-10",
-          "title": "Miércoles",
-          "contentMarkdown": ""
+          "title": "Miércoles 10 de febrero",
+          "contentMarkdown": "### UNA SEÑAL DEL REGRESO DE JESÚS (MAT. 24:21–31)\n\nDescribe con tus propias palabras la gran tribulación predicha por Jesús en Mateo 24:21-22.\n\nTomando como punto de partida la caída de Jerusalén, Jesús señala la gran tribulación descrita en Daniel 7:25. Él vio «largos siglos de tinieblas, siglos que para su iglesia estarían marcados con sangre, lágrimas y agonía. Por entonces, los discípulos no podían soportar la visión de esas escenas, y Jesús las pasó con una breve mención» (Elena de White, *El Deseado de todas las gentes*, p. 584). Hay dos puntos que deben tenerse en cuenta acerca de esa terrible etapa de la historia occidental: (1) Dios limitó la duración de ese período (según Dan. 7:25, duraría 1260 años). (2) Esa tribulación no habría de tener parangón en la historia mundial. «La gran tribulación de los 1260 días-años, sin embargo, fue diferente de todas las demás porque duró largos siglos. Afectó a los creyentes y a los no creyentes; en ocasiones, implicó a un cuarto o a un tercio de la población» (C. Mervyn Maxwell, *Apocalipsis: Revelaciones para hoy* [ACES, 2017], p. 32).\n\nLa tribulación mencionada en Daniel 7:25 no es la misma que la registrada en Daniel 12:1-2. Esta también será única, pero «ocurrirá con relación a la resurrección y a la segunda venida de Cristo. Sucederá después de que el tribunal descrito en Daniel 7:9-14 termine de examinar los libros. Causará terror solamente a los impíos. El pueblo de Dios será liberado» (Maxwell, *Apocalipsis*, p. 32).\n\nSi Satanás fue derrotado en la cruz, ¿por qué siguen ocurriendo estos episodios de tribulación y violencia? ¿Cómo ayudan los siguientes versículos a responder, al menos en parte, esta difícil pregunta?\n\n- **Job 1:8-12**\n\n- **Romanos 16:20**\n\n- **Apocalipsis 12:12**\n\n- **Apocalipsis 14:17-19**\n\nElabora una explicación de las guerras, el hambre y las tragedias en el contexto del gran conflicto entre Cristo y Satanás. ¿Cómo nos ayuda el hecho de conocer el motivo del gran conflicto a lidiar con esas cosas?\n\nNUEVO TIEMPO CHILE 51",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 21,
+              "display": "MAT. 24:21–31",
+              "verseEnd": 31
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 21,
+              "display": "Mateo 24:21-22",
+              "verseEnd": 22
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 25,
+              "display": "Dan. 7:25"
+            },
+            {
+              "book": "Daniel",
+              "chapter": 12,
+              "verseStart": 1,
+              "display": "Daniel 12:1-2",
+              "verseEnd": 2
+            },
+            {
+              "book": "Daniel",
+              "chapter": 7,
+              "verseStart": 9,
+              "display": "Daniel 7:9-14",
+              "verseEnd": 14
+            },
+            {
+              "book": "Job",
+              "chapter": 1,
+              "verseStart": 8,
+              "display": "Job 1:8-12",
+              "verseEnd": 12
+            },
+            {
+              "book": "Romanos",
+              "chapter": 16,
+              "verseStart": 20,
+              "display": "Romanos 16:20"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 12,
+              "verseStart": 12,
+              "display": "Apocalipsis 12:12"
+            },
+            {
+              "book": "Apocalipsis",
+              "chapter": 14,
+              "verseStart": 17,
+              "display": "Apocalipsis 14:17-19",
+              "verseEnd": 19
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:a053f156cd13edc0446d3b8daa8cc12018ae3e5412197044ee8464143149bd45",
+            "fingerprints": {
+              "body": "sha256:644af3f9e90b83fa59b17635b00a7f6a44ba1ce7f8e91f642bea013ad82194d3",
+              "title": "sha256:fc7027f319657340bda4708d62ef9802d17ac22531056db3704b91757aa7931d",
+              "date": "sha256:fbee1a383629bc588c1b29854ce9cfde02d334385005015df4ef5ab08860287d"
+            },
+            "printedDate": "Miércoles 10 de febrero",
+            "language": "es",
+            "location": "Documento · Miércoles 10 de febrero",
+            "file": "leccion 7.html"
+          }
         },
         {
           "id": "jueves",
           "dayName": "Jueves",
           "date": "2027-02-11",
-          "title": "Jueves",
-          "contentMarkdown": ""
+          "title": "Jueves 11 de febrero",
+          "contentMarkdown": "### OTRA SEÑAL DE LA SEGUNDA VENIDA (MAT. 24:29-31)\n\n¿Qué señales ocurrirían antes de la segunda venida? Ver Mateo 24:29.\n\nJesús describe una serie de señales cósmicas asociadas con el fin de la gran tribulación. Los adventistas las han identificado como el terremoto de Lisboa de 1755, el oscurecimiento del sol el 19 de mayo de 1780 y la lluvia de meteoritos del 13 de noviembre de 1833. El momento y el orden en que ocurrieron esos eventos los convierten en un cumplimiento adecuado de la profecía.\n\nEs importante notar que una serie de eventos proféticos significativos ocurrieron entre 1700 y 1844. «Esa secuencia se puede resumir de la siguiente manera: (1) Un gran terremoto: 1755; (2) El día oscuro: 1780; (3) El juicio sobre la bestia: 1798; (4) La caída de las estrellas: 1833; y (5) El comienzo del juicio en el cielo: 1844» (William Shea, «Cosmic Signs Through History», *Ministry* [febrero de 1999], p. 11). El Señor estaba de esa manera llamando claramente nuestra atención al cumplimiento de las profecías apocalípticas.\n\nAl responder a la pregunta «¿Cuál será la señal de tu venida?», registrada en Mateo 24:3, ¿qué dijo Jesús? Ver Mateo 24:30.\n\nEs difícil saber a qué se refirió Jesús cuando dijo lo siguiente: «Y entonces aparecerá en el cielo la señal del Hijo del hombre» (Mat. 24:30). Este acontecimiento es seguido por el luto de las naciones y su gloriosa aparición. Los estudiosos de la Biblia han especulado acerca de la naturaleza de esa señal, pero no han arribado a una interpretación aceptable. Elena de White comenta: «Pronto aparece en el este una pequeña nube negra, cuyo tamaño era más o menos la mitad de la mano de un hombre. Es la nube que envuelve al Salvador y que a la distancia parece rodeada de oscuridad. El pueblo de Dios sabe que es la señal del Hijo del hombre» (*El conflicto de los siglos*, p. 698).\n\n«Y enviará a sus ángeles con gran voz de trompeta, y juntarán a sus elegidos de los cuatro vientos, desde un extremo del cielo hasta el otro» (Mat. 24:31). ¿A qué se refiere Jesús aquí? ¿Qué otros versículos de la Biblia hablan de este acontecimiento? Procura encontrar tantos versículos como puedas que se refieran a este tema y observa a la luz de ellos cómo retrata el Señor esta maravillosa promesa.\n\nNUEVO TIEMPO CHILE 52",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 29,
+              "display": "MAT. 24:29-31",
+              "verseEnd": 31
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 29,
+              "display": "Mateo 24:29"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 3,
+              "display": "Mateo 24:3"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 30,
+              "display": "Mat. 24:30"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 31,
+              "display": "Mat. 24:31"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:a053f156cd13edc0446d3b8daa8cc12018ae3e5412197044ee8464143149bd45",
+            "fingerprints": {
+              "body": "sha256:95afa95568129f1db8d5f4bc60038357c4bf3e6b7f35314427f6ae4048071d24",
+              "title": "sha256:b9012ad84e27a202947a71881a8bebe3d905f5cba89ee4117418db413ff45bda",
+              "date": "sha256:043121fd577708da87abaeeaeb57d6f883c1a3a7d2417017143401f7ca1c2808"
+            },
+            "printedDate": "Jueves 11 de febrero",
+            "language": "es",
+            "location": "Documento · Jueves 11 de febrero",
+            "file": "leccion 7.html"
+          }
         },
         {
           "id": "viernes",
           "dayName": "Viernes",
           "date": "2027-02-12",
-          "title": "Viernes",
-          "contentMarkdown": ""
+          "title": "Viernes 12 de febrero",
+          "contentMarkdown": "### PARA ESTUDIAR Y MEDITAR:\n\nLee el capítulo titulado «En el Monte de los Olivos» en el libro *El Deseado de todas las gentes*, de Elena de White, pp. 581-591; y el capítulo «El destino del mundo predicho» en el libro *El conflicto de los siglos*, de la misma autora, pp. 19-42.\n\nTen en cuenta los siguientes puntos como conclusión de la lección de esta semana:\n\n**El propósito de las señales del fin.** El propósito de Jesús no era explicar una serie de acontecimientos que pudiéramos utilizar para establecer la fecha de su venida. En cambio, él se refirió a las señales para que tengamos siempre presente la promesa de su regreso. Jesús mencionó acontecimientos que ocurrirían a lo largo de la historia para que su pueblo estableciera la conexión entre esos eventos y su segunda venida cada vez que uno de ellos sucediera. En segundo lugar, cada acontecimiento identificado como una señal por la comunidad de creyentes mantiene viva la expectativa y la esperanza, pues les confirma que el Señor no los ha olvidado y que la historia avanza hacia la meta fijada por Dios. En tercer lugar, las señales tienen el propósito de protegerlos de los engaños. Satanás tratará de engañarlos, pero Jesús les dijo cómo distinguir entre la verdad y la mentira. Deben estar atentos mientras esperan la verdadera manifestación de Cristo en las nubes del cielo.\n\n**Esta generación.** La frase «estas cosas», que precede a «esta generación», es utilizada a lo largo de Mateo 24 para designar los acontecimientos relacionados con la caída de Jerusalén. Esto sugiere que la frase «esta generación» se refiere en Mateo 24:34 a los contemporáneos de Jesús (ver Mat. 11:16; 12:41; 23:36); es decir, quienes vivían antes de la caída de la ciudad.\n\n**La gran tribulación.** Mateo 24:21 da la impresión de que la tribulación tiene lugar durante la caída de Jerusalén mencionada en el versículo anterior, pero el texto en griego no exige tal interpretación. La expresión «porque habrá entonces», que aparece al principio de Mateo 24:21, se utiliza a veces para introducir algo nuevo que ha de ocurrir en un futuro lejano. En este caso, algo que tendría lugar mucho después de la destrucción de la ciudad.\n\n### PREGUNTAS PARA DIALOGAR:\n\n1. Jesús dijo, en Mateo 24:35: «El cielo y la tierra pasarán, pero mis palabras nunca pasarán». ¡Qué predicción! Al leer este versículo o cualquiera de sus discursos siglos después de que los pronunciara, estás participando en el cumplimiento de esa predicción. ¿Cómo se podría utilizar un versículo como este para testificar?\n\n2. ¿Por qué se nos ha confiado la proclamación del evangelio al mundo? Dado que es una señal del fin, ¿notaría o debería ser responsabilidad exclusiva de Dios?\n\n3. Si las palabras de Cristo son tan claras con respecto a la forma en que vendrá, ¿por qué tantas personas han sido engañadas por falsos cristos a lo largo de los siglos? Lee específicamente Mateo 24:24. ¿Qué advertencia contiene?",
+          "studyReferences": [
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 0,
+              "display": "Mateo 24"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 34,
+              "display": "Mateo 24:34"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 11,
+              "verseStart": 16,
+              "display": "Mat. 11:16"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 12,
+              "verseStart": 41,
+              "display": "Mateo 12:41"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 23,
+              "verseStart": 36,
+              "display": "Mateo 23:36"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 21,
+              "display": "Mateo 24:21"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 35,
+              "display": "Mateo 24:35"
+            },
+            {
+              "book": "Mateo",
+              "chapter": 24,
+              "verseStart": 24,
+              "display": "Mateo 24:24"
+            }
+          ],
+          "contentSource": {
+            "kind": "html",
+            "reviewStatus": "reviewed",
+            "sha256": "sha256:a053f156cd13edc0446d3b8daa8cc12018ae3e5412197044ee8464143149bd45",
+            "fingerprints": {
+              "body": "sha256:414ad5745ff3308a2e96709b44a14c2045c94801aa2940466e2e513ed9c7ff47",
+              "title": "sha256:d6773d12d0f94c8268110642f9ddc0b7c3e5e734e50ba5fb9e7e6e77d7b2e17d",
+              "date": "sha256:18baa960df5a875e437cbfe6097f985c6114267e0edc4ed0f344b3c04de6f7c6"
+            },
+            "printedDate": "Viernes 12 de febrero",
+            "language": "es",
+            "location": "Documento · Viernes 12 de febrero",
+            "file": "leccion 7.html"
+          }
         }
       ],
-      "resources": []
+      "resources": [],
+      "summary": "",
+      "imageAlt": "Lección 07",
+      "imageAsset": {
+        "url": "/images/editorial/2027-q1/leccion-07-7066b75f4729.jpg",
+        "sha256": "sha256:7066b75f47292620c9f369f08d5023dc8c17a888f742a309542da6c48b234c86",
+        "sizeBytes": 632170,
+        "kind": "image",
+        "name": "lecc07.jpg",
+        "cmsManaged": true,
+        "storage": "local"
+      },
+      "image": "/images/editorial/2027-q1/leccion-07-7066b75f4729.jpg"
     },
     {
       "id": "leccion-08",
