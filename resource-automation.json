@@ -3,7 +3,20 @@
   "activeCatalog": "src/data/quarters/2026-q4.json",
   "legacyQuarterId": "2026-q3",
   "quarters": [
-    { "id": "2026-q3", "catalog": "src/data/quarters/2026-q3.json", "status": "archived" },
-    { "id": "2026-q4", "catalog": "src/data/quarters/2026-q4.json", "status": "published" }
+    {
+      "id": "2026-q3",
+      "catalog": "src/data/quarters/2026-q3.json",
+      "status": "archived"
+    },
+    {
+      "id": "2026-q4",
+      "catalog": "src/data/quarters/2026-q4.json",
+      "status": "published"
+    },
+    {
+      "id": "2027-q1",
+      "catalog": "src/data/quarters/2027-q1.json",
+      "status": "draft"
+    }
   ]
 }
