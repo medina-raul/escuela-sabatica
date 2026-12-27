@@ -88,7 +88,12 @@
             "file": "leccion 1.html"
           },
           "subtitle": "",
-          "imageAlt": "Imagen de lectura: Sábado: LA INTERPRETACIÓN DE LAS PROFECÍAS APOCALÍPTICAS"
+          "imageAlt": "Imagen de lectura: Sábado: LA INTERPRETACIÓN DE LAS PROFECÍAS APOCALÍPTICAS",
+          "audio": {
+            "title": "Leccion 1 Sábado",
+            "url": "https://www.audioescuelasabatica.com/wp-content/uploads/2027/01/LECCION-1-SABADO.mp3",
+            "narrator": "www.audioescuelasabatica.com"
+          }
         },
         {
           "id": "domingo",
@@ -8129,7 +8134,34 @@
       "image": "/images/editorial/2027-q1/leccion-13-a65b530ad84f.jpg"
     }
   ],
-  "resources": [],
+  "resources": [
+    {
+      "role": "daily-audio",
+      "type": "audio",
+      "title": "Leccion 1 Sábado",
+      "description": "",
+      "collection": "",
+      "thumbnailAlt": "",
+      "placements": [
+        {
+          "surface": "library"
+        }
+      ],
+      "lessonNumber": 1,
+      "dayId": "sabado",
+      "id": "daily-audio-01-sabado",
+      "url": "https://www.audioescuelasabatica.com/wp-content/uploads/2027/01/LECCION-1-SABADO.mp3",
+      "storage": "external",
+      "external": true,
+      "source": {
+        "kind": "url",
+        "url": "https://www.audioescuelasabatica.com/wp-content/uploads/2027/01/LECCION-1-SABADO.mp3",
+        "provider": "www.audioescuelasabatica.com",
+        "providerUrl": "https://www.audioescuelasabatica.com/",
+        "editorSelected": true
+      }
+    }
+  ],
   "reavivados": [],
   "resourceAutomation": {
     "schemaVersion": 1,
@@ -8298,5 +8330,6 @@
         "display": "Apocalipsis 12"
       }
     ]
-  }
+  },
+  "libraryCollections": []
 }
