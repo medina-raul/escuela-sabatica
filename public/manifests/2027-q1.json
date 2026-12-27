@@ -1,8 +1,18 @@
 {
   "schemaVersion": 1,
   "quarterId": "2027-q1",
-  "catalogChecksum": "sha256:4b1181ad9d96140a8e1aa853feb0dc82144fc976682f6c81735cc21337bb9c7a",
-  "resourceCount": 0,
+  "catalogChecksum": "sha256:6408be1604309ae01cc3f29508f063723d3952b6d406454f35f98bb6839cb3b8",
+  "resourceCount": 1,
   "localResourceCount": 0,
-  "resources": []
+  "resources": [
+    {
+      "id": "daily-audio-01-sabado",
+      "type": "audio",
+      "role": "daily-audio",
+      "lessonNumber": 1,
+      "dayId": "sabado",
+      "url": "https://www.audioescuelasabatica.com/wp-content/uploads/2027/01/LECCION-1-SABADO.mp3",
+      "storage": "external"
+    }
+  ]
 }
